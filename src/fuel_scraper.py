@@ -44,7 +44,7 @@ if all_data:
     columns = list(dict.fromkeys(key for row in all_data for key in row))
 
     # tworzenie CSV
-    with open("../data/fuel_prices.csv", "w", newline="", encoding="utf-8-sig") as f:
+    with open("../data/data_raw/fuel_prices.csv", "w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=columns, delimiter=";")
         writer.writeheader()
         writer.writerows(all_data)

@@ -36,7 +36,7 @@ print(f"Pobrano {len(mapa_produktow)} pozycji.")
 # Liczenie liczby rekordów w zmiennej liczba_rekordow
 liczba_rekordow = 0
 
-with open(PLIK_CSV, "w", newline="", encoding="utf-8-sig") as file:
+with open("../data/data_raw/ceny_zywnosci_gus_2019_2026.csv", "w", newline="", encoding="utf-8-sig") as file:
 
     writer = csv.DictWriter(file, fieldnames=KOLUMNY)
     writer.writeheader()
