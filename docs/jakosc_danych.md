@@ -70,41 +70,41 @@ Raport przygotowano na podstawie analizy wykonanej w notebooku `ZPA_paliwa.ipynb
 
 ## Zbiór 3: Ceny produktów spożywczych GUS - dane surowe
 
-**Plik:** `ceny-detaliczne-zywnosci.csv`  
-**Liczba rekordów:** 4848  
-**Liczba kolumn:** 16  
+**Plik:** `data/data_raw/ceny_zywnosci_gus_2019_2026.csv`  
+**Liczba rekordów:** 2256  
+**Liczba kolumn:** 14  
 **Liczba produktów:** 24  
-**Zakres danych:** 2010-01 - 2026-10  
-**Częstotliwość:** miesięczna  
-**Zakres wykorzystany w projekcie:** 2019-01 - 2026-10 (2256 rekordów)
+**Zakres danych:** 2019-01 - 2026-10  
+**Częstotliwość:** miesięczna
 
 Kontrolę jakości przeprowadzono w notebooku `raport_jakosci_danych.ipynb`.
 
 | Problem | Zakres | Planowane działanie | Kto |
 |---|---|---|---|
-| Braki w kolumnie `Status od` | 4848 rekordów (100%) | Zidentyfikowano braki w kolumnie opisowej, które nie dotyczą wartości cenowych [DONE] | Daniel |
-| Braki w kolumnie `Uwaga wydawcy` | 4848 rekordów (100%) | Zidentyfikowano braki w kolumnie opisowej [DONE] | Daniel |
-| Braki w kolumnie `Przerwa w szeregu` | 4847 rekordów (99,98%) | Przeanalizowano jedyną dostępną informację o zmianie definicji produktu [DONE] | Daniel |
-| Brakujące ceny | 0 obserwacji | Nie wykryto brakujących ani nienumerycznych cen [DONE] | Daniel |
-| Ceny zerowe i ujemne | 0 obserwacji | Wszystkie ceny w kontrolowanym pliku są dodatnie [DONE] | Daniel |
+| Brakujące wartości | 0 rekordów | Nie wykryto brakujących wartości w zbiorze [DONE] | Daniel |
+| Brakujące lub nienumeryczne ceny | 0 obserwacji | Potwierdzono poprawność formatu liczbowego cen [DONE] | Daniel |
+| Ceny zerowe | 22 obserwacje | Zidentyfikowano ceny zerowe dotyczące polędwicy drobiowej od stycznia 2025 r. do października 2026 r. Produkt nie występuje w zbiorze oczyszczonym [DONE] | Daniel |
+| Ceny ujemne | 0 obserwacji | Nie wykryto cen ujemnych [DONE] | Daniel |
 | Duplikaty wierszy | 0 rekordów | Nie wykryto identycznych rekordów [DONE] | Daniel |
-| Duplikaty kluczy | 0 rekordów | Potwierdzono unikalność kombinacji identyfikatora produktu i okresu [DONE] | Daniel |
-| Zmiana definicji produktu | Styczeń 2025 r. | Zidentyfikowano zmianę produktu z polędwicy drobiowej na polędwicę lub szynkę drobiową. Zmiana ogranicza porównywalność cen w czasie [DONE] | Daniel |
-| Różnica względem wcześniejszego pliku źródłowego | 22 ceny zerowe opisane we wcześniejszym zbiorze | W aktualnym pliku GUS nie stwierdzono cen zerowych. Przyczyna rozbieżności wymaga wyjaśnienia | Daniel |
-| Szerszy zakres czasowy danych źródłowych | 2010-01 - 2026-10 | Do projektu przyjęto okres od stycznia 2019 r. do października 2026 r. [DONE] | Michał |
+| Duplikaty kluczy | 0 rekordów | Potwierdzono unikalność kombinacji nazwy produktu, roku i identyfikatora miesiąca [DONE] | Daniel |
+| Format okresów | 94 miesiące | Przekształcono identyfikatory roku i miesiąca do formatu YYYY-MM na potrzeby kontroli jakości. Potwierdzono zgodność z cenami w zbiorze oczyszczonym [DONE] | Daniel |
+| Brakujące miesiące | 0 | Wszystkie 24 produkty posiadają komplet 94 obserwacji miesięcznych [DONE] | Daniel |
+| Brak informacji o przerwach metodologicznych | Zbiór z API GUS | Plik nie zawiera informacji pozwalających jednoznacznie ustalić przyczynę występowania cen zerowych | Daniel |
 | Dobór produktów do koszyka | 15 z 24 produktów | Przygotowano stały koszyk produktów wykorzystywany w dalszej analizie [DONE] | Michał |
-| Brak pliku źródłowego w repozytorium | 1 plik CSV | Umieścić kontrolowany zbiór źródłowy w folderze data/data_raw/ | Michał |
+| Brak pliku źródłowego w repozytorium | 1 plik CSV | Umieszczono oficjalny zbiór źródłowy w folderze data/data_raw/ [DONE] | Remek |
 
 ### Uwagi do danych surowych żywności
 
-- Dane pochodzą z Głównego Urzędu Statystycznego (GUS) i dotyczą cen detalicznych produktów spożywczych.
-- Pełny zbiór obejmuje 24 produkty oraz 202 miesiące.
-- Po ograniczeniu zakresu do lat 2019-2026 otrzymano 2256 rekordów.
-- W kontrolowanym pliku nie występują ceny zerowe, ujemne ani brakujące.
-- Brakujące wartości dotyczą wyłącznie trzech kolumn opisowych.
-- W styczniu 2025 r. GUS odnotował zmianę definicji produktu drobiowego.
-- Produkt drobiowy nie znajduje się w końcowym koszyku 15 produktów.
-- Potwierdzono zgodność wszystkich 1410 cen oczyszczonego koszyka z kontrolowanym plikiem źródłowym GUS.
+- Dane pobrano bezpośrednio z API Głównego Urzędu Statystycznego (GUS).
+- Zbiór obejmuje 24 produkty oraz 94 miesiące, co daje 2256 obserwacji.
+- Nie wykryto brakujących wartości, cen ujemnych ani duplikatów.
+- Wykryto 22 ceny zerowe dotyczące polędwicy drobiowej za 1 kg.
+- W 2025 r. występuje 12 cen zerowych, a w 2026 r. 10 cen zerowych.
+- Przyczyna występowania cen zerowych nie została jednoznacznie ustalona.
+- Cen zerowych nie należy interpretować jako rzeczywistych cen produktów.
+- Produkt zawierający ceny zerowe nie znajduje się w końcowym koszyku 15 produktów.
+- Pozostałe 23 produkty posiadają komplet dodatnich cen miesięcznych.
+- Potwierdzono zgodność wszystkich 1410 cen oczyszczonego koszyka z oficjalnym plikiem źródłowym GUS.
 - Przyjęty koszyk ma charakter analityczny i nie stanowi oficjalnego koszyka konsumpcyjnego GUS.
 - Poprzedni zbiór roczny `CENY.csv` został przeniesiony do archiwum.
 
