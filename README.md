@@ -1,39 +1,57 @@
-# Zespół 5. - Orlen Advanced Analytics - ZPA26-27Gr5
+# ZPA26-27Gr5 - Portal Analityczny Notowań Paliw Hurtowych PKN ORLEN
 
-## Skład zespołu i role
+Aplikacja webowa (React + Vite) do przeglądania, filtrowania, analizy oraz selektywnego eksportu danych o hurtowych cenach paliw PKN ORLEN (m.in. `data/csv/orlen_pb95_2026.csv`).
 
-| Członek zespołu  | Rola           | Zakres odpowiedzialności         |
-| ---------------- | -------------- | -------------------------------- |
-| Remigiusz Zając  | Data Engineer  | Skrypty pobierające dane         |
-| Michał Stachyra  | Analityk       | EDA, analiza danych              |
-| Mariusz Borczuk  | Analityk       | statystyki opisowe, wizualizacja |
-| Daniel Wojtyczka | ML Engineer    | Modele, walidacja, dobór metryk  |
-| Szymon Ignacy    | Dokumentalista | Team log, README, dokumentacja   |
+## Struktura katalogu `data/`
 
-## Opis problemu
+- `data/csv/` - pliki z danymi notowań cen paliw (`orlen_pb95_2026.csv`, `orlen_on_2026.csv`)
+- `data/images/` - oficjalne logotypy PKN ORLEN (`Orlen_eagle_logo.svg`, `Orlen_wordmark_logo.svg`)
 
-**Nazwa projektu:** Wpływ zmian cen paliw na rzeczywisty koszt koszyka podstawowych produktów i siłę nabywczą konsumentów w Polsce
+## Funkcjonalności
 
-Celem badania jest określenie, w jakim stopniu wzrost lub wahania cen paliw przekładają się na codzienne koszty życia konsumentów, nie tylko poprzez wydatki na tankowanie samochodu, ale przede wszystkim poprzez zmiany cen produktów.
+- **Wybór zbioru danych w menu głównym (na środku góry ekranu)**:
+  - Przełącznik pomiędzy oficjalnymi notowaniami z `data/csv/`: `Orlen_pb95_2026.csv` (Eurosuper 95), `Orlen_on_2026.csv` (Ekodiesel ON)
+  - Możliwość bezpośredniego wgrania dowolnego własnego pliku CSV z dysku
+- **Karty podsumowań i statystyk**:
+  - Ostatnia cena notowania wraz z przeliczeniem na zł/litr netto oraz dzienną zmianą
+  - Średnia arytmetyczna cen hurtowych w całym analizowanym okresie
+  - Wartość maksymalna i minimalna wraz z dokładnymi datami
+  - Licznik zaznaczonych rekordów do eksportu
+- **Interaktywna tabela danych**:
+  - Kolumny z możliwością sortowania w obu kierunkach (data, nazwa produktu, symbol, cena w PLN/m³, cena za litr, data publikacji)
+  - Dynamiczne wyszukiwanie z poziomu searchbara (po dacie, cenie, produkcie, linku itp.)
+  - Szybkie reguły filtrowania (m.in. wysokie ceny > 6000 zł, zakresy cenowe, ostatnie notowania)
+- **Zaawansowane zaznaczanie checkboxami**:
+  - Zaznaczanie indywidualnych rekordów
+  - **Przycisk "Zaznacz wszystkie widoczne"**: zaznacza wyłącznie wiersze aktualnie widoczne po zastosowaniu filtrów/wyszukiwania (nie zaznacza ukrytych rekordów z całego pliku CSV)
+  - Przycisk "Odznacz widoczne" oraz "Wyczyść wszystko"
+- **Eksport do nowego pliku CSV**:
+  - Pobieranie zaznaczonych rekordów jednym kliknięciem przycisku "Pobierz zaznaczone"
+  - Obsługa formatu UTF-8 z BOM (pełna kompatybilność z polskimi znakami w programie Microsoft Excel i LibreOffice) oraz separatora średnikowego (`;`)
+- **Motyw graficzny PKN ORLEN**:
+  - Oficjalna paleta barw (czerwień `#E11A27` i biel `#FFFFFF`)
+  - Nowoczesna typografia, sticky header tabeli, subtelne animacje i pełna responsywność
 
----
+## Uruchomienie projektu
 
-**Język projektu**: Python\
-**IDE, Środowisko notebookowe**: Colab, VS Code\
-**Główne narzędzie komunikacji**: Discord\
-**Sposób zarządzania zadaniami w zespole**: [ZPA - zadania i obowiązki](https://docs.google.com/spreadsheets/d/1I0w3AX6YFgPzNDg4Kr0vL6HtRQ_yKtUDguGOEsf9NZo/edit?gid=247977057#gid=247977057)
+```bash
+# 1. Instalacja zależności
+npm install
 
-## Koncepcja
+# 2. Uruchomienie lokalnego serwera deweloperskiego
+npm run dev
 
-### Pytanie badawcze:
+# 3. Budowanie wersji produkcyjnej
+npm run build
+```
 
-W jakim stopniu i z jakim opóźnieniem zmiany cen paliw wpływają na koszt koszyka podstawowych produktów codziennego użytku oraz siłę nabywczą konsumentów w Polsce?
+Serwer deweloperski uruchamia się domyślnie pod adresem: `http://localhost:5173/`.
 
-### Hipotezy:
+Zmienić `#E11A27` na `#E30613, schować projekt wyszukiwarki csv
 
-**H1**: Wzrost cen paliw wiąże się ze wzrostem cen produktów codziennego użytku ze względu na zwiększone koszty transportu i dystrybucji.\
-**H2:** Wzrost cen paliw wiąże się ze spadkiem siły nabywczej konsumentów, ponieważ za tę samą kwotę pieniędzy mogą oni kupić mniej produktów podstawowej potrzeby.
+P.S.2 podział obowiązków do plau pozyskiwania danych i lepiej sformuować terminy itp. Tezy uzyskane, kryterium sukcesu.
+Przypisanie ról do osób ogólnie kto co bedzie robił. w dics dane.md opisanie ile co i jak bedzie.
+notatka na nastepnie spotkanie. zmienione data aby była wszystkie isiby
 
-### Kryterium sukcesu projektu:
-
-Projekt uznamy za udany, jeśli na podstawie zebranych danych uda się określić, czy i w jakim stopniu zmiany cen paliw są powiązane ze zmianami rzeczywistych kosztów koszyka podstawowych potrzeb konsumenta.
+###NOWY CEL ANALIZY
+sprawdzenie cen detalicznych benzyny. po jakiej cenie kupuje transport. co wpływa na ceny detaliczne produktów codziennego użytku. Jak zmienia się jakość życia jeśli cena benzyny jest niepewna lub rośnie? sprawdzic ceny benzyzy oraz ceny produktów z koszyka potrzeb i sprawdzic jak się zmieniają. jeśli się cena na półce nie zmienia to sprawdzić czy shrinflacja nie ma miejsca zmniejszanie ilości produktów względem tego na co może sobie konsument pozwolić. jak zmienia się dla konsumenta stosunek życia z dniem poprezdnim? nie koniecznie ile zapłaci za zatankowanie baku a wszystko inne. jak cena zmiany paliwa ma znaczenie na wszystkie inne codzienne produkty
