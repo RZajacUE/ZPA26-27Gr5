@@ -1,0 +1,13 @@
+# Pipeline danych, modele i eksperymenty (python -m src.pipeline.run_all)
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+statsmodels>=0.14
+
+# Skrypty pobierające dane (src/fuel_scraper.py, src/eatables_scraper.py)
+requests>=2.31
+
+# Notebooki (opcjonalnie)
+jupyter
+matplotlib
+seaborn

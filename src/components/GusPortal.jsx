@@ -3,9 +3,9 @@ import {
   DEFAULT_GUS_API_KEY, 
   generateBasketChunks, 
   exportGusBasketToCsv,
-  testGusBdlConnection, 
-  GUS_BASKET_PRODUCTS 
+  testGusBdlConnection,
 } from '../services/gusBdlApi';
+import { useProcessedData, buildRealBasketChunks } from '../services/processedData';
 import GusNavbar from './GusNavbar';
 import GusStatsCards from './GusStatsCards';
 import GusControlsBar from './GusControlsBar';
@@ -32,14 +32,14 @@ export default function GusPortal({
   const todayStr = useMemo(() => new Date().toISOString().slice(0, 10), []);
 
   const [currentGusDataset, setCurrentGusDataset] = useState({
-    id: 'gus_zywnosc_analiza_koszyka_2019_2025.csv',
-    name: 'gus_zywnosc_analiza_koszyka_2019_2025.csv (Koszyk 13 dóbr konsumpcyjnych 2019–2025)',
+    id: 'gus_zywnosc_koszyk_15_2019_2025.csv',
+    name: 'gus_zywnosc_koszyk_15_2019_2025.csv (Koszyk 15 produktów GUS 2019–2025 + prognoza SARIMAX)',
     subfolder: 'gus_zywnosc',
     portal: 'GUS',
     isCustom: false,
   });
 
-  const [dataSourceMode, setDataSourceMode] = useState('API'); // 'API' | 'CSV'
+  const [dataSourceMode, setDataSourceMode] = useState('CSV'); // 'API' | 'CSV'
 
   const handleToggleDataSourceMode = (mode) => {
     setDataSourceMode(mode);
@@ -69,10 +69,10 @@ export default function GusPortal({
   const isSlideMenuOpen = propSlideMenuOpen !== undefined ? propSlideMenuOpen : internalSlideMenuOpen;
   const setIsSlideMenuOpen = propSetSlideMenuOpen || setInternalSlideMenuOpen;
   const [activeTocSection, setActiveTocSection] = useState('sec-gus-stats');
-  const [startDate, setStartDate] = useState('2018-01-01');
+  const [startDate, setStartDate] = useState('2019-01-01');
   const [endDate, setEndDate] = useState(todayStr);
   const [isEndingPresent, setIsEndingPresent] = useState(true);
-  const [frequency, setFrequency] = useState('WEEKS');
+  const [frequency, setFrequency] = useState('MONTHS');
   const [basketFilter, setBasketFilter] = useState('ALL');
 
   const [apiKey, setApiKey] = useState(DEFAULT_GUS_API_KEY);
@@ -106,32 +106,28 @@ export default function GusPortal({
     setIsEndingPresent(false);
   };
 
-  const selectedProductIds = useMemo(() => {
-    if (basketFilter === 'ALL') return 'ALL';
-    if (basketFilter === 'FOOD') {
-      return GUS_BASKET_PRODUCTS.filter(p => p.category === 'Żywność' || p.category === 'Nabiał' || p.category === 'Mięso' || p.category === 'Warzywa' || p.category === 'Owoce').map(p => p.id);
-    }
-    if (basketFilter === 'FUELS') {
-      return GUS_BASKET_PRODUCTS.filter(p => p.category === 'Paliwa detaliczne' || p.category === 'Usługi').map(p => p.id);
-    }
-    if (basketFilter === 'ENERGY') {
-      return GUS_BASKET_PRODUCTS.filter(p => p.category === 'Nośniki energii' || p.category === 'Usługi').map(p => p.id);
-    }
-    return 'ALL';
-  }, [basketFilter]);
+  // Rzeczywiste ceny GUS z pipeline'u (public/data/processed/dashboard.json).
+  // Generator demonstracyjny jest używany wyłącznie, gdy brak plików z pipeline'u.
+  const { data: dashboard, error: dashboardError } = useProcessedData('dashboard');
 
-  const { chunks, summary, activeProducts } = useMemo(() => {
-    try {
-      return generateBasketChunks({
-        startDate,
-        endDate: isEndingPresent ? todayStr : endDate,
-        frequency,
-        selectedProductIds,
-      });
-    } catch {
-      return { chunks: [], summary: {}, activeProducts: [] };
+  const { chunks, summary, activeProducts, isDemoData } = useMemo(() => {
+    const effectiveEnd = isEndingPresent ? todayStr : endDate;
+    if (dashboard) {
+      return {
+        ...buildRealBasketChunks(dashboard, { startDate, endDate: effectiveEnd, frequency, basketFilter }),
+        isDemoData: false,
+      };
     }
-  }, [startDate, endDate, isEndingPresent, todayStr, frequency, selectedProductIds]);
+    if (!dashboardError) return { chunks: [], summary: {}, activeProducts: [], isDemoData: false };
+    try {
+      return {
+        ...generateBasketChunks({ startDate, endDate: effectiveEnd, frequency: 'MONTHS', selectedProductIds: 'ALL' }),
+        isDemoData: true,
+      };
+    } catch {
+      return { chunks: [], summary: {}, activeProducts: [], isDemoData: true };
+    }
+  }, [dashboard, dashboardError, startDate, endDate, isEndingPresent, todayStr, frequency, basketFilter]);
 
   const handleRefreshData = async () => {
     setIsLoading(true);
@@ -215,6 +211,12 @@ export default function GusPortal({
       />
 
       <main className="gus-main-content">
+        {isDemoData && (
+          <div className="data-source-banner warning">
+            Brak plików <code>public/data/processed/*.json</code> – wyświetlane są dane demonstracyjne.
+            Uruchom <code>python -m src.pipeline.run_all</code>, aby załadować rzeczywiste ceny GUS.
+          </div>
+        )}
         {viewMode === 'SIMPLIFIED' ? (
           <GusSimplifiedView
             chunks={chunks}

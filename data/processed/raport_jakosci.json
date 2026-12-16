@@ -1,0 +1,84 @@
+{
+  "paliwa_surowe": {
+    "zbior": "Ceny hurtowe paliw ORLEN – dane surowe",
+    "rekordy_surowe": 9715,
+    "braki_lokalizacji_pct": 100.0,
+    "braki_unit_pct": 73.48,
+    "braki_publishFrom_pct": 42.0,
+    "wykluczone_paliwa": {
+      "produkty": [
+        "ONArctic2",
+        "OnEkoterm"
+      ],
+      "rekordy": 3886
+    },
+    "publishFrom_zgodne_z_effectiveDate": 3381,
+    "duplikaty": 0,
+    "ceny_niedodatnie": 0,
+    "daty_z_przyszlosci": 0,
+    "odciete_notowania_po_okresie_zywnosci": 21,
+    "outliery_iqr_dzienne": 134,
+    "rekordy_po_czyszczeniu": 5808
+  },
+  "paliwa_miesieczne": {
+    "zbior": "Ceny hurtowe paliw ORLEN – mediany miesięczne",
+    "rekordy": 282,
+    "obserwacje_na_paliwo": {
+      "ONEkodiesel": 94,
+      "Pb95": 94,
+      "Pb98": 94
+    },
+    "duplikaty_kluczy": 0,
+    "braki": 0,
+    "zgodnosc_data_rok_miesiac": true,
+    "outliery_iqr": {
+      "ONEkodiesel": 4,
+      "Pb95": 1,
+      "Pb98": 1
+    }
+  },
+  "zywnosc": {
+    "zbior": "Ceny produktów żywnościowych GUS – dane surowe",
+    "rekordy_surowe": 2256,
+    "produkty_surowe": 24,
+    "braki": 0,
+    "ceny_zerowe": {
+      "liczba": 22,
+      "produkty": [
+        "polędwica drobiowa za 1 kg"
+      ]
+    },
+    "duplikaty_kluczy": 0,
+    "produkty_w_koszyku": 15,
+    "rekordy_po_czyszczeniu": 1410,
+    "kompletne_szeregi": true,
+    "outliery_iqr": {
+      "Cebula": 5,
+      "Ziemniaki": 2
+    }
+  },
+  "zgodnosc_czasowa": {
+    "miesiace_paliw": 94,
+    "miesiace_zywnosci": 94,
+    "wspolne": 94,
+    "zgodne": true
+  },
+  "odtworzenie_plikow_eda": {
+    "paliwa_mediany_miesieczne.csv": {
+      "wiersze_eda": 282,
+      "dopasowane": 282,
+      "max_roznica": 4.440892098500626e-16
+    },
+    "jedzenie_clean.csv": {
+      "produkty": 15,
+      "miesiace": 94,
+      "max_roznica": 0.0
+    }
+  },
+  "decyzje": {
+    "braki": "Brak braków w cenach – imputacja niepotrzebna. Przerwy w notowaniach paliw nie są uzupełniane; dane agregowane medianą miesięczną.",
+    "outliery": "Outliery IQR są oznaczane kolumną outlier_iqr i pozostawiane – potwierdzono ich zgodność ze źródłem (realne szoki cenowe 2022 r.).",
+    "kodowanie": "One-hot dla Produkt i kategoria (cechy_model_encoded.csv); w modelach OneHotEncoder w pipeline sklearn.",
+    "skalowanie": "StandardScaler dopasowywany wyłącznie na zbiorze treningowym wewnątrz pipeline'u modelu."
+  }
+}

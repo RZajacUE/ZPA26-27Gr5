@@ -11,6 +11,7 @@ import TableOfContents from './components/TableOfContents';
 import { OrlenMainLogo, OrlenAppLogo } from './components/OrlenLogos';
 import { parseCsv, downloadRecordsAsCsv } from './utils/csvParser';
 import GusPortal from './components/GusPortal';
+import ResearchPortal from './components/research/ResearchPortal';
 import './App.css';
 
 export const AVAILABLE_ORLEN_DATASETS = [
@@ -49,6 +50,13 @@ export const AVAILABLE_ORLEN_DATASETS = [
 ];
 
 export const AVAILABLE_GUS_DATASETS = [
+  {
+    id: 'gus_zywnosc_koszyk_15_2019_2025.csv',
+    name: 'gus_zywnosc_koszyk_15_2019_2025.csv (Koszyk 15 produktów GUS + prognoza SARIMAX)',
+    subfolder: 'gus_zywnosc',
+    portal: 'GUS',
+    isCustom: false,
+  },
   {
     id: 'gus_zywnosc_analiza_koszyka_2019_2025.csv',
     name: 'gus_zywnosc_analiza_koszyka_2019_2025.csv (Koszyk 13 dóbr konsumpcyjnych 2019–2025)',
@@ -102,6 +110,14 @@ export const DEFAULT_ORLEN_RECENT_FILES = [
 
 export const DEFAULT_GUS_RECENT_FILES = [
   {
+    id: 'gus_zywnosc_koszyk_15_2019_2025.csv',
+    name: 'gus_zywnosc_koszyk_15_2019_2025.csv (Koszyk 15 produktów GUS + prognoza SARIMAX)',
+    path: '/data/csv/gus_zywnosc/gus_zywnosc_koszyk_15_2019_2025.csv',
+    portal: 'GUS',
+    subfolder: 'gus_zywnosc',
+    category: 'BASKET',
+  },
+  {
     id: 'gus_zywnosc_analiza_koszyka_2019_2025.csv',
     name: 'gus_zywnosc_analiza_koszyka_2019_2025.csv (Koszyk 13 dóbr konsumpcyjnych 2019–2025)',
     path: '/data/csv/gus_zywnosc/gus_zywnosc_analiza_koszyka_2019_2025.csv',
@@ -120,7 +136,10 @@ export const DEFAULT_GUS_RECENT_FILES = [
 ];
 
 export default function App() {
-  const [activePortal, setActivePortal] = useState('ORLEN');
+  const [activePortal, setActivePortal] = useState(() => {
+    const hash = typeof window !== 'undefined' ? window.location.hash.replace('#', '').toUpperCase() : '';
+    return ['ORLEN', 'GUS', 'MODELE'].includes(hash) ? hash : 'ORLEN';
+  });
   const [isSlideMenuOpen, setIsSlideMenuOpen] = useState(false);
   const [isDarkMode, setIsDarkMode] = useState(() => {
     try {
@@ -162,6 +181,8 @@ export default function App() {
 
   const handleTogglePortal = (mode) => {
     setActivePortal(mode);
+    try { window.history.replaceState(null, '', `#${mode.toLowerCase()}`); } catch { /* ignore */ }
+    window.scrollTo({ top: 0 });
   };
 
   const handleToggleDarkMode = (val) => {
@@ -200,6 +221,16 @@ export default function App() {
   };
 
   const activeRecentFiles = activePortal === 'GUS' ? gusRecentFiles : orlenRecentFiles;
+
+  if (activePortal === 'MODELE') {
+    return (
+      <ResearchPortal
+        onTogglePortal={handleTogglePortal}
+        isDarkMode={isDarkMode}
+        onToggleDarkMode={handleToggleDarkMode}
+      />
+    );
+  }
 
   if (activePortal === 'GUS') {
     return (

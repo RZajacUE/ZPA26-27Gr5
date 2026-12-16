@@ -144,3 +144,11 @@ Raport przygotowano na podstawie analizy wykonanej w notebooku `ZPA_analiza_opis
 - Wartości odstające mogą wynikać między innymi z sezonowości cen produktów rolnych. Ich występowanie nie oznacza automatycznie błędów danych.
 - Nie ma konieczności uzupełniania brakujących cen ani usuwania duplikatów.
 - Dane żywności i paliw obejmują ten sam okres, co umożliwia przeprowadzenie wspólnej analizy miesięcznej.
+
+## Automatyczna kontrola jakości w pipeline
+
+Od wersji z pipeline'em (`python -m src.pipeline.run_all`) wszystkie powyższe kontrole są wykonywane automatycznie przy każdym przetworzeniu danych surowych z `data/data_raw/`. Wyniki trafiają do `data/processed/raport_jakosci.json` (oraz `public/data/processed/quality.json`, wyświetlanego w aplikacji w portalu **MODELE → 3. Jakość danych**).
+
+- Pipeline odtwarza pliki z etapu EDA `data/paliwa_mediany_miesieczne.csv` i `data/jedzenie_clean.csv` z maksymalną różnicą 0 (kontrola odtwarzalności).
+- Zgodność kolumny `data` z kolumnami `rok` i `miesiac` jest sprawdzana automatycznie (`zgodnosc_data_rok_miesiac`).
+- Outliery IQR są oznaczane kolumną `outlier_iqr` (nie usuwane) w `data/processed/*.csv`.

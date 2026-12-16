@@ -368,6 +368,11 @@ export function parseFullBasketAnalysisCsv(csvText) {
   }
 
   const headers = lines[0].split(';').map(h => h.trim());
+  // Pliki z pipeline'u (gus_zywnosc_koszyk_15_*.csv) zawierają prognozy SARIMAX w kolumnach prognoza_2026/2027
+  const idx2026 = headers.indexOf('prognoza_2026');
+  const idx2027 = headers.indexOf('prognoza_2027');
+  const hasModelForecast = idx2026 >= 0 && idx2027 >= 0;
+  const forecastTotals = { '2026': 0, '2027': 0 };
   const years = ['2019', '2020', '2021', '2022', '2023', '2024', '2025'];
   const yearlyTotals = { '2019': 0, '2020': 0, '2021': 0, '2022': 0, '2023': 0, '2024': 0, '2025': 0 };
   const products = [];
@@ -391,11 +396,21 @@ export function parseFullBasketAnalysisCsv(csvText) {
 
     const totalChangePct = parseFloat((cols[8] || '0').replace(',', '.')) || 0;
 
-    // Forecast 2026 & 2027 per product based on average 2024-2025 rate + 3% baseline
-    const recentGrowth = (yoyGrowth['2025'] !== undefined ? yoyGrowth['2025'] : 3.5) / 100;
-    const p2025 = prices['2025'];
-    const p2026 = parseFloat((p2025 * (1 + Math.max(-0.02, Math.min(0.08, recentGrowth * 0.7 + 0.02)))).toFixed(2));
-    const p2027 = parseFloat((p2026 * 1.03).toFixed(2));
+    let p2026;
+    let p2027;
+    if (hasModelForecast) {
+      // Średnie roczne: rzeczywiste ceny 2026 + prognoza SARIMAX (pipeline Pythona)
+      p2026 = parseFloat((parseFloat((cols[idx2026] || '0').replace(',', '.')) || 0).toFixed(2));
+      p2027 = parseFloat((parseFloat((cols[idx2027] || '0').replace(',', '.')) || 0).toFixed(2));
+    } else {
+      // Starszy format pliku bez prognoz modelu – prosta ekstrapolacja trendu 2024–2025
+      const recentGrowth = (yoyGrowth['2025'] !== undefined ? yoyGrowth['2025'] : 3.5) / 100;
+      const p2025 = prices['2025'];
+      p2026 = parseFloat((p2025 * (1 + Math.max(-0.02, Math.min(0.08, recentGrowth * 0.7 + 0.02)))).toFixed(2));
+      p2027 = parseFloat((p2026 * 1.03).toFixed(2));
+    }
+    forecastTotals['2026'] += p2026;
+    forecastTotals['2027'] += p2027;
 
     products.push({
       id: `prod_${i}`,
@@ -412,9 +427,8 @@ export function parseFullBasketAnalysisCsv(csvText) {
     yearlyTotals[yr] = parseFloat(yearlyTotals[yr].toFixed(2));
   });
 
-  const sum2025 = yearlyTotals['2025'] || 168.87;
-  const forecast2026 = parseFloat((sum2025 * 1.042).toFixed(2)); // +4.2% projected CPI
-  const forecast2027 = parseFloat((forecast2026 * 1.031).toFixed(2)); // +3.1% projected CPI
+  const forecast2026 = parseFloat(forecastTotals['2026'].toFixed(2));
+  const forecast2027 = parseFloat(forecastTotals['2027'].toFixed(2));
 
   yearlyTotals['2026'] = forecast2026;
   yearlyTotals['2027'] = forecast2027;
@@ -425,6 +439,7 @@ export function parseFullBasketAnalysisCsv(csvText) {
     forecast2026,
     forecast2027,
     years: [...years, '2026', '2027'],
+    forecastSource: hasModelForecast ? 'SARIMAX (M4)' : 'ekstrapolacja trendu',
   };
 }
 

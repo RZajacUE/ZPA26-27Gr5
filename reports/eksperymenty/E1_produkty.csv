@@ -1,0 +1,16 @@
+﻿Produkt;nazwa_krotka;kategoria;RMSE_A;RMSE_B;zmiana_pct
+cebula za 1 kg;Cebula;Warzywa;0,2318;0,2311;-0,3049
+chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;0,0818;0,0865;5,7458
+cukier biały kryształ za 1 kg;Cukier;Pozostałe;0,0792;0,0818;3,3681
+jaja kurze świeże za 1 szt;Jaja;Jaja;0,0268;0,0272;1,6526
+kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;0,0586;0,0618;5,4441
+kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;0,4952;0,5272;6,4727
+masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;0,3221;0,3224;0,1028
+mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;0,5562;0,5653;1,6354
+mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;0,0767;0,0802;4,5884
+mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;0,0836;0,0865;3,4519
+pomarańcze za 1 kg;Pomarańcze;Owoce;0,2415;0,2419;0,1747
+ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;0,3322;0,3465;4,2902
+sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;0,1146;0,1172;2,2672
+szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;0,7301;0,7696;5,4162
+ziemniaki za 1 kg;Ziemniaki;Warzywa;0,2611;0,2611;0,0177

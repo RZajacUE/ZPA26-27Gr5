@@ -1,0 +1,1651 @@
+﻿data;Produkt;cena;prognoza;Model
+2025-01;cebula za 1 kg;3,58;3,64;M0
+2025-01;chleb pszenno-żytni za 0.5 kg;5,28;5,23;M0
+2025-01;cukier biały kryształ za 1 kg;3,48;3,56;M0
+2025-01;jaja kurze świeże za 1 szt;1,04;1,02;M0
+2025-01;kasza jęczmienna za 0.5 kg;3,9;3,88;M0
+2025-01;kiełbasa wędzona za 1 kg;32,55;32,05;M0
+2025-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,61;9,61;M0
+2025-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,03;25,71;M0
+2025-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,42;4,4;M0
+2025-01;mąka pszenna za 1 kg;3,82;3,83;M0
+2025-01;pomarańcze za 1 kg;7,39;7,06;M0
+2025-01;ser twarogowy półtłusty za 1 kg;21,43;21,06;M0
+2025-01;sok jabłkowy za 1 l;5,06;4,98;M0
+2025-01;szynka wieprzowa gotowana za 1 kg;45,31;44,9;M0
+2025-01;ziemniaki za 1 kg;2,67;2,68;M0
+2025-02;cebula za 1 kg;3,67;3,58;M0
+2025-02;chleb pszenno-żytni za 0.5 kg;5,32;5,28;M0
+2025-02;cukier biały kryształ za 1 kg;3,4;3,48;M0
+2025-02;jaja kurze świeże za 1 szt;1,05;1,04;M0
+2025-02;kasza jęczmienna za 0.5 kg;3,92;3,9;M0
+2025-02;kiełbasa wędzona za 1 kg;32,9;32,55;M0
+2025-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,31;9,61;M0
+2025-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,69;26,03;M0
+2025-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,42;M0
+2025-02;mąka pszenna za 1 kg;3,83;3,82;M0
+2025-02;pomarańcze za 1 kg;7,33;7,39;M0
+2025-02;ser twarogowy półtłusty za 1 kg;21,23;21,43;M0
+2025-02;sok jabłkowy za 1 l;5,23;5,06;M0
+2025-02;szynka wieprzowa gotowana za 1 kg;45,48;45,31;M0
+2025-02;ziemniaki za 1 kg;2,7;2,67;M0
+2025-03;cebula za 1 kg;3,64;3,67;M0
+2025-03;chleb pszenno-żytni za 0.5 kg;5,34;5,32;M0
+2025-03;cukier biały kryształ za 1 kg;3,31;3,4;M0
+2025-03;jaja kurze świeże za 1 szt;1,09;1,05;M0
+2025-03;kasza jęczmienna za 0.5 kg;3,89;3,92;M0
+2025-03;kiełbasa wędzona za 1 kg;32,54;32,9;M0
+2025-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,13;9,31;M0
+2025-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,65;24,69;M0
+2025-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,44;M0
+2025-03;mąka pszenna za 1 kg;3,78;3,83;M0
+2025-03;pomarańcze za 1 kg;7,17;7,33;M0
+2025-03;ser twarogowy półtłusty za 1 kg;21,42;21,23;M0
+2025-03;sok jabłkowy za 1 l;5,28;5,23;M0
+2025-03;szynka wieprzowa gotowana za 1 kg;45,49;45,48;M0
+2025-03;ziemniaki za 1 kg;2,7;2,7;M0
+2025-04;cebula za 1 kg;3,65;3,64;M0
+2025-04;chleb pszenno-żytni za 0.5 kg;5,35;5,34;M0
+2025-04;cukier biały kryształ za 1 kg;3,3;3,31;M0
+2025-04;jaja kurze świeże za 1 szt;1,14;1,09;M0
+2025-04;kasza jęczmienna za 0.5 kg;3,9;3,89;M0
+2025-04;kiełbasa wędzona za 1 kg;32,79;32,54;M0
+2025-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,23;9,13;M0
+2025-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,19;24,65;M0
+2025-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,41;4,37;M0
+2025-04;mąka pszenna za 1 kg;3,74;3,78;M0
+2025-04;pomarańcze za 1 kg;7,53;7,17;M0
+2025-04;ser twarogowy półtłusty za 1 kg;21,35;21,42;M0
+2025-04;sok jabłkowy za 1 l;5,32;5,28;M0
+2025-04;szynka wieprzowa gotowana za 1 kg;45,71;45,49;M0
+2025-04;ziemniaki za 1 kg;2,68;2,7;M0
+2025-05;cebula za 1 kg;4,26;3,65;M0
+2025-05;chleb pszenno-żytni za 0.5 kg;5,37;5,35;M0
+2025-05;cukier biały kryształ za 1 kg;3,3;3,3;M0
+2025-05;jaja kurze świeże za 1 szt;1,16;1,14;M0
+2025-05;kasza jęczmienna za 0.5 kg;3,86;3,9;M0
+2025-05;kiełbasa wędzona za 1 kg;32,8;32,79;M0
+2025-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,15;9,23;M0
+2025-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,35;26,19;M0
+2025-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,41;M0
+2025-05;mąka pszenna za 1 kg;3,79;3,74;M0
+2025-05;pomarańcze za 1 kg;7,73;7,53;M0
+2025-05;ser twarogowy półtłusty za 1 kg;21,64;21,35;M0
+2025-05;sok jabłkowy za 1 l;5,43;5,32;M0
+2025-05;szynka wieprzowa gotowana za 1 kg;45,71;45,71;M0
+2025-05;ziemniaki za 1 kg;3,09;2,68;M0
+2025-06;cebula za 1 kg;4,83;4,26;M0
+2025-06;chleb pszenno-żytni za 0.5 kg;5,4;5,37;M0
+2025-06;cukier biały kryształ za 1 kg;3,28;3,3;M0
+2025-06;jaja kurze świeże za 1 szt;1,15;1,16;M0
+2025-06;kasza jęczmienna za 0.5 kg;3,87;3,86;M0
+2025-06;kiełbasa wędzona za 1 kg;32,84;32,8;M0
+2025-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,15;M0
+2025-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,64;26,35;M0
+2025-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,43;4,44;M0
+2025-06;mąka pszenna za 1 kg;3,8;3,79;M0
+2025-06;pomarańcze za 1 kg;7,93;7,73;M0
+2025-06;ser twarogowy półtłusty za 1 kg;21,39;21,64;M0
+2025-06;sok jabłkowy za 1 l;5,52;5,43;M0
+2025-06;szynka wieprzowa gotowana za 1 kg;45,96;45,71;M0
+2025-06;ziemniaki za 1 kg;3,29;3,09;M0
+2025-07;cebula za 1 kg;4,55;4,83;M0
+2025-07;chleb pszenno-żytni za 0.5 kg;5,39;5,4;M0
+2025-07;cukier biały kryształ za 1 kg;3,26;3,28;M0
+2025-07;jaja kurze świeże za 1 szt;1,15;1,15;M0
+2025-07;kasza jęczmienna za 0.5 kg;3,85;3,87;M0
+2025-07;kiełbasa wędzona za 1 kg;32,73;32,84;M0
+2025-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,08;M0
+2025-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,3;25,64;M0
+2025-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,45;4,43;M0
+2025-07;mąka pszenna za 1 kg;3,75;3,8;M0
+2025-07;pomarańcze za 1 kg;8,02;7,93;M0
+2025-07;ser twarogowy półtłusty za 1 kg;21,38;21,39;M0
+2025-07;sok jabłkowy za 1 l;5,52;5,52;M0
+2025-07;szynka wieprzowa gotowana za 1 kg;46,2;45,96;M0
+2025-07;ziemniaki za 1 kg;2,53;3,29;M0
+2025-08;cebula za 1 kg;4,09;4,55;M0
+2025-08;chleb pszenno-żytni za 0.5 kg;5,41;5,39;M0
+2025-08;cukier biały kryształ za 1 kg;3,16;3,26;M0
+2025-08;jaja kurze świeże za 1 szt;1,15;1,15;M0
+2025-08;kasza jęczmienna za 0.5 kg;3,84;3,85;M0
+2025-08;kiełbasa wędzona za 1 kg;33,09;32,73;M0
+2025-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,96;9,08;M0
+2025-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,01;25,3;M0
+2025-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,4;4,45;M0
+2025-08;mąka pszenna za 1 kg;3,75;3,75;M0
+2025-08;pomarańcze za 1 kg;8,27;8,02;M0
+2025-08;ser twarogowy półtłusty za 1 kg;21,44;21,38;M0
+2025-08;sok jabłkowy za 1 l;5,59;5,52;M0
+2025-08;szynka wieprzowa gotowana za 1 kg;46,18;46,2;M0
+2025-08;ziemniaki za 1 kg;2,3;2,53;M0
+2025-09;cebula za 1 kg;3,62;4,09;M0
+2025-09;chleb pszenno-żytni za 0.5 kg;5,42;5,41;M0
+2025-09;cukier biały kryształ za 1 kg;3,2;3,16;M0
+2025-09;jaja kurze świeże za 1 szt;1,15;1,15;M0
+2025-09;kasza jęczmienna za 0.5 kg;3,81;3,84;M0
+2025-09;kiełbasa wędzona za 1 kg;33,23;33,09;M0
+2025-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,94;8,96;M0
+2025-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,08;25,01;M0
+2025-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,4;M0
+2025-09;mąka pszenna za 1 kg;3,74;3,75;M0
+2025-09;pomarańcze za 1 kg;8,02;8,27;M0
+2025-09;ser twarogowy półtłusty za 1 kg;21,32;21,44;M0
+2025-09;sok jabłkowy za 1 l;5,55;5,59;M0
+2025-09;szynka wieprzowa gotowana za 1 kg;45,97;46,18;M0
+2025-09;ziemniaki za 1 kg;2,22;2,3;M0
+2025-10;cebula za 1 kg;3,47;3,62;M0
+2025-10;chleb pszenno-żytni za 0.5 kg;5,42;5,42;M0
+2025-10;cukier biały kryształ za 1 kg;3,23;3,2;M0
+2025-10;jaja kurze świeże za 1 szt;1,15;1,15;M0
+2025-10;kasza jęczmienna za 0.5 kg;3,79;3,81;M0
+2025-10;kiełbasa wędzona za 1 kg;33,4;33,23;M0
+2025-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,71;8,94;M0
+2025-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,5;25,08;M0
+2025-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,35;4,37;M0
+2025-10;mąka pszenna za 1 kg;3,7;3,74;M0
+2025-10;pomarańcze za 1 kg;7,73;8,02;M0
+2025-10;ser twarogowy półtłusty za 1 kg;21,54;21,32;M0
+2025-10;sok jabłkowy za 1 l;5,55;5,55;M0
+2025-10;szynka wieprzowa gotowana za 1 kg;46,15;45,97;M0
+2025-10;ziemniaki za 1 kg;2,12;2,22;M0
+2025-11;cebula za 1 kg;3,3;3,47;M0
+2025-11;chleb pszenno-żytni za 0.5 kg;5,43;5,42;M0
+2025-11;cukier biały kryształ za 1 kg;3,26;3,23;M0
+2025-11;jaja kurze świeże za 1 szt;1,16;1,15;M0
+2025-11;kasza jęczmienna za 0.5 kg;3,76;3,79;M0
+2025-11;kiełbasa wędzona za 1 kg;33,39;33,4;M0
+2025-11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,43;8,71;M0
+2025-11;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,54;24,5;M0
+2025-11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,36;4,35;M0
+2025-11;mąka pszenna za 1 kg;3,72;3,7;M0
+2025-11;pomarańcze za 1 kg;7,29;7,73;M0
+2025-11;ser twarogowy półtłusty za 1 kg;21,39;21,54;M0
+2025-11;sok jabłkowy za 1 l;5,49;5,55;M0
+2025-11;szynka wieprzowa gotowana za 1 kg;46,5;46,15;M0
+2025-11;ziemniaki za 1 kg;2,04;2,12;M0
+2025-12;cebula za 1 kg;3,17;3,3;M0
+2025-12;chleb pszenno-żytni za 0.5 kg;5,45;5,43;M0
+2025-12;cukier biały kryształ za 1 kg;3,16;3,26;M0
+2025-12;jaja kurze świeże za 1 szt;1,17;1,16;M0
+2025-12;kasza jęczmienna za 0.5 kg;3,7;3,76;M0
+2025-12;kiełbasa wędzona za 1 kg;33,28;33,39;M0
+2025-12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,2;8,43;M0
+2025-12;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,44;23,54;M0
+2025-12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,31;4,36;M0
+2025-12;mąka pszenna za 1 kg;3,74;3,72;M0
+2025-12;pomarańcze za 1 kg;6,94;7,29;M0
+2025-12;ser twarogowy półtłusty za 1 kg;21,34;21,39;M0
+2025-12;sok jabłkowy za 1 l;5,47;5,49;M0
+2025-12;szynka wieprzowa gotowana za 1 kg;45,62;46,5;M0
+2025-12;ziemniaki za 1 kg;2,0;2,04;M0
+2026-01;cebula za 1 kg;3,13;3,17;M0
+2026-01;chleb pszenno-żytni za 0.5 kg;5,45;5,45;M0
+2026-01;cukier biały kryształ za 1 kg;3,15;3,16;M0
+2026-01;jaja kurze świeże za 1 szt;1,18;1,17;M0
+2026-01;kasza jęczmienna za 0.5 kg;3,7;3,7;M0
+2026-01;kiełbasa wędzona za 1 kg;33,35;33,28;M0
+2026-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;7,6;8,2;M0
+2026-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,57;23,44;M0
+2026-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,3;4,31;M0
+2026-01;mąka pszenna za 1 kg;3,7;3,74;M0
+2026-01;pomarańcze za 1 kg;7,12;6,94;M0
+2026-01;ser twarogowy półtłusty za 1 kg;21,31;21,34;M0
+2026-01;sok jabłkowy za 1 l;5,44;5,47;M0
+2026-01;szynka wieprzowa gotowana za 1 kg;47,04;45,62;M0
+2026-01;ziemniaki za 1 kg;2,08;2,0;M0
+2026-02;cebula za 1 kg;3,14;3,13;M0
+2026-02;chleb pszenno-żytni za 0.5 kg;5,47;5,45;M0
+2026-02;cukier biały kryształ za 1 kg;3,07;3,15;M0
+2026-02;jaja kurze świeże za 1 szt;1,18;1,18;M0
+2026-02;kasza jęczmienna za 0.5 kg;3,69;3,7;M0
+2026-02;kiełbasa wędzona za 1 kg;33,41;33,35;M0
+2026-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,77;7,6;M0
+2026-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,39;23,57;M0
+2026-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,28;4,3;M0
+2026-02;mąka pszenna za 1 kg;3,69;3,7;M0
+2026-02;pomarańcze za 1 kg;7,37;7,12;M0
+2026-02;ser twarogowy półtłusty za 1 kg;21,41;21,31;M0
+2026-02;sok jabłkowy za 1 l;5,45;5,44;M0
+2026-02;szynka wieprzowa gotowana za 1 kg;46,75;47,04;M0
+2026-02;ziemniaki za 1 kg;2,03;2,08;M0
+2026-03;cebula za 1 kg;3,2;3,14;M0
+2026-03;chleb pszenno-żytni za 0.5 kg;5,49;5,47;M0
+2026-03;cukier biały kryształ za 1 kg;2,82;3,07;M0
+2026-03;jaja kurze świeże za 1 szt;1,2;1,18;M0
+2026-03;kasza jęczmienna za 0.5 kg;3,69;3,69;M0
+2026-03;kiełbasa wędzona za 1 kg;33,34;33,41;M0
+2026-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,49;6,77;M0
+2026-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,39;M0
+2026-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,17;4,28;M0
+2026-03;mąka pszenna za 1 kg;3,67;3,69;M0
+2026-03;pomarańcze za 1 kg;7,47;7,37;M0
+2026-03;ser twarogowy półtłusty za 1 kg;21,38;21,41;M0
+2026-03;sok jabłkowy za 1 l;5,46;5,45;M0
+2026-03;szynka wieprzowa gotowana za 1 kg;46,69;46,75;M0
+2026-03;ziemniaki za 1 kg;2,08;2,03;M0
+2026-04;cebula za 1 kg;3,18;3,2;M0
+2026-04;chleb pszenno-żytni za 0.5 kg;5,53;5,49;M0
+2026-04;cukier biały kryształ za 1 kg;2,73;2,82;M0
+2026-04;jaja kurze świeże za 1 szt;1,2;1,2;M0
+2026-04;kasza jęczmienna za 0.5 kg;3,68;3,69;M0
+2026-04;kiełbasa wędzona za 1 kg;33,56;33,34;M0
+2026-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,36;6,49;M0
+2026-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,09;22,32;M0
+2026-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,12;4,17;M0
+2026-04;mąka pszenna za 1 kg;3,61;3,67;M0
+2026-04;pomarańcze za 1 kg;7,3;7,47;M0
+2026-04;ser twarogowy półtłusty za 1 kg;21,25;21,38;M0
+2026-04;sok jabłkowy za 1 l;5,37;5,46;M0
+2026-04;szynka wieprzowa gotowana za 1 kg;47,13;46,69;M0
+2026-04;ziemniaki za 1 kg;2,07;2,08;M0
+2026-05;cebula za 1 kg;3,09;3,18;M0
+2026-05;chleb pszenno-żytni za 0.5 kg;5,54;5,53;M0
+2026-05;cukier biały kryształ za 1 kg;2,72;2,73;M0
+2026-05;jaja kurze świeże za 1 szt;1,19;1,2;M0
+2026-05;kasza jęczmienna za 0.5 kg;3,66;3,68;M0
+2026-05;kiełbasa wędzona za 1 kg;33,37;33,56;M0
+2026-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,17;6,36;M0
+2026-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,86;23,09;M0
+2026-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,11;4,12;M0
+2026-05;mąka pszenna za 1 kg;3,61;3,61;M0
+2026-05;pomarańcze za 1 kg;7,38;7,3;M0
+2026-05;ser twarogowy półtłusty za 1 kg;21,37;21,25;M0
+2026-05;sok jabłkowy za 1 l;5,38;5,37;M0
+2026-05;szynka wieprzowa gotowana za 1 kg;47,04;47,13;M0
+2026-05;ziemniaki za 1 kg;2,14;2,07;M0
+2026-06;cebula za 1 kg;3,08;3,09;M0
+2026-06;chleb pszenno-żytni za 0.5 kg;5,53;5,54;M0
+2026-06;cukier biały kryształ za 1 kg;2,78;2,72;M0
+2026-06;jaja kurze świeże za 1 szt;1,19;1,19;M0
+2026-06;kasza jęczmienna za 0.5 kg;3,66;3,66;M0
+2026-06;kiełbasa wędzona za 1 kg;33,13;33,37;M0
+2026-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,17;M0
+2026-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,86;M0
+2026-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,14;4,11;M0
+2026-06;mąka pszenna za 1 kg;3,63;3,61;M0
+2026-06;pomarańcze za 1 kg;7,53;7,38;M0
+2026-06;ser twarogowy półtłusty za 1 kg;21,41;21,37;M0
+2026-06;sok jabłkowy za 1 l;5,33;5,38;M0
+2026-06;szynka wieprzowa gotowana za 1 kg;46,88;47,04;M0
+2026-06;ziemniaki za 1 kg;3,18;2,14;M0
+2026-07;cebula za 1 kg;3,37;3,08;M0
+2026-07;chleb pszenno-żytni za 0.5 kg;5,53;5,53;M0
+2026-07;cukier biały kryształ za 1 kg;2,75;2,78;M0
+2026-07;jaja kurze świeże za 1 szt;1,19;1,19;M0
+2026-07;kasza jęczmienna za 0.5 kg;3,64;3,66;M0
+2026-07;kiełbasa wędzona za 1 kg;32,99;33,13;M0
+2026-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,99;6,13;M0
+2026-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;21,68;22,32;M0
+2026-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,06;4,14;M0
+2026-07;mąka pszenna za 1 kg;3,59;3,63;M0
+2026-07;pomarańcze za 1 kg;7,39;7,53;M0
+2026-07;ser twarogowy półtłusty za 1 kg;21,37;21,41;M0
+2026-07;sok jabłkowy za 1 l;5,34;5,33;M0
+2026-07;szynka wieprzowa gotowana za 1 kg;46,85;46,88;M0
+2026-07;ziemniaki za 1 kg;2,66;3,18;M0
+2026-08;cebula za 1 kg;3,28;3,37;M0
+2026-08;chleb pszenno-żytni za 0.5 kg;5,54;5,53;M0
+2026-08;cukier biały kryształ za 1 kg;2,69;2,75;M0
+2026-08;jaja kurze świeże za 1 szt;1,18;1,19;M0
+2026-08;kasza jęczmienna za 0.5 kg;3,66;3,64;M0
+2026-08;kiełbasa wędzona za 1 kg;32,81;32,99;M0
+2026-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,98;5,99;M0
+2026-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,08;21,68;M0
+2026-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,03;4,06;M0
+2026-08;mąka pszenna za 1 kg;3,61;3,59;M0
+2026-08;pomarańcze za 1 kg;7,47;7,39;M0
+2026-08;ser twarogowy półtłusty za 1 kg;21,32;21,37;M0
+2026-08;sok jabłkowy za 1 l;5,39;5,34;M0
+2026-08;szynka wieprzowa gotowana za 1 kg;46,91;46,85;M0
+2026-08;ziemniaki za 1 kg;2,25;2,66;M0
+2026-09;cebula za 1 kg;3,21;3,28;M0
+2026-09;chleb pszenno-żytni za 0.5 kg;5,55;5,54;M0
+2026-09;cukier biały kryształ za 1 kg;2,64;2,69;M0
+2026-09;jaja kurze świeże za 1 szt;1,17;1,18;M0
+2026-09;kasza jęczmienna za 0.5 kg;3,66;3,66;M0
+2026-09;kiełbasa wędzona za 1 kg;33,34;32,81;M0
+2026-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,08;5,98;M0
+2026-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,91;22,08;M0
+2026-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;3,98;4,03;M0
+2026-09;mąka pszenna za 1 kg;3,58;3,61;M0
+2026-09;pomarańcze za 1 kg;7,21;7,47;M0
+2026-09;ser twarogowy półtłusty za 1 kg;21,43;21,32;M0
+2026-09;sok jabłkowy za 1 l;5,31;5,39;M0
+2026-09;szynka wieprzowa gotowana za 1 kg;46,62;46,91;M0
+2026-09;ziemniaki za 1 kg;2,13;2,25;M0
+2026-10;cebula za 1 kg;3,23;3,21;M0
+2026-10;chleb pszenno-żytni za 0.5 kg;5,57;5,55;M0
+2026-10;cukier biały kryształ za 1 kg;2,65;2,64;M0
+2026-10;jaja kurze świeże za 1 szt;1,17;1,17;M0
+2026-10;kasza jęczmienna za 0.5 kg;3,62;3,66;M0
+2026-10;kiełbasa wędzona za 1 kg;33,44;33,34;M0
+2026-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,08;M0
+2026-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,51;22,91;M0
+2026-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,0;3,98;M0
+2026-10;mąka pszenna za 1 kg;3,61;3,58;M0
+2026-10;pomarańcze za 1 kg;7,06;7,21;M0
+2026-10;ser twarogowy półtłusty za 1 kg;21,25;21,43;M0
+2026-10;sok jabłkowy za 1 l;5,3;5,31;M0
+2026-10;szynka wieprzowa gotowana za 1 kg;46,18;46,62;M0
+2026-10;ziemniaki za 1 kg;2,05;2,13;M0
+2025-01;cebula za 1 kg;3,58;3,7015;M1
+2025-01;chleb pszenno-żytni za 0.5 kg;5,28;5,2856;M1
+2025-01;cukier biały kryształ za 1 kg;3,48;3,511;M1
+2025-01;jaja kurze świeże za 1 szt;1,04;1,0388;M1
+2025-01;kasza jęczmienna za 0.5 kg;3,9;3,9041;M1
+2025-01;kiełbasa wędzona za 1 kg;32,55;32,1051;M1
+2025-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,61;9,8783;M1
+2025-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,03;25,7671;M1
+2025-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,42;4,4415;M1
+2025-01;mąka pszenna za 1 kg;3,82;3,5579;M1
+2025-01;pomarańcze za 1 kg;7,39;6,9562;M1
+2025-01;ser twarogowy półtłusty za 1 kg;21,43;21,3544;M1
+2025-01;sok jabłkowy za 1 l;5,06;4,967;M1
+2025-01;szynka wieprzowa gotowana za 1 kg;45,31;45,0199;M1
+2025-01;ziemniaki za 1 kg;2,67;2,7415;M1
+2025-02;cebula za 1 kg;3,67;3,5961;M1
+2025-02;chleb pszenno-żytni za 0.5 kg;5,32;5,3359;M1
+2025-02;cukier biały kryształ za 1 kg;3,4;3,3861;M1
+2025-02;jaja kurze świeże za 1 szt;1,05;1,0343;M1
+2025-02;kasza jęczmienna za 0.5 kg;3,92;3,9275;M1
+2025-02;kiełbasa wędzona za 1 kg;32,9;32,8097;M1
+2025-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,31;9,5927;M1
+2025-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,69;25,668;M1
+2025-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,4351;M1
+2025-02;mąka pszenna za 1 kg;3,83;3,8205;M1
+2025-02;pomarańcze za 1 kg;7,33;7,3959;M1
+2025-02;ser twarogowy półtłusty za 1 kg;21,23;21,5365;M1
+2025-02;sok jabłkowy za 1 l;5,23;5,1104;M1
+2025-02;szynka wieprzowa gotowana za 1 kg;45,48;45,9244;M1
+2025-02;ziemniaki za 1 kg;2,7;2,6538;M1
+2025-03;cebula za 1 kg;3,64;3,7217;M1
+2025-03;chleb pszenno-żytni za 0.5 kg;5,34;5,3677;M1
+2025-03;cukier biały kryształ za 1 kg;3,31;3,3654;M1
+2025-03;jaja kurze świeże za 1 szt;1,09;1,0506;M1
+2025-03;kasza jęczmienna za 0.5 kg;3,89;3,914;M1
+2025-03;kiełbasa wędzona za 1 kg;32,54;33,0583;M1
+2025-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,13;9,233;M1
+2025-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,65;24,5167;M1
+2025-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,43;M1
+2025-03;mąka pszenna za 1 kg;3,78;3,8292;M1
+2025-03;pomarańcze za 1 kg;7,17;7,169;M1
+2025-03;ser twarogowy półtłusty za 1 kg;21,42;21,2231;M1
+2025-03;sok jabłkowy za 1 l;5,28;5,3139;M1
+2025-03;szynka wieprzowa gotowana za 1 kg;45,49;45,4784;M1
+2025-03;ziemniaki za 1 kg;2,7;2,7041;M1
+2025-04;cebula za 1 kg;3,65;3,6689;M1
+2025-04;chleb pszenno-żytni za 0.5 kg;5,35;5,4808;M1
+2025-04;cukier biały kryształ za 1 kg;3,3;3,2466;M1
+2025-04;jaja kurze świeże za 1 szt;1,14;1,1122;M1
+2025-04;kasza jęczmienna za 0.5 kg;3,9;3,9515;M1
+2025-04;kiełbasa wędzona za 1 kg;32,79;33,0025;M1
+2025-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,23;9,3171;M1
+2025-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,19;25,2809;M1
+2025-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,41;4,4336;M1
+2025-04;mąka pszenna za 1 kg;3,74;3,7749;M1
+2025-04;pomarańcze za 1 kg;7,53;7,2006;M1
+2025-04;ser twarogowy półtłusty za 1 kg;21,35;21,7524;M1
+2025-04;sok jabłkowy za 1 l;5,32;5,3564;M1
+2025-04;szynka wieprzowa gotowana za 1 kg;45,71;46,0523;M1
+2025-04;ziemniaki za 1 kg;2,68;2,7536;M1
+2025-05;cebula za 1 kg;4,26;3,645;M1
+2025-05;chleb pszenno-żytni za 0.5 kg;5,37;5,3782;M1
+2025-05;cukier biały kryształ za 1 kg;3,3;3,3086;M1
+2025-05;jaja kurze świeże za 1 szt;1,16;1,1531;M1
+2025-05;kasza jęczmienna za 0.5 kg;3,86;3,9282;M1
+2025-05;kiełbasa wędzona za 1 kg;32,8;33,0836;M1
+2025-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,15;9,3121;M1
+2025-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,35;26,5387;M1
+2025-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,4503;M1
+2025-05;mąka pszenna za 1 kg;3,79;3,7454;M1
+2025-05;pomarańcze za 1 kg;7,73;7,6484;M1
+2025-05;ser twarogowy półtłusty za 1 kg;21,64;21,5112;M1
+2025-05;sok jabłkowy za 1 l;5,43;5,3435;M1
+2025-05;szynka wieprzowa gotowana za 1 kg;45,71;45,9994;M1
+2025-05;ziemniaki za 1 kg;3,09;2,8144;M1
+2025-06;cebula za 1 kg;4,83;4,5356;M1
+2025-06;chleb pszenno-żytni za 0.5 kg;5,4;5,4128;M1
+2025-06;cukier biały kryształ za 1 kg;3,28;3,2796;M1
+2025-06;jaja kurze świeże za 1 szt;1,15;1,16;M1
+2025-06;kasza jęczmienna za 0.5 kg;3,87;3,8682;M1
+2025-06;kiełbasa wędzona za 1 kg;32,84;32,9219;M1
+2025-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,2331;M1
+2025-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,64;26,2523;M1
+2025-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,43;4,4542;M1
+2025-06;mąka pszenna za 1 kg;3,8;3,8047;M1
+2025-06;pomarańcze za 1 kg;7,93;7,9167;M1
+2025-06;ser twarogowy półtłusty za 1 kg;21,39;21,7573;M1
+2025-06;sok jabłkowy za 1 l;5,52;5,4716;M1
+2025-06;szynka wieprzowa gotowana za 1 kg;45,96;45,9687;M1
+2025-06;ziemniaki za 1 kg;3,29;3,4724;M1
+2025-07;cebula za 1 kg;4,55;4,8749;M1
+2025-07;chleb pszenno-żytni za 0.5 kg;5,39;5,4391;M1
+2025-07;cukier biały kryształ za 1 kg;3,26;3,2443;M1
+2025-07;jaja kurze świeże za 1 szt;1,15;1,1487;M1
+2025-07;kasza jęczmienna za 0.5 kg;3,85;3,8744;M1
+2025-07;kiełbasa wędzona za 1 kg;32,73;32,7543;M1
+2025-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,1768;M1
+2025-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,3;25,3079;M1
+2025-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,45;4,4436;M1
+2025-07;mąka pszenna za 1 kg;3,75;3,8006;M1
+2025-07;pomarańcze za 1 kg;8,02;8,0997;M1
+2025-07;ser twarogowy półtłusty za 1 kg;21,38;21,4031;M1
+2025-07;sok jabłkowy za 1 l;5,52;5,5499;M1
+2025-07;szynka wieprzowa gotowana za 1 kg;46,2;46,3864;M1
+2025-07;ziemniaki za 1 kg;2,53;3,0012;M1
+2025-08;cebula za 1 kg;4,09;4,2676;M1
+2025-08;chleb pszenno-żytni za 0.5 kg;5,41;5,4194;M1
+2025-08;cukier biały kryształ za 1 kg;3,16;3,2216;M1
+2025-08;jaja kurze świeże za 1 szt;1,15;1,1451;M1
+2025-08;kasza jęczmienna za 0.5 kg;3,84;3,8739;M1
+2025-08;kiełbasa wędzona za 1 kg;33,09;32,9187;M1
+2025-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,96;9,2246;M1
+2025-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,01;25,2482;M1
+2025-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,4;4,4687;M1
+2025-08;mąka pszenna za 1 kg;3,75;3,742;M1
+2025-08;pomarańcze za 1 kg;8,27;8,0777;M1
+2025-08;ser twarogowy półtłusty za 1 kg;21,44;21,4392;M1
+2025-08;sok jabłkowy za 1 l;5,59;5,509;M1
+2025-08;szynka wieprzowa gotowana za 1 kg;46,18;46,3285;M1
+2025-08;ziemniaki za 1 kg;2,3;2,2436;M1
+2025-09;cebula za 1 kg;3,62;3,8822;M1
+2025-09;chleb pszenno-żytni za 0.5 kg;5,42;5,4352;M1
+2025-09;cukier biały kryształ za 1 kg;3,2;3,089;M1
+2025-09;jaja kurze świeże za 1 szt;1,15;1,1557;M1
+2025-09;kasza jęczmienna za 0.5 kg;3,81;3,8567;M1
+2025-09;kiełbasa wędzona za 1 kg;33,23;33,2285;M1
+2025-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,94;9,2226;M1
+2025-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,08;24,7626;M1
+2025-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,3853;M1
+2025-09;mąka pszenna za 1 kg;3,74;3,7561;M1
+2025-09;pomarańcze za 1 kg;8,02;8,4034;M1
+2025-09;ser twarogowy półtłusty za 1 kg;21,32;21,5877;M1
+2025-09;sok jabłkowy za 1 l;5,55;5,6169;M1
+2025-09;szynka wieprzowa gotowana za 1 kg;45,97;46,0602;M1
+2025-09;ziemniaki za 1 kg;2,22;2,232;M1
+2025-10;cebula za 1 kg;3,47;3,418;M1
+2025-10;chleb pszenno-żytni za 0.5 kg;5,42;5,451;M1
+2025-10;cukier biały kryształ za 1 kg;3,23;3,103;M1
+2025-10;jaja kurze świeże za 1 szt;1,15;1,1501;M1
+2025-10;kasza jęczmienna za 0.5 kg;3,79;3,8132;M1
+2025-10;kiełbasa wędzona za 1 kg;33,4;33,3997;M1
+2025-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,71;9,2526;M1
+2025-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,5;25,1766;M1
+2025-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,35;4,4131;M1
+2025-10;mąka pszenna za 1 kg;3,7;3,7434;M1
+2025-10;pomarańcze za 1 kg;7,73;8,0963;M1
+2025-10;ser twarogowy półtłusty za 1 kg;21,54;21,4183;M1
+2025-10;sok jabłkowy za 1 l;5,55;5,5683;M1
+2025-10;szynka wieprzowa gotowana za 1 kg;46,15;46,2192;M1
+2025-10;ziemniaki za 1 kg;2,12;2,1656;M1
+2025-11;cebula za 1 kg;3,3;3,4794;M1
+2025-11;chleb pszenno-żytni za 0.5 kg;5,43;5,4571;M1
+2025-11;cukier biały kryształ za 1 kg;3,26;3,1803;M1
+2025-11;jaja kurze świeże za 1 szt;1,16;1,1666;M1
+2025-11;kasza jęczmienna za 0.5 kg;3,76;3,8033;M1
+2025-11;kiełbasa wędzona za 1 kg;33,39;33,5737;M1
+2025-11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,43;8,8041;M1
+2025-11;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,54;24,3368;M1
+2025-11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,36;4,3635;M1
+2025-11;mąka pszenna za 1 kg;3,72;3,6628;M1
+2025-11;pomarańcze za 1 kg;7,29;7,3833;M1
+2025-11;ser twarogowy półtłusty za 1 kg;21,39;21,5273;M1
+2025-11;sok jabłkowy za 1 l;5,49;5,5563;M1
+2025-11;szynka wieprzowa gotowana za 1 kg;46,5;46,3599;M1
+2025-11;ziemniaki za 1 kg;2,04;2,0884;M1
+2025-12;cebula za 1 kg;3,17;3,3055;M1
+2025-12;chleb pszenno-żytni za 0.5 kg;5,45;5,4543;M1
+2025-12;cukier biały kryształ za 1 kg;3,16;3,1707;M1
+2025-12;jaja kurze świeże za 1 szt;1,17;1,1953;M1
+2025-12;kasza jęczmienna za 0.5 kg;3,7;3,7664;M1
+2025-12;kiełbasa wędzona za 1 kg;33,28;33,2881;M1
+2025-12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,2;8,7298;M1
+2025-12;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,44;23,2819;M1
+2025-12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,31;4,379;M1
+2025-12;mąka pszenna za 1 kg;3,74;3,7276;M1
+2025-12;pomarańcze za 1 kg;6,94;6,9931;M1
+2025-12;ser twarogowy półtłusty za 1 kg;21,34;21,4888;M1
+2025-12;sok jabłkowy za 1 l;5,47;5,4737;M1
+2025-12;szynka wieprzowa gotowana za 1 kg;45,62;46,6229;M1
+2025-12;ziemniaki za 1 kg;2,0;2,0561;M1
+2026-01;cebula za 1 kg;3,13;3,1254;M1
+2026-01;chleb pszenno-żytni za 0.5 kg;5,45;5,5136;M1
+2026-01;cukier biały kryształ za 1 kg;3,15;3,1131;M1
+2026-01;jaja kurze świeże za 1 szt;1,18;1,1867;M1
+2026-01;kasza jęczmienna za 0.5 kg;3,7;3,7188;M1
+2026-01;kiełbasa wędzona za 1 kg;33,35;33,6151;M1
+2026-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;7,6;8,2426;M1
+2026-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,57;23,604;M1
+2026-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,3;4,3322;M1
+2026-01;mąka pszenna za 1 kg;3,7;3,748;M1
+2026-01;pomarańcze za 1 kg;7,12;7,0289;M1
+2026-01;ser twarogowy półtłusty za 1 kg;21,31;21,5996;M1
+2026-01;sok jabłkowy za 1 l;5,44;5,5159;M1
+2026-01;szynka wieprzowa gotowana za 1 kg;47,04;45,8063;M1
+2026-01;ziemniaki za 1 kg;2,08;1,9847;M1
+2026-02;cebula za 1 kg;3,14;3,1614;M1
+2026-02;chleb pszenno-żytni za 0.5 kg;5,47;5,504;M1
+2026-02;cukier biały kryształ za 1 kg;3,07;3,1193;M1
+2026-02;jaja kurze świeże za 1 szt;1,18;1,1914;M1
+2026-02;kasza jęczmienna za 0.5 kg;3,69;3,7309;M1
+2026-02;kiełbasa wędzona za 1 kg;33,41;33,6511;M1
+2026-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,77;7,4651;M1
+2026-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,39;23,1083;M1
+2026-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,28;4,3301;M1
+2026-02;mąka pszenna za 1 kg;3,69;3,7035;M1
+2026-02;pomarańcze za 1 kg;7,37;7,1485;M1
+2026-02;ser twarogowy półtłusty za 1 kg;21,41;21,3158;M1
+2026-02;sok jabłkowy za 1 l;5,45;5,5276;M1
+2026-02;szynka wieprzowa gotowana za 1 kg;46,75;47,5983;M1
+2026-02;ziemniaki za 1 kg;2,03;2,1032;M1
+2026-03;cebula za 1 kg;3,2;3,1352;M1
+2026-03;chleb pszenno-żytni za 0.5 kg;5,49;5,5181;M1
+2026-03;cukier biały kryształ za 1 kg;2,82;3,0203;M1
+2026-03;jaja kurze świeże za 1 szt;1,2;1,2045;M1
+2026-03;kasza jęczmienna za 0.5 kg;3,69;3,6969;M1
+2026-03;kiełbasa wędzona za 1 kg;33,34;33,3796;M1
+2026-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,49;6,6392;M1
+2026-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,1774;M1
+2026-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,17;4,2683;M1
+2026-03;mąka pszenna za 1 kg;3,67;3,6733;M1
+2026-03;pomarańcze za 1 kg;7,47;7,362;M1
+2026-03;ser twarogowy półtłusty za 1 kg;21,38;21,611;M1
+2026-03;sok jabłkowy za 1 l;5,46;5,4885;M1
+2026-03;szynka wieprzowa gotowana za 1 kg;46,69;46,8511;M1
+2026-03;ziemniaki za 1 kg;2,08;2,0148;M1
+2026-04;cebula za 1 kg;3,18;3,2199;M1
+2026-04;chleb pszenno-żytni za 0.5 kg;5,53;5,5323;M1
+2026-04;cukier biały kryształ za 1 kg;2,73;2,7719;M1
+2026-04;jaja kurze świeże za 1 szt;1,2;1,2339;M1
+2026-04;kasza jęczmienna za 0.5 kg;3,68;3,7148;M1
+2026-04;kiełbasa wędzona za 1 kg;33,56;33,5491;M1
+2026-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,36;6,5464;M1
+2026-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,09;22,9791;M1
+2026-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,12;4,1862;M1
+2026-04;mąka pszenna za 1 kg;3,61;3,6541;M1
+2026-04;pomarańcze za 1 kg;7,3;7,6657;M1
+2026-04;ser twarogowy półtłusty za 1 kg;21,25;21,4332;M1
+2026-04;sok jabłkowy za 1 l;5,37;5,4931;M1
+2026-04;szynka wieprzowa gotowana za 1 kg;47,13;46,9276;M1
+2026-04;ziemniaki za 1 kg;2,07;2,0781;M1
+2026-05;cebula za 1 kg;3,09;3,426;M1
+2026-05;chleb pszenno-żytni za 0.5 kg;5,54;5,5799;M1
+2026-05;cukier biały kryształ za 1 kg;2,72;2,7161;M1
+2026-05;jaja kurze świeże za 1 szt;1,19;1,2145;M1
+2026-05;kasza jęczmienna za 0.5 kg;3,66;3,6808;M1
+2026-05;kiełbasa wędzona za 1 kg;33,37;33,7144;M1
+2026-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,17;6,3888;M1
+2026-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,86;23,3684;M1
+2026-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,11;4,1442;M1
+2026-05;mąka pszenna za 1 kg;3,61;3,6242;M1
+2026-05;pomarańcze za 1 kg;7,38;7,3613;M1
+2026-05;ser twarogowy półtłusty za 1 kg;21,37;21,4393;M1
+2026-05;sok jabłkowy za 1 l;5,38;5,4141;M1
+2026-05;szynka wieprzowa gotowana za 1 kg;47,04;47,3612;M1
+2026-05;ziemniaki za 1 kg;2,14;2,2081;M1
+2026-06;cebula za 1 kg;3,08;3,2709;M1
+2026-06;chleb pszenno-żytni za 0.5 kg;5,53;5,587;M1
+2026-06;cukier biały kryształ za 1 kg;2,78;2,7147;M1
+2026-06;jaja kurze świeże za 1 szt;1,19;1,1884;M1
+2026-06;kasza jęczmienna za 0.5 kg;3,66;3,6787;M1
+2026-06;kiełbasa wędzona za 1 kg;33,13;33,4449;M1
+2026-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,1877;M1
+2026-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,5784;M1
+2026-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,14;4,1254;M1
+2026-06;mąka pszenna za 1 kg;3,63;3,6194;M1
+2026-06;pomarańcze za 1 kg;7,53;7,4937;M1
+2026-06;ser twarogowy półtłusty za 1 kg;21,41;21,3696;M1
+2026-06;sok jabłkowy za 1 l;5,33;5,4358;M1
+2026-06;szynka wieprzowa gotowana za 1 kg;46,88;47,2629;M1
+2026-06;ziemniaki za 1 kg;3,18;2,2145;M1
+2026-07;cebula za 1 kg;3,37;3,0107;M1
+2026-07;chleb pszenno-żytni za 0.5 kg;5,53;5,5534;M1
+2026-07;cukier biały kryształ za 1 kg;2,75;2,7882;M1
+2026-07;jaja kurze świeże za 1 szt;1,19;1,1947;M1
+2026-07;kasza jęczmienna za 0.5 kg;3,64;3,6695;M1
+2026-07;kiełbasa wędzona za 1 kg;32,99;33,1223;M1
+2026-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,99;6,1983;M1
+2026-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;21,68;22,1102;M1
+2026-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,06;4,1753;M1
+2026-07;mąka pszenna za 1 kg;3,59;3,617;M1
+2026-07;pomarańcze za 1 kg;7,39;7,6104;M1
+2026-07;ser twarogowy półtłusty za 1 kg;21,37;21,4897;M1
+2026-07;sok jabłkowy za 1 l;5,34;5,3335;M1
+2026-07;szynka wieprzowa gotowana za 1 kg;46,85;47,0779;M1
+2026-07;ziemniaki za 1 kg;2,66;3,1598;M1
+2026-08;cebula za 1 kg;3,28;3,293;M1
+2026-08;chleb pszenno-żytni za 0.5 kg;5,54;5,568;M1
+2026-08;cukier biały kryształ za 1 kg;2,69;2,7083;M1
+2026-08;jaja kurze świeże za 1 szt;1,18;1,1944;M1
+2026-08;kasza jęczmienna za 0.5 kg;3,66;3,6486;M1
+2026-08;kiełbasa wędzona za 1 kg;32,81;33,2097;M1
+2026-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,98;5,9999;M1
+2026-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,08;21,47;M1
+2026-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,03;4,0431;M1
+2026-08;mąka pszenna za 1 kg;3,61;3,5847;M1
+2026-08;pomarańcze za 1 kg;7,47;7,4748;M1
+2026-08;ser twarogowy półtłusty za 1 kg;21,32;21,4595;M1
+2026-08;sok jabłkowy za 1 l;5,39;5,3855;M1
+2026-08;szynka wieprzowa gotowana za 1 kg;46,91;46,9498;M1
+2026-08;ziemniaki za 1 kg;2,25;2,4455;M1
+2026-09;cebula za 1 kg;3,21;3,1001;M1
+2026-09;chleb pszenno-żytni za 0.5 kg;5,55;5,5744;M1
+2026-09;cukier biały kryształ za 1 kg;2,64;2,694;M1
+2026-09;jaja kurze świeże za 1 szt;1,17;1,1821;M1
+2026-09;kasza jęczmienna za 0.5 kg;3,66;3,6674;M1
+2026-09;kiełbasa wędzona za 1 kg;33,34;32,9205;M1
+2026-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,08;6,0448;M1
+2026-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,91;22,2157;M1
+2026-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;3,98;4,0304;M1
+2026-09;mąka pszenna za 1 kg;3,58;3,612;M1
+2026-09;pomarańcze za 1 kg;7,21;7,397;M1
+2026-09;ser twarogowy półtłusty za 1 kg;21,43;21,3233;M1
+2026-09;sok jabłkowy za 1 l;5,31;5,3954;M1
+2026-09;szynka wieprzowa gotowana za 1 kg;46,62;46,9305;M1
+2026-09;ziemniaki za 1 kg;2,13;2,1277;M1
+2026-10;cebula za 1 kg;3,23;3,1345;M1
+2026-10;chleb pszenno-żytni za 0.5 kg;5,57;5,5786;M1
+2026-10;cukier biały kryształ za 1 kg;2,65;2,6423;M1
+2026-10;jaja kurze świeże za 1 szt;1,17;1,172;M1
+2026-10;kasza jęczmienna za 0.5 kg;3,62;3,666;M1
+2026-10;kiełbasa wędzona za 1 kg;33,44;33,6069;M1
+2026-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,1027;M1
+2026-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,51;22,8612;M1
+2026-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,0;3,9795;M1
+2026-10;mąka pszenna za 1 kg;3,61;3,558;M1
+2026-10;pomarańcze za 1 kg;7,06;7,0501;M1
+2026-10;ser twarogowy półtłusty za 1 kg;21,25;21,6133;M1
+2026-10;sok jabłkowy za 1 l;5,3;5,3043;M1
+2026-10;szynka wieprzowa gotowana za 1 kg;46,18;46,7338;M1
+2026-10;ziemniaki za 1 kg;2,05;2,0488;M1
+2025-01;cebula za 1 kg;3,58;3,684;M2
+2025-01;chleb pszenno-żytni za 0.5 kg;5,28;5,2587;M2
+2025-01;cukier biały kryształ za 1 kg;3,48;3,5082;M2
+2025-01;jaja kurze świeże za 1 szt;1,04;1,0324;M2
+2025-01;kasza jęczmienna za 0.5 kg;3,9;3,8844;M2
+2025-01;kiełbasa wędzona za 1 kg;32,55;31,9406;M2
+2025-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,61;9,7913;M2
+2025-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,03;25,64;M2
+2025-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,42;4,4189;M2
+2025-01;mąka pszenna za 1 kg;3,82;3,5421;M2
+2025-01;pomarańcze za 1 kg;7,39;6,9278;M2
+2025-01;ser twarogowy półtłusty za 1 kg;21,43;21,2392;M2
+2025-01;sok jabłkowy za 1 l;5,06;4,9372;M2
+2025-01;szynka wieprzowa gotowana za 1 kg;45,31;44,7747;M2
+2025-01;ziemniaki za 1 kg;2,67;2,7266;M2
+2025-02;cebula za 1 kg;3,67;3,5838;M2
+2025-02;chleb pszenno-żytni za 0.5 kg;5,32;5,3115;M2
+2025-02;cukier biały kryształ za 1 kg;3,4;3,3833;M2
+2025-02;jaja kurze świeże za 1 szt;1,05;1,0287;M2
+2025-02;kasza jęczmienna za 0.5 kg;3,92;3,9098;M2
+2025-02;kiełbasa wędzona za 1 kg;32,9;32,65;M2
+2025-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,31;9,522;M2
+2025-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,69;25,5456;M2
+2025-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,4149;M2
+2025-02;mąka pszenna za 1 kg;3,83;3,8044;M2
+2025-02;pomarańcze za 1 kg;7,33;7,3584;M2
+2025-02;ser twarogowy półtłusty za 1 kg;21,23;21,4291;M2
+2025-02;sok jabłkowy za 1 l;5,23;5,0815;M2
+2025-02;szynka wieprzowa gotowana za 1 kg;45,48;45,699;M2
+2025-02;ziemniaki za 1 kg;2,7;2,6427;M2
+2025-03;cebula za 1 kg;3,64;3,7071;M2
+2025-03;chleb pszenno-żytni za 0.5 kg;5,34;5,3428;M2
+2025-03;cukier biały kryształ za 1 kg;3,31;3,3624;M2
+2025-03;jaja kurze świeże za 1 szt;1,09;1,0448;M2
+2025-03;kasza jęczmienna za 0.5 kg;3,89;3,8958;M2
+2025-03;kiełbasa wędzona za 1 kg;32,54;32,8947;M2
+2025-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,13;9,1695;M2
+2025-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,65;24,4224;M2
+2025-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,4091;M2
+2025-03;mąka pszenna za 1 kg;3,78;3,8125;M2
+2025-03;pomarańcze za 1 kg;7,17;7,1344;M2
+2025-03;ser twarogowy półtłusty za 1 kg;21,42;21,1228;M2
+2025-03;sok jabłkowy za 1 l;5,28;5,2817;M2
+2025-03;szynka wieprzowa gotowana za 1 kg;45,49;45,2547;M2
+2025-03;ziemniaki za 1 kg;2,7;2,6923;M2
+2025-04;cebula za 1 kg;3,65;3,666;M2
+2025-04;chleb pszenno-żytni za 0.5 kg;5,35;5,4712;M2
+2025-04;cukier biały kryształ za 1 kg;3,3;3,2522;M2
+2025-04;jaja kurze świeże za 1 szt;1,14;1,1083;M2
+2025-04;kasza jęczmienna za 0.5 kg;3,9;3,9446;M2
+2025-04;kiełbasa wędzona za 1 kg;32,79;32,9411;M2
+2025-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,23;9,28;M2
+2025-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,19;25,2454;M2
+2025-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,41;4,4262;M2
+2025-04;mąka pszenna za 1 kg;3,74;3,7692;M2
+2025-04;pomarańcze za 1 kg;7,53;7,1867;M2
+2025-04;ser twarogowy półtłusty za 1 kg;21,35;21,7034;M2
+2025-04;sok jabłkowy za 1 l;5,32;5,3399;M2
+2025-04;szynka wieprzowa gotowana za 1 kg;45,71;45,9522;M2
+2025-04;ziemniaki za 1 kg;2,68;2,7499;M2
+2025-05;cebula za 1 kg;4,26;3,6321;M2
+2025-05;chleb pszenno-żytni za 0.5 kg;5,37;5,3553;M2
+2025-05;cukier biały kryształ za 1 kg;3,3;3,3049;M2
+2025-05;jaja kurze świeże za 1 szt;1,16;1,1456;M2
+2025-05;kasza jęczmienna za 0.5 kg;3,86;3,911;M2
+2025-05;kiełbasa wędzona za 1 kg;32,8;32,9318;M2
+2025-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,15;9,2492;M2
+2025-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,35;26,406;M2
+2025-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,4304;M2
+2025-05;mąka pszenna za 1 kg;3,79;3,7303;M2
+2025-05;pomarańcze za 1 kg;7,73;7,606;M2
+2025-05;ser twarogowy półtłusty za 1 kg;21,64;21,4123;M2
+2025-05;sok jabłkowy za 1 l;5,43;5,3135;M2
+2025-05;szynka wieprzowa gotowana za 1 kg;45,71;45,7796;M2
+2025-05;ziemniaki za 1 kg;3,09;2,8057;M2
+2025-06;cebula za 1 kg;4,83;4,5084;M2
+2025-06;chleb pszenno-żytni za 0.5 kg;5,4;5,3896;M2
+2025-06;cukier biały kryształ za 1 kg;3,28;3,2755;M2
+2025-06;jaja kurze świeże za 1 szt;1,15;1,1525;M2
+2025-06;kasza jęczmienna za 0.5 kg;3,87;3,8522;M2
+2025-06;kiełbasa wędzona za 1 kg;32,84;32,7744;M2
+2025-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,1745;M2
+2025-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,64;26,1331;M2
+2025-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,43;4,4341;M2
+2025-06;mąka pszenna za 1 kg;3,8;3,7882;M2
+2025-06;pomarańcze za 1 kg;7,93;7,8749;M2
+2025-06;ser twarogowy półtłusty za 1 kg;21,39;21,6518;M2
+2025-06;sok jabłkowy za 1 l;5,52;5,4394;M2
+2025-06;szynka wieprzowa gotowana za 1 kg;45,96;45,7536;M2
+2025-06;ziemniaki za 1 kg;3,29;3,4568;M2
+2025-07;cebula za 1 kg;4,55;4,8616;M2
+2025-07;chleb pszenno-żytni za 0.5 kg;5,39;5,437;M2
+2025-07;cukier biały kryształ za 1 kg;3,26;3,2528;M2
+2025-07;jaja kurze świeże za 1 szt;1,15;1,1462;M2
+2025-07;kasza jęczmienna za 0.5 kg;3,85;3,8729;M2
+2025-07;kiełbasa wędzona za 1 kg;32,73;32,7345;M2
+2025-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,1568;M2
+2025-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,3;25,3039;M2
+2025-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,45;4,4415;M2
+2025-07;mąka pszenna za 1 kg;3,75;3,7993;M2
+2025-07;pomarańcze za 1 kg;8,02;8,0898;M2
+2025-07;ser twarogowy półtłusty za 1 kg;21,38;21,3911;M2
+2025-07;sok jabłkowy za 1 l;5,52;5,5388;M2
+2025-07;szynka wieprzowa gotowana za 1 kg;46,2;46,3521;M2
+2025-07;ziemniaki za 1 kg;2,53;2,9982;M2
+2025-08;cebula za 1 kg;4,09;4,2573;M2
+2025-08;chleb pszenno-żytni za 0.5 kg;5,41;5,4101;M2
+2025-08;cukier biały kryształ za 1 kg;3,16;3,225;M2
+2025-08;jaja kurze świeże za 1 szt;1,15;1,1407;M2
+2025-08;kasza jęczmienna za 0.5 kg;3,84;3,8673;M2
+2025-08;kiełbasa wędzona za 1 kg;33,09;32,8537;M2
+2025-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,96;9,1924;M2
+2025-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,01;25,2057;M2
+2025-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,4;4,4597;M2
+2025-08;mąka pszenna za 1 kg;3,75;3,7363;M2
+2025-08;pomarańcze za 1 kg;8,27;8,0579;M2
+2025-08;ser twarogowy półtłusty za 1 kg;21,44;21,3937;M2
+2025-08;sok jabłkowy za 1 l;5,59;5,4909;M2
+2025-08;szynka wieprzowa gotowana za 1 kg;46,18;46,2264;M2
+2025-08;ziemniaki za 1 kg;2,3;2,2458;M2
+2025-09;cebula za 1 kg;3,62;3,8567;M2
+2025-09;chleb pszenno-żytni za 0.5 kg;5,42;5,3995;M2
+2025-09;cukier biały kryształ za 1 kg;3,2;3,078;M2
+2025-09;jaja kurze świeże za 1 szt;1,15;1,1459;M2
+2025-09;kasza jęczmienna za 0.5 kg;3,81;3,8318;M2
+2025-09;kiełbasa wędzona za 1 kg;33,23;32,9979;M2
+2025-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,94;9,1526;M2
+2025-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,08;24,6028;M2
+2025-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,3564;M2
+2025-09;mąka pszenna za 1 kg;3,74;3,732;M2
+2025-09;pomarańcze za 1 kg;8,02;8,3403;M2
+2025-09;ser twarogowy półtłusty za 1 kg;21,32;21,4388;M2
+2025-09;sok jabłkowy za 1 l;5,55;5,5705;M2
+2025-09;szynka wieprzowa gotowana za 1 kg;45,97;45,74;M2
+2025-09;ziemniaki za 1 kg;2,22;2,2209;M2
+2025-10;cebula za 1 kg;3,47;3,4074;M2
+2025-10;chleb pszenno-żytni za 0.5 kg;5,42;5,431;M2
+2025-10;cukier biały kryształ za 1 kg;3,23;3,0981;M2
+2025-10;jaja kurze świeże za 1 szt;1,15;1,1437;M2
+2025-10;kasza jęczmienna za 0.5 kg;3,79;3,8001;M2
+2025-10;kiełbasa wędzona za 1 kg;33,4;33,2672;M2
+2025-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,71;9,2134;M2
+2025-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,5;25,0834;M2
+2025-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,35;4,3973;M2
+2025-10;mąka pszenna za 1 kg;3,7;3,7305;M2
+2025-10;pomarańcze za 1 kg;7,73;8,068;M2
+2025-10;ser twarogowy półtłusty za 1 kg;21,54;21,337;M2
+2025-10;sok jabłkowy za 1 l;5,55;5,5405;M2
+2025-10;szynka wieprzowa gotowana za 1 kg;46,15;46,0371;M2
+2025-10;ziemniaki za 1 kg;2,12;2,1601;M2
+2025-11;cebula za 1 kg;3,3;3,4616;M2
+2025-11;chleb pszenno-żytni za 0.5 kg;5,43;5,429;M2
+2025-11;cukier biały kryształ za 1 kg;3,26;3,1694;M2
+2025-11;jaja kurze świeże za 1 szt;1,16;1,1585;M2
+2025-11;kasza jęczmienna za 0.5 kg;3,76;3,7845;M2
+2025-11;kiełbasa wędzona za 1 kg;33,39;33,3883;M2
+2025-11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,43;8,7596;M2
+2025-11;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,54;24,2196;M2
+2025-11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,36;4,3414;M2
+2025-11;mąka pszenna za 1 kg;3,72;3,6448;M2
+2025-11;pomarańcze za 1 kg;7,29;7,3459;M2
+2025-11;ser twarogowy półtłusty za 1 kg;21,39;21,4061;M2
+2025-11;sok jabłkowy za 1 l;5,49;5,5198;M2
+2025-11;szynka wieprzowa gotowana za 1 kg;46,5;46,1023;M2
+2025-11;ziemniaki za 1 kg;2,04;2,0806;M2
+2025-12;cebula za 1 kg;3,17;3,3056;M2
+2025-12;chleb pszenno-żytni za 0.5 kg;5,45;5,4504;M2
+2025-12;cukier biały kryształ za 1 kg;3,16;3,1725;M2
+2025-12;jaja kurze świeże za 1 szt;1,17;1,1926;M2
+2025-12;kasza jęczmienna za 0.5 kg;3,7;3,7649;M2
+2025-12;kiełbasa wędzona za 1 kg;33,28;33,2532;M2
+2025-12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,2;8,7311;M2
+2025-12;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,44;23,2831;M2
+2025-12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,31;4,376;M2
+2025-12;mąka pszenna za 1 kg;3,74;3,725;M2
+2025-12;pomarańcze za 1 kg;6,94;6,9895;M2
+2025-12;ser twarogowy półtłusty za 1 kg;21,34;21,4686;M2
+2025-12;sok jabłkowy za 1 l;5,47;5,4633;M2
+2025-12;szynka wieprzowa gotowana za 1 kg;45,62;46,5674;M2
+2025-12;ziemniaki za 1 kg;2,0;2,0585;M2
+2026-01;cebula za 1 kg;3,13;3,1289;M2
+2026-01;chleb pszenno-żytni za 0.5 kg;5,45;5,5148;M2
+2026-01;cukier biały kryształ za 1 kg;3,15;3,119;M2
+2026-01;jaja kurze świeże za 1 szt;1,18;1,1855;M2
+2026-01;kasza jęczmienna za 0.5 kg;3,7;3,7216;M2
+2026-01;kiełbasa wędzona za 1 kg;33,35;33,6153;M2
+2026-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;7,6;8,2539;M2
+2026-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,57;23,6212;M2
+2026-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,3;4,3344;M2
+2026-01;mąka pszenna za 1 kg;3,7;3,7488;M2
+2026-01;pomarańcze za 1 kg;7,12;7,0343;M2
+2026-01;ser twarogowy półtłusty za 1 kg;21,31;21,6016;M2
+2026-01;sok jabłkowy za 1 l;5,44;5,5108;M2
+2026-01;szynka wieprzowa gotowana za 1 kg;47,04;45,8163;M2
+2026-01;ziemniaki za 1 kg;2,08;1,9888;M2
+2026-02;cebula za 1 kg;3,14;3,1695;M2
+2026-02;chleb pszenno-żytni za 0.5 kg;5,47;5,5141;M2
+2026-02;cukier biały kryształ za 1 kg;3,07;3,1286;M2
+2026-02;jaja kurze świeże za 1 szt;1,18;1,1921;M2
+2026-02;kasza jęczmienna za 0.5 kg;3,69;3,7389;M2
+2026-02;kiełbasa wędzona za 1 kg;33,41;33,7033;M2
+2026-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,77;7,4926;M2
+2026-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,39;23,1517;M2
+2026-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,28;4,3387;M2
+2026-02;mąka pszenna za 1 kg;3,69;3,7108;M2
+2026-02;pomarańcze za 1 kg;7,37;7,1586;M2
+2026-02;ser twarogowy półtłusty za 1 kg;21,41;21,3502;M2
+2026-02;sok jabłkowy za 1 l;5,45;5,5325;M2
+2026-02;szynka wieprzowa gotowana za 1 kg;46,75;47,6476;M2
+2026-02;ziemniaki za 1 kg;2,03;2,109;M2
+2026-03;cebula za 1 kg;3,2;3,1365;M2
+2026-03;chleb pszenno-żytni za 0.5 kg;5,49;5,5174;M2
+2026-03;cukier biały kryształ za 1 kg;2,82;3,0241;M2
+2026-03;jaja kurze świeże za 1 szt;1,2;1,2032;M2
+2026-03;kasza jęczmienna za 0.5 kg;3,69;3,6977;M2
+2026-03;kiełbasa wędzona za 1 kg;33,34;33,3648;M2
+2026-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,49;6,6566;M2
+2026-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,1934;M2
+2026-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,17;4,2684;M2
+2026-03;mąka pszenna za 1 kg;3,67;3,6729;M2
+2026-03;pomarańcze za 1 kg;7,47;7,3544;M2
+2026-03;ser twarogowy półtłusty za 1 kg;21,38;21,6018;M2
+2026-03;sok jabłkowy za 1 l;5,46;5,4829;M2
+2026-03;szynka wieprzowa gotowana za 1 kg;46,69;46,8283;M2
+2026-03;ziemniaki za 1 kg;2,08;2,0181;M2
+2026-04;cebula za 1 kg;3,18;3,346;M2
+2026-04;chleb pszenno-żytni za 0.5 kg;5,53;5,7474;M2
+2026-04;cukier biały kryształ za 1 kg;2,73;2,8868;M2
+2026-04;jaja kurze świeże za 1 szt;1,2;1,2806;M2
+2026-04;kasza jęczmienna za 0.5 kg;3,68;3,8605;M2
+2026-04;kiełbasa wędzona za 1 kg;33,56;34,8455;M2
+2026-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,36;6,8171;M2
+2026-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,09;23,89;M2
+2026-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,12;4,3515;M2
+2026-04;mąka pszenna za 1 kg;3,61;3,7962;M2
+2026-04;pomarańcze za 1 kg;7,3;7,9591;M2
+2026-04;ser twarogowy półtłusty za 1 kg;21,25;22,2622;M2
+2026-04;sok jabłkowy za 1 l;5,37;5,702;M2
+2026-04;szynka wieprzowa gotowana za 1 kg;47,13;48,735;M2
+2026-04;ziemniaki za 1 kg;2,07;2,1613;M2
+2026-05;cebula za 1 kg;3,09;3,5169;M2
+2026-05;chleb pszenno-żytni za 0.5 kg;5,54;5,7195;M2
+2026-05;cukier biały kryształ za 1 kg;2,72;2,7904;M2
+2026-05;jaja kurze świeże za 1 szt;1,19;1,2443;M2
+2026-05;kasza jęczmienna za 0.5 kg;3,66;3,7744;M2
+2026-05;kiełbasa wędzona za 1 kg;33,37;34,548;M2
+2026-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,17;6,5637;M2
+2026-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,86;23,9605;M2
+2026-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,11;4,2506;M2
+2026-05;mąka pszenna za 1 kg;3,61;3,7163;M2
+2026-05;pomarańcze za 1 kg;7,38;7,5477;M2
+2026-05;ser twarogowy półtłusty za 1 kg;21,37;21,9762;M2
+2026-05;sok jabłkowy za 1 l;5,38;5,5478;M2
+2026-05;szynka wieprzowa gotowana za 1 kg;47,04;48,524;M2
+2026-05;ziemniaki za 1 kg;2,14;2,2684;M2
+2026-06;cebula za 1 kg;3,08;3,3465;M2
+2026-06;chleb pszenno-żytni za 0.5 kg;5,53;5,7013;M2
+2026-06;cukier biały kryształ za 1 kg;2,78;2,7755;M2
+2026-06;jaja kurze świeże za 1 szt;1,19;1,2122;M2
+2026-06;kasza jęczmienna za 0.5 kg;3,66;3,7554;M2
+2026-06;kiełbasa wędzona za 1 kg;33,13;34,123;M2
+2026-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,3297;M2
+2026-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;23,0549;M2
+2026-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,14;4,2119;M2
+2026-06;mąka pszenna za 1 kg;3,63;3,694;M2
+2026-06;pomarańcze za 1 kg;7,53;7,6468;M2
+2026-06;ser twarogowy półtłusty za 1 kg;21,41;21,8018;M2
+2026-06;sok jabłkowy za 1 l;5,33;5,5446;M2
+2026-06;szynka wieprzowa gotowana za 1 kg;46,88;48,212;M2
+2026-06;ziemniaki za 1 kg;3,18;2,2642;M2
+2026-07;cebula za 1 kg;3,37;3,008;M2
+2026-07;chleb pszenno-żytni za 0.5 kg;5,53;5,5373;M2
+2026-07;cukier biały kryształ za 1 kg;2,75;2,784;M2
+2026-07;jaja kurze świeże za 1 szt;1,19;1,1906;M2
+2026-07;kasza jęczmienna za 0.5 kg;3,64;3,6598;M2
+2026-07;kiełbasa wędzona za 1 kg;32,99;33,0207;M2
+2026-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,99;6,1938;M2
+2026-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;21,68;22,063;M2
+2026-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,06;4,1645;M2
+2026-07;mąka pszenna za 1 kg;3,59;3,6064;M2
+2026-07;pomarańcze za 1 kg;7,39;7,5868;M2
+2026-07;ser twarogowy półtłusty za 1 kg;21,37;21,4212;M2
+2026-07;sok jabłkowy za 1 l;5,34;5,3166;M2
+2026-07;szynka wieprzowa gotowana za 1 kg;46,85;46,9257;M2
+2026-07;ziemniaki za 1 kg;2,66;3,131;M2
+2026-08;cebula za 1 kg;3,28;3,3193;M2
+2026-08;chleb pszenno-żytni za 0.5 kg;5,54;5,6125;M2
+2026-08;cukier biały kryształ za 1 kg;2,69;2,7344;M2
+2026-08;jaja kurze świeże za 1 szt;1,18;1,2033;M2
+2026-08;kasza jęczmienna za 0.5 kg;3,66;3,6789;M2
+2026-08;kiełbasa wędzona za 1 kg;32,81;33,471;M2
+2026-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,98;6,0624;M2
+2026-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,08;21,6617;M2
+2026-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,03;4,0782;M2
+2026-08;mąka pszenna za 1 kg;3,61;3,614;M2
+2026-08;pomarańcze za 1 kg;7,47;7,5384;M2
+2026-08;ser twarogowy półtłusty za 1 kg;21,32;21,6261;M2
+2026-08;sok jabłkowy za 1 l;5,39;5,4268;M2
+2026-08;szynka wieprzowa gotowana za 1 kg;46,91;47,3086;M2
+2026-08;ziemniaki za 1 kg;2,25;2,4659;M2
+2026-09;cebula za 1 kg;3,21;3,1377;M2
+2026-09;chleb pszenno-żytni za 0.5 kg;5,55;5,6383;M2
+2026-09;cukier biały kryształ za 1 kg;2,64;2,73;M2
+2026-09;jaja kurze świeże za 1 szt;1,17;1,1952;M2
+2026-09;kasza jęczmienna za 0.5 kg;3,66;3,7098;M2
+2026-09;kiełbasa wędzona za 1 kg;33,34;33,297;M2
+2026-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,08;6,1273;M2
+2026-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,91;22,4775;M2
+2026-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;3,98;4,0788;M2
+2026-09;mąka pszenna za 1 kg;3,58;3,6532;M2
+2026-09;pomarańcze za 1 kg;7,21;7,482;M2
+2026-09;ser twarogowy półtłusty za 1 kg;21,43;21,5627;M2
+2026-09;sok jabłkowy za 1 l;5,31;5,4545;M2
+2026-09;szynka wieprzowa gotowana za 1 kg;46,62;47,4489;M2
+2026-09;ziemniaki za 1 kg;2,13;2,1544;M2
+2026-10;cebula za 1 kg;3,23;3,1394;M2
+2026-10;chleb pszenno-żytni za 0.5 kg;5,57;5,5853;M2
+2026-10;cukier biały kryształ za 1 kg;2,65;2,651;M2
+2026-10;jaja kurze świeże za 1 szt;1,17;1,1731;M2
+2026-10;kasza jęczmienna za 0.5 kg;3,62;3,671;M2
+2026-10;kiełbasa wędzona za 1 kg;33,44;33,6371;M2
+2026-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,121;M2
+2026-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,51;22,8838;M2
+2026-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,0;3,987;M2
+2026-10;mąka pszenna za 1 kg;3,61;3,5627;M2
+2026-10;pomarańcze za 1 kg;7,06;7,0624;M2
+2026-10;ser twarogowy półtłusty za 1 kg;21,25;21,6331;M2
+2026-10;sok jabłkowy za 1 l;5,3;5,31;M2
+2026-10;szynka wieprzowa gotowana za 1 kg;46,18;46,7783;M2
+2026-10;ziemniaki za 1 kg;2,05;2,0517;M2
+2025-01;cebula za 1 kg;3,58;3,6856;M3
+2025-02;cebula za 1 kg;3,67;3,5295;M3
+2025-03;cebula za 1 kg;3,64;3,7731;M3
+2025-04;cebula za 1 kg;3,65;3,5934;M3
+2025-05;cebula za 1 kg;4,26;3,6604;M3
+2025-06;cebula za 1 kg;4,83;4,7804;M3
+2025-07;cebula za 1 kg;4,55;4,9331;M3
+2025-08;cebula za 1 kg;4,09;4,1669;M3
+2025-09;cebula za 1 kg;3,62;3,8935;M3
+2025-10;cebula za 1 kg;3,47;3,3108;M3
+2025-11;cebula za 1 kg;3,3;3,5544;M3
+2025-12;cebula za 1 kg;3,17;3,1675;M3
+2026-01;cebula za 1 kg;3,13;3,1052;M3
+2026-02;cebula za 1 kg;3,14;3,1637;M3
+2026-03;cebula za 1 kg;3,2;3,1148;M3
+2026-04;cebula za 1 kg;3,18;3,2597;M3
+2026-05;cebula za 1 kg;3,09;3,3348;M3
+2026-06;cebula za 1 kg;3,08;3,0866;M3
+2026-07;cebula za 1 kg;3,37;2,9329;M3
+2026-08;cebula za 1 kg;3,28;3,5183;M3
+2026-09;cebula za 1 kg;3,21;3,0424;M3
+2026-10;cebula za 1 kg;3,23;3,2571;M3
+2025-01;chleb pszenno-żytni za 0.5 kg;5,28;5,2423;M3
+2025-02;chleb pszenno-żytni za 0.5 kg;5,32;5,3023;M3
+2025-03;chleb pszenno-żytni za 0.5 kg;5,34;5,3457;M3
+2025-04;chleb pszenno-żytni za 0.5 kg;5,35;5,3787;M3
+2025-05;chleb pszenno-żytni za 0.5 kg;5,37;5,3585;M3
+2025-06;chleb pszenno-żytni za 0.5 kg;5,4;5,384;M3
+2025-07;chleb pszenno-żytni za 0.5 kg;5,39;5,4174;M3
+2025-08;chleb pszenno-żytni za 0.5 kg;5,41;5,3972;M3
+2025-09;chleb pszenno-żytni za 0.5 kg;5,42;5,4192;M3
+2025-10;chleb pszenno-żytni za 0.5 kg;5,42;5,4303;M3
+2025-11;chleb pszenno-żytni za 0.5 kg;5,43;5,4279;M3
+2025-12;chleb pszenno-żytni za 0.5 kg;5,45;5,4356;M3
+2026-01;chleb pszenno-żytni za 0.5 kg;5,45;5,4641;M3
+2026-02;chleb pszenno-żytni za 0.5 kg;5,47;5,4579;M3
+2026-03;chleb pszenno-żytni za 0.5 kg;5,49;5,4798;M3
+2026-04;chleb pszenno-żytni za 0.5 kg;5,53;5,5017;M3
+2026-05;chleb pszenno-żytni za 0.5 kg;5,54;5,5509;M3
+2026-06;chleb pszenno-żytni za 0.5 kg;5,53;5,5567;M3
+2026-07;chleb pszenno-żytni za 0.5 kg;5,53;5,5335;M3
+2026-08;chleb pszenno-żytni za 0.5 kg;5,54;5,5345;M3
+2026-09;chleb pszenno-żytni za 0.5 kg;5,55;5,5453;M3
+2026-10;chleb pszenno-żytni za 0.5 kg;5,57;5,5556;M3
+2025-01;cukier biały kryształ za 1 kg;3,48;3,4347;M3
+2025-02;cukier biały kryształ za 1 kg;3,4;3,3726;M3
+2025-03;cukier biały kryształ za 1 kg;3,31;3,3147;M3
+2025-04;cukier biały kryształ za 1 kg;3,3;3,2323;M3
+2025-05;cukier biały kryształ za 1 kg;3,3;3,2478;M3
+2025-06;cukier biały kryształ za 1 kg;3,28;3,2617;M3
+2025-07;cukier biały kryształ za 1 kg;3,26;3,2489;M3
+2025-08;cukier biały kryształ za 1 kg;3,16;3,2344;M3
+2025-09;cukier biały kryształ za 1 kg;3,2;3,1226;M3
+2025-10;cukier biały kryształ za 1 kg;3,23;3,1778;M3
+2025-11;cukier biały kryształ za 1 kg;3,26;3,2229;M3
+2025-12;cukier biały kryształ za 1 kg;3,16;3,2583;M3
+2026-01;cukier biały kryształ za 1 kg;3,15;3,1434;M3
+2026-02;cukier biały kryształ za 1 kg;3,07;3,1365;M3
+2026-03;cukier biały kryształ za 1 kg;2,82;3,0456;M3
+2026-04;cukier biały kryształ za 1 kg;2,73;2,7589;M3
+2026-05;cukier biały kryształ za 1 kg;2,72;2,6714;M3
+2026-06;cukier biały kryształ za 1 kg;2,78;2,6771;M3
+2026-07;cukier biały kryształ za 1 kg;2,75;2,7611;M3
+2026-08;cukier biały kryształ za 1 kg;2,69;2,7297;M3
+2026-09;cukier biały kryształ za 1 kg;2,64;2,6676;M3
+2026-10;cukier biały kryształ za 1 kg;2,65;2,6153;M3
+2025-01;jaja kurze świeże za 1 szt;1,04;1,0444;M3
+2025-02;jaja kurze świeże za 1 szt;1,05;1,0364;M3
+2025-03;jaja kurze świeże za 1 szt;1,09;1,0562;M3
+2025-04;jaja kurze świeże za 1 szt;1,14;1,1125;M3
+2025-05;jaja kurze świeże za 1 szt;1,16;1,1577;M3
+2025-06;jaja kurze świeże za 1 szt;1,15;1,1621;M3
+2025-07;jaja kurze świeże za 1 szt;1,15;1,1437;M3
+2025-08;jaja kurze świeże za 1 szt;1,15;1,1513;M3
+2025-09;jaja kurze świeże za 1 szt;1,15;1,151;M3
+2025-10;jaja kurze świeże za 1 szt;1,15;1,1494;M3
+2025-11;jaja kurze świeże za 1 szt;1,16;1,1544;M3
+2025-12;jaja kurze świeże za 1 szt;1,17;1,1715;M3
+2026-01;jaja kurze świeże za 1 szt;1,18;1,1724;M3
+2026-02;jaja kurze świeże za 1 szt;1,18;1,1856;M3
+2026-03;jaja kurze świeże za 1 szt;1,2;1,183;M3
+2026-04;jaja kurze świeże za 1 szt;1,2;1,2161;M3
+2026-05;jaja kurze świeże za 1 szt;1,19;1,195;M3
+2026-06;jaja kurze świeże za 1 szt;1,19;1,1849;M3
+2026-07;jaja kurze świeże za 1 szt;1,19;1,1924;M3
+2026-08;jaja kurze świeże za 1 szt;1,18;1,189;M3
+2026-09;jaja kurze świeże za 1 szt;1,17;1,1749;M3
+2026-10;jaja kurze świeże za 1 szt;1,17;1,1667;M3
+2025-01;kasza jęczmienna za 0.5 kg;3,9;3,882;M3
+2025-02;kasza jęczmienna za 0.5 kg;3,92;3,9061;M3
+2025-03;kasza jęczmienna za 0.5 kg;3,89;3,9366;M3
+2025-04;kasza jęczmienna za 0.5 kg;3,9;3,8765;M3
+2025-05;kasza jęczmienna za 0.5 kg;3,86;3,9019;M3
+2025-06;kasza jęczmienna za 0.5 kg;3,87;3,8539;M3
+2025-07;kasza jęczmienna za 0.5 kg;3,85;3,8713;M3
+2025-08;kasza jęczmienna za 0.5 kg;3,84;3,8398;M3
+2025-09;kasza jęczmienna za 0.5 kg;3,81;3,8324;M3
+2025-10;kasza jęczmienna za 0.5 kg;3,79;3,7996;M3
+2025-11;kasza jęczmienna za 0.5 kg;3,76;3,7758;M3
+2025-12;kasza jęczmienna za 0.5 kg;3,7;3,7438;M3
+2026-01;kasza jęczmienna za 0.5 kg;3,7;3,6721;M3
+2026-02;kasza jęczmienna za 0.5 kg;3,69;3,6802;M3
+2026-03;kasza jęczmienna za 0.5 kg;3,69;3,679;M3
+2026-04;kasza jęczmienna za 0.5 kg;3,68;3,6781;M3
+2026-05;kasza jęczmienna za 0.5 kg;3,66;3,6746;M3
+2026-06;kasza jęczmienna za 0.5 kg;3,66;3,6462;M3
+2026-07;kasza jęczmienna za 0.5 kg;3,64;3,6535;M3
+2026-08;kasza jęczmienna za 0.5 kg;3,66;3,6297;M3
+2026-09;kasza jęczmienna za 0.5 kg;3,66;3,6597;M3
+2026-10;kasza jęczmienna za 0.5 kg;3,62;3,6589;M3
+2025-01;kiełbasa wędzona za 1 kg;32,55;32,0704;M3
+2025-02;kiełbasa wędzona za 1 kg;32,9;32,669;M3
+2025-03;kiełbasa wędzona za 1 kg;32,54;33,0729;M3
+2025-04;kiełbasa wędzona za 1 kg;32,79;32,5158;M3
+2025-05;kiełbasa wędzona za 1 kg;32,8;32,8707;M3
+2025-06;kiełbasa wędzona za 1 kg;32,84;32,8784;M3
+2025-07;kiełbasa wędzona za 1 kg;32,73;32,939;M3
+2025-08;kiełbasa wędzona za 1 kg;33,09;32,7284;M3
+2025-09;kiełbasa wędzona za 1 kg;33,23;33,1904;M3
+2025-10;kiełbasa wędzona za 1 kg;33,4;33,3203;M3
+2025-11;kiełbasa wędzona za 1 kg;33,39;33,5022;M3
+2025-12;kiełbasa wędzona za 1 kg;33,28;33,4984;M3
+2026-01;kiełbasa wędzona za 1 kg;33,35;33,2762;M3
+2026-02;kiełbasa wędzona za 1 kg;33,41;33,372;M3
+2026-03;kiełbasa wędzona za 1 kg;33,34;33,4904;M3
+2026-04;kiełbasa wędzona za 1 kg;33,56;33,3395;M3
+2026-05;kiełbasa wędzona za 1 kg;33,37;33,6252;M3
+2026-06;kiełbasa wędzona za 1 kg;33,13;33,3732;M3
+2026-07;kiełbasa wędzona za 1 kg;32,99;33,09;M3
+2026-08;kiełbasa wędzona za 1 kg;32,81;32,8956;M3
+2026-09;kiełbasa wędzona za 1 kg;33,34;32,7162;M3
+2026-10;kiełbasa wędzona za 1 kg;33,44;33,3863;M3
+2025-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,61;10,0303;M3
+2025-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,31;9,7127;M3
+2025-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,13;9,2004;M3
+2025-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,23;9,1117;M3
+2025-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,15;9,2082;M3
+2025-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,1254;M3
+2025-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,0483;M3
+2025-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,96;9,0913;M3
+2025-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,94;8,9901;M3
+2025-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,71;8,9813;M3
+2025-11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,43;8,5416;M3
+2025-12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,2;8,3816;M3
+2026-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;7,6;7,9115;M3
+2026-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,77;7,1249;M3
+2026-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,49;6,2202;M3
+2026-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,36;6,2262;M3
+2026-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,17;6,1566;M3
+2026-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,0045;M3
+2026-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,99;6,0672;M3
+2026-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,98;5,8669;M3
+2026-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,08;5,953;M3
+2026-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,0591;M3
+2025-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,03;25,8704;M3
+2025-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,69;25,5301;M3
+2025-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,65;24,6122;M3
+2025-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,19;25,4131;M3
+2025-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,35;26,2539;M3
+2025-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,64;26,178;M3
+2025-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,3;25,353;M3
+2025-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,01;25,3865;M3
+2025-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,08;24,6903;M3
+2025-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,5;25,3719;M3
+2025-11;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,54;24,1264;M3
+2025-12;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,44;23,6047;M3
+2026-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,57;23,4489;M3
+2026-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,39;23,0984;M3
+2026-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,1111;M3
+2026-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,09;23,2586;M3
+2026-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,86;22,9353;M3
+2026-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,6967;M3
+2026-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;21,68;21,9625;M3
+2026-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,08;21,6414;M3
+2026-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,91;22,1416;M3
+2026-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,51;22,8019;M3
+2025-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,42;4,4019;M3
+2025-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,4383;M3
+2025-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,4678;M3
+2025-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,41;4,3283;M3
+2025-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,4131;M3
+2025-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,43;4,4601;M3
+2025-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,45;4,4361;M3
+2025-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,4;4,4596;M3
+2025-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,3999;M3
+2025-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,35;4,3378;M3
+2025-11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,36;4,3368;M3
+2025-12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,31;4,3543;M3
+2026-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,3;4,29;M3
+2026-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,28;4,2842;M3
+2026-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,17;4,2822;M3
+2026-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,12;4,119;M3
+2026-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,11;4,0749;M3
+2026-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,14;4,0863;M3
+2026-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,06;4,1276;M3
+2026-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,03;4,0433;M3
+2026-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;3,98;4,0077;M3
+2026-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,0;3,9502;M3
+2025-01;mąka pszenna za 1 kg;3,82;4,043;M3
+2025-02;mąka pszenna za 1 kg;3,83;3,7701;M3
+2025-03;mąka pszenna za 1 kg;3,78;3,8027;M3
+2025-04;mąka pszenna za 1 kg;3,74;3,7482;M3
+2025-05;mąka pszenna za 1 kg;3,79;3,7063;M3
+2025-06;mąka pszenna za 1 kg;3,8;3,7823;M3
+2025-07;mąka pszenna za 1 kg;3,75;3,7996;M3
+2025-08;mąka pszenna za 1 kg;3,75;3,7379;M3
+2025-09;mąka pszenna za 1 kg;3,74;3,7395;M3
+2025-10;mąka pszenna za 1 kg;3,7;3,7308;M3
+2025-11;mąka pszenna za 1 kg;3,72;3,7076;M3
+2025-12;mąka pszenna za 1 kg;3,74;3,7101;M3
+2026-01;mąka pszenna za 1 kg;3,7;3,7424;M3
+2026-02;mąka pszenna za 1 kg;3,69;3,6889;M3
+2026-03;mąka pszenna za 1 kg;3,67;3,6967;M3
+2026-04;mąka pszenna za 1 kg;3,61;3,67;M3
+2026-05;mąka pszenna za 1 kg;3,61;3,5759;M3
+2026-06;mąka pszenna za 1 kg;3,63;3,5965;M3
+2026-07;mąka pszenna za 1 kg;3,59;3,6409;M3
+2026-08;mąka pszenna za 1 kg;3,61;3,578;M3
+2026-09;mąka pszenna za 1 kg;3,58;3,6088;M3
+2026-10;mąka pszenna za 1 kg;3,61;3,582;M3
+2025-01;pomarańcze za 1 kg;7,39;7,22;M3
+2025-02;pomarańcze za 1 kg;7,33;7,2681;M3
+2025-03;pomarańcze za 1 kg;7,17;7,1735;M3
+2025-04;pomarańcze za 1 kg;7,53;7,2231;M3
+2025-05;pomarańcze za 1 kg;7,73;7,7051;M3
+2025-06;pomarańcze za 1 kg;7,93;7,8427;M3
+2025-07;pomarańcze za 1 kg;8,02;8,1376;M3
+2025-08;pomarańcze za 1 kg;8,27;7,9944;M3
+2025-09;pomarańcze za 1 kg;8,02;8,5142;M3
+2025-10;pomarańcze za 1 kg;7,73;7,9132;M3
+2025-11;pomarańcze za 1 kg;7,29;7,3927;M3
+2025-12;pomarańcze za 1 kg;6,94;6,9553;M3
+2026-01;pomarańcze za 1 kg;7,12;7,146;M3
+2026-02;pomarańcze za 1 kg;7,37;7,0649;M3
+2026-03;pomarańcze za 1 kg;7,47;7,4145;M3
+2026-04;pomarańcze za 1 kg;7,3;7,6274;M3
+2026-05;pomarańcze za 1 kg;7,38;7,298;M3
+2026-06;pomarańcze za 1 kg;7,53;7,5752;M3
+2026-07;pomarańcze za 1 kg;7,39;7,521;M3
+2026-08;pomarańcze za 1 kg;7,47;7,5025;M3
+2026-09;pomarańcze za 1 kg;7,21;7,3315;M3
+2026-10;pomarańcze za 1 kg;7,06;7,0029;M3
+2025-01;ser twarogowy półtłusty za 1 kg;21,43;21,1783;M3
+2025-02;ser twarogowy półtłusty za 1 kg;21,23;21,5051;M3
+2025-03;ser twarogowy półtłusty za 1 kg;21,42;21,2367;M3
+2025-04;ser twarogowy półtłusty za 1 kg;21,35;21,5809;M3
+2025-05;ser twarogowy półtłusty za 1 kg;21,64;21,4005;M3
+2025-06;ser twarogowy półtłusty za 1 kg;21,39;21,6942;M3
+2025-07;ser twarogowy półtłusty za 1 kg;21,38;21,3731;M3
+2025-08;ser twarogowy półtłusty za 1 kg;21,44;21,3664;M3
+2025-09;ser twarogowy półtłusty za 1 kg;21,32;21,4802;M3
+2025-10;ser twarogowy półtłusty za 1 kg;21,54;21,3181;M3
+2025-11;ser twarogowy półtłusty za 1 kg;21,39;21,5126;M3
+2025-12;ser twarogowy półtłusty za 1 kg;21,34;21,4207;M3
+2026-01;ser twarogowy półtłusty za 1 kg;21,31;21,39;M3
+2026-02;ser twarogowy półtłusty za 1 kg;21,41;21,226;M3
+2026-03;ser twarogowy półtłusty za 1 kg;21,38;21,4542;M3
+2026-04;ser twarogowy półtłusty za 1 kg;21,25;21,3525;M3
+2026-05;ser twarogowy półtłusty za 1 kg;21,37;21,2744;M3
+2026-06;ser twarogowy półtłusty za 1 kg;21,41;21,3086;M3
+2026-07;ser twarogowy półtłusty za 1 kg;21,37;21,423;M3
+2026-08;ser twarogowy półtłusty za 1 kg;21,32;21,3836;M3
+2026-09;ser twarogowy półtłusty za 1 kg;21,43;21,2813;M3
+2026-10;ser twarogowy półtłusty za 1 kg;21,25;21,4979;M3
+2025-01;sok jabłkowy za 1 l;5,06;4,9757;M3
+2025-02;sok jabłkowy za 1 l;5,23;5,0722;M3
+2025-03;sok jabłkowy za 1 l;5,28;5,2496;M3
+2025-04;sok jabłkowy za 1 l;5,32;5,2905;M3
+2025-05;sok jabłkowy za 1 l;5,43;5,3248;M3
+2025-06;sok jabłkowy za 1 l;5,52;5,4415;M3
+2025-07;sok jabłkowy za 1 l;5,52;5,5265;M3
+2025-08;sok jabłkowy za 1 l;5,59;5,5162;M3
+2025-09;sok jabłkowy za 1 l;5,55;5,6;M3
+2025-10;sok jabłkowy za 1 l;5,55;5,549;M3
+2025-11;sok jabłkowy za 1 l;5,49;5,5539;M3
+2025-12;sok jabłkowy za 1 l;5,47;5,4836;M3
+2026-01;sok jabłkowy za 1 l;5,44;5,4781;M3
+2026-02;sok jabłkowy za 1 l;5,45;5,4523;M3
+2026-03;sok jabłkowy za 1 l;5,46;5,4555;M3
+2026-04;sok jabłkowy za 1 l;5,37;5,4639;M3
+2026-05;sok jabłkowy za 1 l;5,38;5,3717;M3
+2026-06;sok jabłkowy za 1 l;5,33;5,3916;M3
+2026-07;sok jabłkowy za 1 l;5,34;5,3235;M3
+2026-08;sok jabłkowy za 1 l;5,39;5,3499;M3
+2026-09;sok jabłkowy za 1 l;5,31;5,3889;M3
+2026-10;sok jabłkowy za 1 l;5,3;5,3021;M3
+2025-01;szynka wieprzowa gotowana za 1 kg;45,31;44,9925;M3
+2025-02;szynka wieprzowa gotowana za 1 kg;45,48;45,5304;M3
+2025-03;szynka wieprzowa gotowana za 1 kg;45,49;45,5964;M3
+2025-04;szynka wieprzowa gotowana za 1 kg;45,71;45,6647;M3
+2025-05;szynka wieprzowa gotowana za 1 kg;45,71;45,8419;M3
+2025-06;szynka wieprzowa gotowana za 1 kg;45,96;45,8088;M3
+2025-07;szynka wieprzowa gotowana za 1 kg;46,2;46,1073;M3
+2025-08;szynka wieprzowa gotowana za 1 kg;46,18;46,3183;M3
+2025-09;szynka wieprzowa gotowana za 1 kg;45,97;46,232;M3
+2025-10;szynka wieprzowa gotowana za 1 kg;46,15;46,0219;M3
+2025-11;szynka wieprzowa gotowana za 1 kg;46,5;46,2123;M3
+2025-12;szynka wieprzowa gotowana za 1 kg;45,62;46,6082;M3
+2026-01;szynka wieprzowa gotowana za 1 kg;47,04;45,5269;M3
+2026-02;szynka wieprzowa gotowana za 1 kg;46,75;47,2822;M3
+2026-03;szynka wieprzowa gotowana za 1 kg;46,69;46,8461;M3
+2026-04;szynka wieprzowa gotowana za 1 kg;47,13;46,7598;M3
+2026-05;szynka wieprzowa gotowana za 1 kg;47,04;47,2656;M3
+2026-06;szynka wieprzowa gotowana za 1 kg;46,88;47,134;M3
+2026-07;szynka wieprzowa gotowana za 1 kg;46,85;46,9109;M3
+2026-08;szynka wieprzowa gotowana za 1 kg;46,91;46,8477;M3
+2026-09;szynka wieprzowa gotowana za 1 kg;46,62;46,9085;M3
+2026-10;szynka wieprzowa gotowana za 1 kg;46,18;46,5796;M3
+2025-01;ziemniaki za 1 kg;2,67;2,8648;M3
+2025-02;ziemniaki za 1 kg;2,7;2,5669;M3
+2025-03;ziemniaki za 1 kg;2,7;2,8028;M3
+2025-04;ziemniaki za 1 kg;2,68;2,7685;M3
+2025-05;ziemniaki za 1 kg;3,09;2,9542;M3
+2025-06;ziemniaki za 1 kg;3,29;3,6926;M3
+2025-07;ziemniaki za 1 kg;2,53;2,373;M3
+2025-08;ziemniaki za 1 kg;2,3;2,2654;M3
+2025-09;ziemniaki za 1 kg;2,22;2,2672;M3
+2025-10;ziemniaki za 1 kg;2,12;2,1456;M3
+2025-11;ziemniaki za 1 kg;2,04;2,1132;M3
+2025-12;ziemniaki za 1 kg;2,0;2,1074;M3
+2026-01;ziemniaki za 1 kg;2,08;1,9531;M3
+2026-02;ziemniaki za 1 kg;2,03;2,1662;M3
+2026-03;ziemniaki za 1 kg;2,08;1,959;M3
+2026-04;ziemniaki za 1 kg;2,07;2,1304;M3
+2026-05;ziemniaki za 1 kg;2,14;2,3605;M3
+2026-06;ziemniaki za 1 kg;3,18;2,217;M3
+2026-07;ziemniaki za 1 kg;2,66;2,9918;M3
+2026-08;ziemniaki za 1 kg;2,25;2,242;M3
+2026-09;ziemniaki za 1 kg;2,13;2,2397;M3
+2026-10;ziemniaki za 1 kg;2,05;1,9913;M3
+2025-01;cebula za 1 kg;3,58;3,6867;M4
+2025-02;cebula za 1 kg;3,67;3,5292;M4
+2025-03;cebula za 1 kg;3,64;3,7687;M4
+2025-04;cebula za 1 kg;3,65;3,5919;M4
+2025-05;cebula za 1 kg;4,26;3,6667;M4
+2025-06;cebula za 1 kg;4,83;4,7801;M4
+2025-07;cebula za 1 kg;4,55;4,9272;M4
+2025-08;cebula za 1 kg;4,09;4,1698;M4
+2025-09;cebula za 1 kg;3,62;3,8882;M4
+2025-10;cebula za 1 kg;3,47;3,3191;M4
+2025-11;cebula za 1 kg;3,3;3,5512;M4
+2025-12;cebula za 1 kg;3,17;3,1708;M4
+2026-01;cebula za 1 kg;3,13;3,0934;M4
+2026-02;cebula za 1 kg;3,14;3,175;M4
+2026-03;cebula za 1 kg;3,2;3,1146;M4
+2026-04;cebula za 1 kg;3,18;3,2515;M4
+2026-05;cebula za 1 kg;3,09;3,3101;M4
+2026-06;cebula za 1 kg;3,08;3,1;M4
+2026-07;cebula za 1 kg;3,37;2,9687;M4
+2026-08;cebula za 1 kg;3,28;3,4917;M4
+2026-09;cebula za 1 kg;3,21;3,0506;M4
+2026-10;cebula za 1 kg;3,23;3,2671;M4
+2025-01;chleb pszenno-żytni za 0.5 kg;5,28;5,2367;M4
+2025-02;chleb pszenno-żytni za 0.5 kg;5,32;5,3077;M4
+2025-03;chleb pszenno-żytni za 0.5 kg;5,34;5,3456;M4
+2025-04;chleb pszenno-żytni za 0.5 kg;5,35;5,4029;M4
+2025-05;chleb pszenno-żytni za 0.5 kg;5,37;5,3392;M4
+2025-06;chleb pszenno-żytni za 0.5 kg;5,4;5,3878;M4
+2025-07;chleb pszenno-żytni za 0.5 kg;5,39;5,4237;M4
+2025-08;chleb pszenno-żytni za 0.5 kg;5,41;5,3861;M4
+2025-09;chleb pszenno-żytni za 0.5 kg;5,42;5,4193;M4
+2025-10;chleb pszenno-żytni za 0.5 kg;5,42;5,4318;M4
+2025-11;chleb pszenno-żytni za 0.5 kg;5,43;5,422;M4
+2025-12;chleb pszenno-żytni za 0.5 kg;5,45;5,445;M4
+2026-01;chleb pszenno-żytni za 0.5 kg;5,45;5,4693;M4
+2026-02;chleb pszenno-żytni za 0.5 kg;5,47;5,4604;M4
+2026-03;chleb pszenno-żytni za 0.5 kg;5,49;5,4719;M4
+2026-04;chleb pszenno-żytni za 0.5 kg;5,53;5,6034;M4
+2026-05;chleb pszenno-żytni za 0.5 kg;5,54;5,491;M4
+2026-06;chleb pszenno-żytni za 0.5 kg;5,53;5,552;M4
+2026-07;chleb pszenno-żytni za 0.5 kg;5,53;5,4271;M4
+2026-08;chleb pszenno-żytni za 0.5 kg;5,54;5,6059;M4
+2026-09;chleb pszenno-żytni za 0.5 kg;5,55;5,5396;M4
+2026-10;chleb pszenno-żytni za 0.5 kg;5,57;5,5419;M4
+2025-01;cukier biały kryształ za 1 kg;3,48;3,4313;M4
+2025-02;cukier biały kryształ za 1 kg;3,4;3,3633;M4
+2025-03;cukier biały kryształ za 1 kg;3,31;3,3337;M4
+2025-04;cukier biały kryształ za 1 kg;3,3;3,2481;M4
+2025-05;cukier biały kryształ za 1 kg;3,3;3,2368;M4
+2025-06;cukier biały kryształ za 1 kg;3,28;3,26;M4
+2025-07;cukier biały kryształ za 1 kg;3,26;3,2534;M4
+2025-08;cukier biały kryształ za 1 kg;3,16;3,2321;M4
+2025-09;cukier biały kryształ za 1 kg;3,2;3,144;M4
+2025-10;cukier biały kryształ za 1 kg;3,23;3,161;M4
+2025-11;cukier biały kryształ za 1 kg;3,26;3,2302;M4
+2025-12;cukier biały kryształ za 1 kg;3,16;3,2488;M4
+2026-01;cukier biały kryształ za 1 kg;3,15;3,1853;M4
+2026-02;cukier biały kryształ za 1 kg;3,07;3,1186;M4
+2026-03;cukier biały kryształ za 1 kg;2,82;3,0275;M4
+2026-04;cukier biały kryształ za 1 kg;2,73;2,7733;M4
+2026-05;cukier biały kryształ za 1 kg;2,72;2,7743;M4
+2026-06;cukier biały kryształ za 1 kg;2,78;2,6727;M4
+2026-07;cukier biały kryształ za 1 kg;2,75;2,6222;M4
+2026-08;cukier biały kryształ za 1 kg;2,69;2,7423;M4
+2026-09;cukier biały kryształ za 1 kg;2,64;2,6871;M4
+2026-10;cukier biały kryształ za 1 kg;2,65;2,5744;M4
+2025-01;jaja kurze świeże za 1 szt;1,04;1,0463;M4
+2025-02;jaja kurze świeże za 1 szt;1,05;1,051;M4
+2025-03;jaja kurze świeże za 1 szt;1,09;1,0547;M4
+2025-04;jaja kurze świeże za 1 szt;1,14;1,1129;M4
+2025-05;jaja kurze świeże za 1 szt;1,16;1,1619;M4
+2025-06;jaja kurze świeże za 1 szt;1,15;1,1728;M4
+2025-07;jaja kurze świeże za 1 szt;1,15;1,149;M4
+2025-08;jaja kurze świeże za 1 szt;1,15;1,1456;M4
+2025-09;jaja kurze świeże za 1 szt;1,15;1,1519;M4
+2025-10;jaja kurze świeże za 1 szt;1,15;1,1509;M4
+2025-11;jaja kurze świeże za 1 szt;1,16;1,1507;M4
+2025-12;jaja kurze świeże za 1 szt;1,17;1,1736;M4
+2026-01;jaja kurze świeże za 1 szt;1,18;1,1715;M4
+2026-02;jaja kurze świeże za 1 szt;1,18;1,1869;M4
+2026-03;jaja kurze świeże za 1 szt;1,2;1,1826;M4
+2026-04;jaja kurze świeże za 1 szt;1,2;1,2433;M4
+2026-05;jaja kurze świeże za 1 szt;1,19;1,173;M4
+2026-06;jaja kurze świeże za 1 szt;1,19;1,1888;M4
+2026-07;jaja kurze świeże za 1 szt;1,19;1,1674;M4
+2026-08;jaja kurze świeże za 1 szt;1,18;1,2134;M4
+2026-09;jaja kurze świeże za 1 szt;1,17;1,1679;M4
+2026-10;jaja kurze świeże za 1 szt;1,17;1,1629;M4
+2025-01;kasza jęczmienna za 0.5 kg;3,9;3,8708;M4
+2025-02;kasza jęczmienna za 0.5 kg;3,92;3,9086;M4
+2025-03;kasza jęczmienna za 0.5 kg;3,89;3,9346;M4
+2025-04;kasza jęczmienna za 0.5 kg;3,9;3,8841;M4
+2025-05;kasza jęczmienna za 0.5 kg;3,86;3,8937;M4
+2025-06;kasza jęczmienna za 0.5 kg;3,87;3,856;M4
+2025-07;kasza jęczmienna za 0.5 kg;3,85;3,8784;M4
+2025-08;kasza jęczmienna za 0.5 kg;3,84;3,8325;M4
+2025-09;kasza jęczmienna za 0.5 kg;3,81;3,8354;M4
+2025-10;kasza jęczmienna za 0.5 kg;3,79;3,7968;M4
+2025-11;kasza jęczmienna za 0.5 kg;3,76;3,7736;M4
+2025-12;kasza jęczmienna za 0.5 kg;3,7;3,7493;M4
+2026-01;kasza jęczmienna za 0.5 kg;3,7;3,6746;M4
+2026-02;kasza jęczmienna za 0.5 kg;3,69;3,6799;M4
+2026-03;kasza jęczmienna za 0.5 kg;3,69;3,67;M4
+2026-04;kasza jęczmienna za 0.5 kg;3,68;3,7615;M4
+2026-05;kasza jęczmienna za 0.5 kg;3,66;3,6415;M4
+2026-06;kasza jęczmienna za 0.5 kg;3,66;3,6416;M4
+2026-07;kasza jęczmienna za 0.5 kg;3,64;3,5579;M4
+2026-08;kasza jęczmienna za 0.5 kg;3,66;3,6773;M4
+2026-09;kasza jęczmienna za 0.5 kg;3,66;3,6582;M4
+2026-10;kasza jęczmienna za 0.5 kg;3,62;3,6444;M4
+2025-01;kiełbasa wędzona za 1 kg;32,55;31,989;M4
+2025-02;kiełbasa wędzona za 1 kg;32,9;32,6782;M4
+2025-03;kiełbasa wędzona za 1 kg;32,54;33,0824;M4
+2025-04;kiełbasa wędzona za 1 kg;32,79;32,6115;M4
+2025-05;kiełbasa wędzona za 1 kg;32,8;32,8136;M4
+2025-06;kiełbasa wędzona za 1 kg;32,84;32,8762;M4
+2025-07;kiełbasa wędzona za 1 kg;32,73;32,9361;M4
+2025-08;kiełbasa wędzona za 1 kg;33,09;32,6949;M4
+2025-09;kiełbasa wędzona za 1 kg;33,23;33,2175;M4
+2025-10;kiełbasa wędzona za 1 kg;33,4;33,3129;M4
+2025-11;kiełbasa wędzona za 1 kg;33,39;33,498;M4
+2025-12;kiełbasa wędzona za 1 kg;33,28;33,4926;M4
+2026-01;kiełbasa wędzona za 1 kg;33,35;33,3585;M4
+2026-02;kiełbasa wędzona za 1 kg;33,41;33,3705;M4
+2026-03;kiełbasa wędzona za 1 kg;33,34;33,39;M4
+2026-04;kiełbasa wędzona za 1 kg;33,56;33,8354;M4
+2026-05;kiełbasa wędzona za 1 kg;33,37;33,5102;M4
+2026-06;kiełbasa wędzona za 1 kg;33,13;33,3291;M4
+2026-07;kiełbasa wędzona za 1 kg;32,99;32,4258;M4
+2026-08;kiełbasa wędzona za 1 kg;32,81;33,1945;M4
+2026-09;kiełbasa wędzona za 1 kg;33,34;32,7143;M4
+2026-10;kiełbasa wędzona za 1 kg;33,44;33,2919;M4
+2025-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,61;10,0049;M4
+2025-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,31;9,7344;M4
+2025-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,13;9,2306;M4
+2025-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,23;9,1126;M4
+2025-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,15;9,1761;M4
+2025-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,1313;M4
+2025-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;9,08;9,0639;M4
+2025-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,96;9,0627;M4
+2025-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,94;9,0;M4
+2025-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,71;8,9523;M4
+2025-11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,43;8,5437;M4
+2025-12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;8,2;8,3699;M4
+2026-01;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;7,6;7,9693;M4
+2026-02;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,77;7,1257;M4
+2026-03;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,49;6,1966;M4
+2026-04;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,36;6,3985;M4
+2026-05;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,17;6,118;M4
+2026-06;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;5,9713;M4
+2026-07;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,99;5,7661;M4
+2026-08;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;5,98;6,0544;M4
+2026-09;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,08;5,9499;M4
+2026-10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;6,13;6,01;M4
+2025-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,03;25,8225;M4
+2025-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,69;25,5294;M4
+2025-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,65;24,696;M4
+2025-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,19;25,4391;M4
+2025-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;26,35;26,1449;M4
+2025-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,64;26,2398;M4
+2025-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,3;25,4295;M4
+2025-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,01;25,3088;M4
+2025-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;25,08;24,783;M4
+2025-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;24,5;25,3284;M4
+2025-11;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,54;24,0991;M4
+2025-12;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,44;23,666;M4
+2026-01;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,57;23,5565;M4
+2026-02;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,39;23,0959;M4
+2026-03;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,0938;M4
+2026-04;mięso wieprzowe z kością (schab środkowy) za 1 kg;23,09;24,2897;M4
+2026-05;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,86;22,6224;M4
+2026-06;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,32;22,9625;M4
+2026-07;mięso wieprzowe z kością (schab środkowy) za 1 kg;21,68;20,6272;M4
+2026-08;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,08;22,5404;M4
+2026-09;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,91;21,533;M4
+2026-10;mięso wieprzowe z kością (schab środkowy) za 1 kg;22,51;23,1053;M4
+2025-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,42;4,3905;M4
+2025-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,4356;M4
+2025-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,4787;M4
+2025-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,41;4,323;M4
+2025-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,44;4,3996;M4
+2025-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,43;4,4671;M4
+2025-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,45;4,4429;M4
+2025-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,4;4,4543;M4
+2025-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,37;4,4153;M4
+2025-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,35;4,3183;M4
+2025-11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,36;4,34;M4
+2025-12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,31;4,354;M4
+2026-01;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,3;4,3086;M4
+2026-02;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,28;4,2708;M4
+2026-03;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,17;4,2784;M4
+2026-04;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,12;4,1758;M4
+2026-05;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,11;4,0936;M4
+2026-06;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,14;4,0755;M4
+2026-07;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,06;3,9955;M4
+2026-08;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,03;4,0886;M4
+2026-09;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;3,98;4,0227;M4
+2026-10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;4,0;3,9177;M4
+2025-01;mąka pszenna za 1 kg;3,82;4,0235;M4
+2025-02;mąka pszenna za 1 kg;3,83;3,7718;M4
+2025-03;mąka pszenna za 1 kg;3,78;3,8036;M4
+2025-04;mąka pszenna za 1 kg;3,74;3,7519;M4
+2025-05;mąka pszenna za 1 kg;3,79;3,7037;M4
+2025-06;mąka pszenna za 1 kg;3,8;3,7864;M4
+2025-07;mąka pszenna za 1 kg;3,75;3,8069;M4
+2025-08;mąka pszenna za 1 kg;3,75;3,7341;M4
+2025-09;mąka pszenna za 1 kg;3,74;3,742;M4
+2025-10;mąka pszenna za 1 kg;3,7;3,7304;M4
+2025-11;mąka pszenna za 1 kg;3,72;3,7072;M4
+2025-12;mąka pszenna za 1 kg;3,74;3,7143;M4
+2026-01;mąka pszenna za 1 kg;3,7;3,7444;M4
+2026-02;mąka pszenna za 1 kg;3,69;3,6892;M4
+2026-03;mąka pszenna za 1 kg;3,67;3,692;M4
+2026-04;mąka pszenna za 1 kg;3,61;3,7184;M4
+2026-05;mąka pszenna za 1 kg;3,61;3,5605;M4
+2026-06;mąka pszenna za 1 kg;3,63;3,5966;M4
+2026-07;mąka pszenna za 1 kg;3,59;3,5873;M4
+2026-08;mąka pszenna za 1 kg;3,61;3,604;M4
+2026-09;mąka pszenna za 1 kg;3,58;3,6088;M4
+2026-10;mąka pszenna za 1 kg;3,61;3,5722;M4
+2025-01;pomarańcze za 1 kg;7,39;7,2518;M4
+2025-02;pomarańcze za 1 kg;7,33;7,208;M4
+2025-03;pomarańcze za 1 kg;7,17;7,2629;M4
+2025-04;pomarańcze za 1 kg;7,53;7,1741;M4
+2025-05;pomarańcze za 1 kg;7,73;7,7529;M4
+2025-06;pomarańcze za 1 kg;7,93;7,7664;M4
+2025-07;pomarańcze za 1 kg;8,02;8,2374;M4
+2025-08;pomarańcze za 1 kg;8,27;7,8787;M4
+2025-09;pomarańcze za 1 kg;8,02;8,6664;M4
+2025-10;pomarańcze za 1 kg;7,73;7,7427;M4
+2025-11;pomarańcze za 1 kg;7,29;7,554;M4
+2025-12;pomarańcze za 1 kg;6,94;6,7705;M4
+2026-01;pomarańcze za 1 kg;7,12;7,3964;M4
+2026-02;pomarańcze za 1 kg;7,37;6,8449;M4
+2026-03;pomarańcze za 1 kg;7,47;7,6058;M4
+2026-04;pomarańcze za 1 kg;7,3;7,5746;M4
+2026-05;pomarańcze za 1 kg;7,38;7,5421;M4
+2026-06;pomarańcze za 1 kg;7,53;7,4367;M4
+2026-07;pomarańcze za 1 kg;7,39;7,3649;M4
+2026-08;pomarańcze za 1 kg;7,47;7,5635;M4
+2026-09;pomarańcze za 1 kg;7,21;7,2992;M4
+2026-10;pomarańcze za 1 kg;7,06;6,948;M4
+2025-01;ser twarogowy półtłusty za 1 kg;21,43;21,1549;M4
+2025-02;ser twarogowy półtłusty za 1 kg;21,23;21,5046;M4
+2025-03;ser twarogowy półtłusty za 1 kg;21,42;21,2648;M4
+2025-04;ser twarogowy półtłusty za 1 kg;21,35;21,585;M4
+2025-05;ser twarogowy półtłusty za 1 kg;21,64;21,3717;M4
+2025-06;ser twarogowy półtłusty za 1 kg;21,39;21,6914;M4
+2025-07;ser twarogowy półtłusty za 1 kg;21,38;21,383;M4
+2025-08;ser twarogowy półtłusty za 1 kg;21,44;21,3573;M4
+2025-09;ser twarogowy półtłusty za 1 kg;21,32;21,5055;M4
+2025-10;ser twarogowy półtłusty za 1 kg;21,54;21,2928;M4
+2025-11;ser twarogowy półtłusty za 1 kg;21,39;21,5274;M4
+2025-12;ser twarogowy półtłusty za 1 kg;21,34;21,4039;M4
+2026-01;ser twarogowy półtłusty za 1 kg;21,31;21,4362;M4
+2026-02;ser twarogowy półtłusty za 1 kg;21,41;21,2108;M4
+2026-03;ser twarogowy półtłusty za 1 kg;21,38;21,4202;M4
+2026-04;ser twarogowy półtłusty za 1 kg;21,25;21,4115;M4
+2026-05;ser twarogowy półtłusty za 1 kg;21,37;21,3881;M4
+2026-06;ser twarogowy półtłusty za 1 kg;21,41;21,3046;M4
+2026-07;ser twarogowy półtłusty za 1 kg;21,37;21,1958;M4
+2026-08;ser twarogowy półtłusty za 1 kg;21,32;21,4224;M4
+2026-09;ser twarogowy półtłusty za 1 kg;21,43;21,3049;M4
+2026-10;ser twarogowy półtłusty za 1 kg;21,25;21,4356;M4
+2025-01;sok jabłkowy za 1 l;5,06;4,9819;M4
+2025-02;sok jabłkowy za 1 l;5,23;5,0704;M4
+2025-03;sok jabłkowy za 1 l;5,28;5,2481;M4
+2025-04;sok jabłkowy za 1 l;5,32;5,286;M4
+2025-05;sok jabłkowy za 1 l;5,43;5,3307;M4
+2025-06;sok jabłkowy za 1 l;5,52;5,4385;M4
+2025-07;sok jabłkowy za 1 l;5,52;5,5211;M4
+2025-08;sok jabłkowy za 1 l;5,59;5,5213;M4
+2025-09;sok jabłkowy za 1 l;5,55;5,5961;M4
+2025-10;sok jabłkowy za 1 l;5,55;5,5497;M4
+2025-11;sok jabłkowy za 1 l;5,49;5,5561;M4
+2025-12;sok jabłkowy za 1 l;5,47;5,4796;M4
+2026-01;sok jabłkowy za 1 l;5,44;5,473;M4
+2026-02;sok jabłkowy za 1 l;5,45;5,45;M4
+2026-03;sok jabłkowy za 1 l;5,46;5,4594;M4
+2026-04;sok jabłkowy za 1 l;5,37;5,4025;M4
+2026-05;sok jabłkowy za 1 l;5,38;5,3831;M4
+2026-06;sok jabłkowy za 1 l;5,33;5,3834;M4
+2026-07;sok jabłkowy za 1 l;5,34;5,3901;M4
+2026-08;sok jabłkowy za 1 l;5,39;5,3184;M4
+2026-09;sok jabłkowy za 1 l;5,31;5,3968;M4
+2026-10;sok jabłkowy za 1 l;5,3;5,3135;M4
+2025-01;szynka wieprzowa gotowana za 1 kg;45,31;44,888;M4
+2025-02;szynka wieprzowa gotowana za 1 kg;45,48;45,604;M4
+2025-03;szynka wieprzowa gotowana za 1 kg;45,49;45,5674;M4
+2025-04;szynka wieprzowa gotowana za 1 kg;45,71;45,7524;M4
+2025-05;szynka wieprzowa gotowana za 1 kg;45,71;45,753;M4
+2025-06;szynka wieprzowa gotowana za 1 kg;45,96;45,8469;M4
+2025-07;szynka wieprzowa gotowana za 1 kg;46,2;46,2004;M4
+2025-08;szynka wieprzowa gotowana za 1 kg;46,18;46,2245;M4
+2025-09;szynka wieprzowa gotowana za 1 kg;45,97;46,2216;M4
+2025-10;szynka wieprzowa gotowana za 1 kg;46,15;46,0323;M4
+2025-11;szynka wieprzowa gotowana za 1 kg;46,5;46,1602;M4
+2025-12;szynka wieprzowa gotowana za 1 kg;45,62;46,6823;M4
+2026-01;szynka wieprzowa gotowana za 1 kg;47,04;45,543;M4
+2026-02;szynka wieprzowa gotowana za 1 kg;46,75;47,3187;M4
+2026-03;szynka wieprzowa gotowana za 1 kg;46,69;46,7699;M4
+2026-04;szynka wieprzowa gotowana za 1 kg;47,13;47,6051;M4
+2026-05;szynka wieprzowa gotowana za 1 kg;47,04;46,8882;M4
+2026-06;szynka wieprzowa gotowana za 1 kg;46,88;47,0852;M4
+2026-07;szynka wieprzowa gotowana za 1 kg;46,85;45,9804;M4
+2026-08;szynka wieprzowa gotowana za 1 kg;46,91;47,3402;M4
+2026-09;szynka wieprzowa gotowana za 1 kg;46,62;46,8554;M4
+2026-10;szynka wieprzowa gotowana za 1 kg;46,18;46,4474;M4
+2025-01;ziemniaki za 1 kg;2,67;2,8477;M4
+2025-02;ziemniaki za 1 kg;2,7;2,5682;M4
+2025-03;ziemniaki za 1 kg;2,7;2,8242;M4
+2025-04;ziemniaki za 1 kg;2,68;2,7507;M4
+2025-05;ziemniaki za 1 kg;3,09;2,971;M4
+2025-06;ziemniaki za 1 kg;3,29;3,6732;M4
+2025-07;ziemniaki za 1 kg;2,53;2,3678;M4
+2025-08;ziemniaki za 1 kg;2,3;2,2701;M4
+2025-09;ziemniaki za 1 kg;2,22;2,2686;M4
+2025-10;ziemniaki za 1 kg;2,12;2,1308;M4
+2025-11;ziemniaki za 1 kg;2,04;2,1442;M4
+2025-12;ziemniaki za 1 kg;2,0;2,0728;M4
+2026-01;ziemniaki za 1 kg;2,08;1,9908;M4
+2026-02;ziemniaki za 1 kg;2,03;2,1446;M4
+2026-03;ziemniaki za 1 kg;2,08;1,9536;M4
+2026-04;ziemniaki za 1 kg;2,07;2,0289;M4
+2026-05;ziemniaki za 1 kg;2,14;2,5116;M4
+2026-06;ziemniaki za 1 kg;3,18;2,1502;M4
+2026-07;ziemniaki za 1 kg;2,66;3,0774;M4
+2026-08;ziemniaki za 1 kg;2,25;2,1163;M4
+2026-09;ziemniaki za 1 kg;2,13;2,3242;M4
+2026-10;ziemniaki za 1 kg;2,05;1,9216;M4

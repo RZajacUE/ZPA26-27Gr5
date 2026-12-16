@@ -9,9 +9,12 @@ import {
   FaFileCsv,
   FaLayerGroup,
   FaUtensils,
-  FaGasPump,
-  FaBolt
+  FaWheatAwn,
+  FaDrumstickBite,
+  FaCheese,
+  FaCarrot,
 } from 'react-icons/fa6';
+import { GUS_FREQUENCIES, GUS_CATEGORY_FILTERS } from '../services/processedData';
 
 export default function GusControlsBar({
   startDate,
@@ -32,18 +35,17 @@ export default function GusControlsBar({
   allVisibleSelected,
   activeProductsCount
 }) {
-  const frequencies = [
-    { id: 'DAYS', label: 'Dni (Days)', hint: 'Interpolacja dzienna' },
-    { id: 'WEEKS', label: 'Tygodnie (Weeks)', hint: 'Mediana tygodniowa' },
-    { id: 'MONTHS', label: 'Miesiące (Months)', hint: 'Notowania miesięczne' },
-  ];
+  const frequencies = GUS_FREQUENCIES;
 
-  const basketCategories = [
-    { id: 'ALL', label: 'Pełny koszyk (Wszystko)', icon: <FaLayerGroup size={12} /> },
-    { id: 'FOOD', label: 'Tylko Żywność', icon: <FaUtensils size={12} /> },
-    { id: 'FUELS', label: 'Paliwa & Transport', icon: <FaGasPump size={12} /> },
-    { id: 'ENERGY', label: 'Energia & Usługi', icon: <FaBolt size={12} /> },
-  ];
+  const categoryIcons = {
+    ALL: <FaLayerGroup size={12} />,
+    ZBOZA: <FaWheatAwn size={12} />,
+    MIESO: <FaDrumstickBite size={12} />,
+    NABIAL: <FaCheese size={12} />,
+    WARZYWA: <FaCarrot size={12} />,
+    POZOSTALE: <FaUtensils size={12} />,
+  };
+  const basketCategories = GUS_CATEGORY_FILTERS.map(c => ({ ...c, icon: categoryIcons[c.id] }));
 
   return (
     <div className="gus-controls-panel">
