@@ -1,6 +1,7 @@
 import React from 'react';
 import { OrlenAppLogo } from './OrlenLogos';
 import { GusEmblem } from './GusLogos';
+import { FaFlask } from 'react-icons/fa6';
 
 export default function ModeToggle({ activePortal, onTogglePortal, className = '' }) {
   return (
@@ -32,6 +33,20 @@ export default function ModeToggle({ activePortal, onTogglePortal, className = '
             <GusEmblem height={18} alt="GUS" />
           </div>
           <span className="toggle-brand-name">GUS</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activePortal === 'MODELE'}
+          className={`portal-toggle-pill ${activePortal === 'MODELE' ? 'active-research' : ''}`}
+          onClick={() => onTogglePortal('MODELE')}
+          title="Przełącz na portal modeli i eksperymentów (M0–M4, E1–E5, prognoza)"
+        >
+          <div className="toggle-brand-logo toggle-research-icon">
+            <FaFlask size={14} />
+          </div>
+          <span className="toggle-brand-name">MODELE</span>
         </button>
       </div>
     </div>

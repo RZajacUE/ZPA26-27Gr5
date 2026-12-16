@@ -40,11 +40,13 @@ import {
   downloadRecordsAsCsv 
 } from '../utils/csvParser';
 import { GUS_EARNINGS_HISTORY } from '../services/gusBdlApi';
+import { useProcessedData } from '../services/processedData';
 
 export default function GusAnalysisView({ chunks = [], summary = {}, currentDataset, onOpenSlideMenu }) {
   const [basketAnalysisData, setBasketAnalysisData] = useState(null);
   const [foodEvents, setFoodEvents] = useState([]);
-  const [inflationScenario, setInflationScenario] = useState('EXTRAPOLATION'); // 'EXTRAPOLATION' | 'NBP_TARGET' | 'ENERGY_SHOCK'
+  const [inflationScenario, setInflationScenario] = useState('stala'); // klucz scenariusza ON z forecast.json
+  const { data: forecast } = useProcessedData('forecast');
   const [householdSize, setHouseholdSize] = useState('2'); // '1', '2', '4'
   const [selectedCategory, setSelectedCategory] = useState('ALL');
 
@@ -82,11 +84,12 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
   useEffect(() => {
     let isMounted = true;
     const loadBasketAnalysis = async () => {
-      const customPath = currentDataset?.id && currentDataset.id.includes('analiza') 
+      const customPath = currentDataset?.id && currentDataset.id.startsWith('gus_zywnosc_') && !currentDataset.id.includes('wydarzenia')
         ? `/data/csv/gus_zywnosc/${currentDataset.id}` 
         : null;
       const paths = [
         customPath,
+        '/data/csv/gus_zywnosc/gus_zywnosc_koszyk_15_2019_2025.csv',
         '/data/csv/gus_zywnosc/gus_zywnosc_analiza_koszyka_2019_2025.csv',
         '/data/csv/pelna_analiza_cen.csv',
       ].filter(Boolean);
@@ -122,7 +125,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
 
     // Historical monthly or periodic points from BDL
     const actualPoints = chunks.slice(-48).map(c => ({
-      period: c.period,
+      period: c.period || c.date?.slice(0, 7),
       actualBasket: parseFloat((c.basketTotal * sizeMultiplier).toFixed(2)),
       actualMedian: parseFloat(c.weakMedianPrice.toFixed(2)),
       predictedBasket: null,
@@ -136,32 +139,22 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
 
     const lastActual = actualPoints[actualPoints.length - 1];
     const baseBasket = lastActual.actualBasket;
-
-    // Monthly inflation projection for 12 months ahead
     const forecastPoints = [];
-    let annualRate = 0.042; // base 4.2%
-    if (inflationScenario === 'NBP_TARGET') annualRate = 0.025; // 2.5%
-    if (inflationScenario === 'ENERGY_SHOCK') annualRate = 0.078; // 7.8%
+    const scenario = forecast?.scenariusze?.[inflationScenario];
 
-    const monthlyFactor = Math.pow(1 + annualRate, 1 / 12);
-
-    for (let m = 1; m <= 14; m++) {
-      const projectedVal = baseBasket * Math.pow(monthlyFactor, m);
-      const marginOfErr = projectedVal * (0.015 + m * 0.0035);
-
-      const d = new Date();
-      d.setMonth(d.getMonth() + m);
-      const periodLabel = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
-
-      forecastPoints.push({
-        period: periodLabel,
-        actualBasket: null,
-        actualMedian: null,
-        predictedBasket: parseFloat(projectedVal.toFixed(2)),
-        lowerBound: parseFloat((projectedVal - marginOfErr).toFixed(2)),
-        upperBound: parseFloat((projectedVal + marginOfErr).toFixed(2)),
-        earningsNet: Math.round(6680 * Math.pow(1.05, m / 12)),
-        isForecast: true,
+    if (scenario) {
+      // Prognoza SARIMAX (M4) z pipeline'u – public/data/processed/forecast.json
+      scenario.koszyk.forEach(r => {
+        forecastPoints.push({
+          period: r.data,
+          actualBasket: null,
+          actualMedian: null,
+          predictedBasket: parseFloat((r.prognoza * sizeMultiplier).toFixed(2)),
+          lowerBound: parseFloat((r.dolna * sizeMultiplier).toFixed(2)),
+          upperBound: parseFloat((r.gorna * sizeMultiplier).toFixed(2)),
+          earningsNet: null,
+          isForecast: true,
+        });
       });
     }
 
@@ -171,7 +164,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
     actualPoints[actualPoints.length - 1].upperBound = baseBasket;
 
     return [...actualPoints, ...forecastPoints];
-  }, [chunks, sizeMultiplier, inflationScenario]);
+  }, [chunks, sizeMultiplier, inflationScenario, forecast]);
 
   // Helper to format clean, readable product labels for the chart
   const cleanProductName = (name) => {
@@ -190,7 +183,13 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
     if (lower.includes('mąka')) return 'Mąka pszenna';
     if (lower.includes('schab') || lower.includes('wieprzowe')) return 'Schab wieprzowy';
     if (lower.includes('cukier')) return 'Cukier biały';
-    return name.split(' -')[0].trim();
+    if (lower.includes('kasza')) return 'Kasza jęczmienna';
+    if (lower.includes('szynka')) return 'Szynka gotowana';
+    if (lower.includes('twarog')) return 'Twaróg';
+    if (lower.includes('ziemniaki')) return 'Ziemniaki';
+    if (lower.includes('cebula')) return 'Cebula';
+    if (lower.includes('pomarańcze')) return 'Pomarańcze';
+    return name.split(' -')[0].split(' za ')[0].trim();
   };
 
   // Product inflation ranking from gus_zywnosc_analiza_koszyka_2019_2025.csv
@@ -198,6 +197,13 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
     if (!basketAnalysisData || !basketAnalysisData.products || basketAnalysisData.products.length === 0) return [];
     return [...basketAnalysisData.products]
       .filter(p => typeof p.totalChangePct === 'number' && !isNaN(p.totalChangePct))
+      .filter(p => {
+        if (selectedCategory === 'ALL') return true;
+        const n = p.name.toLowerCase();
+        const isBakery = ['chleb', 'mąka', 'kasza', 'makaron', 'ryż'].some(k => n.includes(k));
+        const isMeatDairy = ['schab', 'mięso', 'kiełbasa', 'szynka', 'mleko', 'masło', 'twarog', 'jaja', 'polędwica'].some(k => n.includes(k));
+        return selectedCategory === 'BAKERY' ? isBakery : isMeatDairy;
+      })
       .sort((a, b) => b.totalChangePct - a.totalChangePct)
       .map(p => {
         return {
@@ -208,7 +214,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
           index2025: p.indices?.['2025'] || parseFloat((100 + p.totalChangePct).toFixed(1)),
         };
       });
-  }, [basketAnalysisData]);
+  }, [basketAnalysisData, selectedCategory]);
 
   // Annual purchasing power & budget share series (2019-2027)
   const annualTrendSeries = useMemo(() => {
@@ -251,6 +257,15 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
   }, [annualTrendSeries]);
 
   const lastActualItem = overlayChartData.find(d => !d.isForecast && d.actualBasket !== null);
+  const productCount = basketAnalysisData?.products?.length || 0;
+  const basket2019 = basketAnalysisData?.yearlyTotals?.['2019'] || 0;
+  const basket2025 = basketAnalysisData?.yearlyTotals?.['2025'] || 0;
+  const cumulativeGrowth = basket2019 > 0 ? ((basket2025 - basket2019) / basket2019) * 100 : 0;
+  const growthLeader = inflationRanking[0];
+  const scenarioOptions = forecast?.scenariusze
+    ? Object.entries(forecast.scenariusze).map(([id, sc]) => ({ id, label: `SARIMAX (M4) – ${sc.label}` }))
+    : [{ id: 'stala', label: 'Brak forecast.json – uruchom pipeline' }];
+  const activeScenarioLabel = forecast?.scenariusze?.[inflationScenario]?.label || '—';
   const projectedEndItem = overlayChartData[overlayChartData.length - 1];
 
   const handleDownloadReportCsv = () => {
@@ -280,7 +295,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
             <div className="analysis-badge gus-badge">Panel Analityczno-Predykcyjny GUS BDL</div>
             <h2 className="analysis-main-title">Analiza Koszyka Konsumpcyjnego & Prognoza Inflacji (2019–2027)</h2>
             <p className="analysis-subtitle">
-              Zestawienie danych historycznych z pliku pelna_analiza_cen.csv z bieżącymi notowaniami BDL API oraz modelami predykcyjnymi siły nabywczej.
+              Rzeczywiste miesięczne ceny GUS (data/processed) zestawione z prognozą modelu SARIMAX (M4) w scenariuszach ceny oleju napędowego.
             </p>
           </div>
         </div>
@@ -325,22 +340,22 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
             </div>
           </div>
           <div className="control-box">
-            <label className="control-box-label">Scenariusz makroekonomiczny:</label>
+            <label className="control-box-label">Scenariusz ceny oleju napędowego (prognoza SARIMAX):</label>
             <select
               value={inflationScenario}
               onChange={(e) => setInflationScenario(e.target.value)}
               className="control-select"
             >
-              <option value="EXTRAPOLATION">Ekstrapolacja trendu z danych BDL (+4.2% rocznie)</option>
-              <option value="NBP_TARGET">Cel inflacyjny NBP (+2.5% stabilizacja)</option>
-              <option value="ENERGY_SHOCK">Scenariusz podwyższonych cen energii (+7.8%)</option>
+              {scenarioOptions.map(o => (
+                <option key={o.id} value={o.id}>{o.label}</option>
+              ))}
             </select>
           </div>
           <div className="control-box">
             <label className="control-box-label">Kategoria produktów w analizie:</label>
             <div className="control-pills-row">
               {[
-                { id: 'ALL', label: 'Wszystkie 13 reprezentantów' },
+                { id: 'ALL', label: `Wszystkie (${productCount || 15})` },
                 { id: 'BAKERY', label: 'Zboża & Pieczywo' },
                 { id: 'MEAT', label: 'Mięso & Nabiał' }
               ].map(c => (
@@ -360,9 +375,9 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
       </div>
       <div className="analysis-kpi-grid">
         <div className="analysis-kpi-card gus-card">
-          <span className="kpi-label">Koszyk bazowy 2019 (pelna_analiza_cen)</span>
+          <span className="kpi-label">Koszyk bazowy 2019 (średnia roczna GUS)</span>
           <div className="kpi-value-row">
-            <span className="kpi-number">{formatPln((basketAnalysisData?.yearlyTotals?.['2019'] || 109.63) * sizeMultiplier, 2)}</span>
+            <span className="kpi-number">{formatPln(basket2019 * sizeMultiplier, 2)}</span>
             <span className="kpi-unit">zł</span>
           </div>
           <span className="kpi-subtext">Punkt wyjściowy (indeks bazowy = 100,0)</span>
@@ -371,46 +386,46 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
         <div className="analysis-kpi-card gus-card">
           <span className="kpi-label">Wartość koszyka 2025 / Bieżąca</span>
           <div className="kpi-value-row">
-            <span className="kpi-number">{formatPln((basketAnalysisData?.yearlyTotals?.['2025'] || 168.87) * sizeMultiplier, 2)}</span>
+            <span className="kpi-number">{formatPln(basket2025 * sizeMultiplier, 2)}</span>
             <span className="kpi-unit">zł</span>
             <span className="kpi-trend-pill up">
               <FaArrowTrendUp size={11} />
-              <span>+54.0%</span>
+              <span>+{formatPln(cumulativeGrowth, 1)}%</span>
             </span>
           </div>
           <span className="kpi-subtext">Wzrost skumulowany w latach 2019–2025</span>
         </div>
 
         <div className="analysis-kpi-card gus-card highlight-card">
-          <span className="kpi-label">Prognoza wartości koszyka (Koniec 2026/2027)</span>
+          <span className="kpi-label">Prognoza koszyka (12.2027, SARIMAX)</span>
           <div className="kpi-value-row">
-            <span className="kpi-number">{formatPln(projectedEndItem?.predictedBasket || 180, 2)}</span>
+            <span className="kpi-number">{projectedEndItem?.isForecast ? formatPln(projectedEndItem.predictedBasket, 2) : '—'}</span>
             <span className="kpi-unit">zł</span>
           </div>
-          <span className="kpi-subtext">Scenariusz: {inflationScenario === 'NBP_TARGET' ? 'NBP 2.5%' : (inflationScenario === 'ENERGY_SHOCK' ? 'Szok +7.8%' : 'Trend +4.2%')}</span>
+          <span className="kpi-subtext">Scenariusz: {activeScenarioLabel} • 95% PI: {projectedEndItem?.isForecast ? `${formatPln(projectedEndItem.lowerBound, 0)}–${formatPln(projectedEndItem.upperBound, 0)} zł` : '—'}</span>
         </div>
 
         <div className="analysis-kpi-card gus-card">
           <span className="kpi-label">Lider wzrostu cen (2019–2025)</span>
           <div className="kpi-value-row">
-            <span className="kpi-number">+102.3%</span>
-            <span className="kpi-unit">chleb</span>
+            <span className="kpi-number">+{formatPln(growthLeader?.totalChangePct || 0, 1)}%</span>
+            <span className="kpi-unit">{(growthLeader?.shortName || '').toLowerCase()}</span>
           </div>
-          <span className="kpi-subtext">Chleb pszenno-żytni (z 2.66 zł do 5.38 zł)</span>
+          <span className="kpi-subtext">{growthLeader ? `${growthLeader.name} (z ${formatPln(growthLeader.price2019, 2)} zł do ${formatPln(growthLeader.price2025, 2)} zł)` : '—'}</span>
         </div>
       </div>
       <div className="analysis-stacked-charts-col">
         <div className="analysis-chart-card full-width">
           <div className="chart-card-header">
             <div className="chart-header-left">
-              <span className="chart-card-badge gus-badge">WYKRES 1: KOSZYK BDL & PROGNOZA</span>
-              <h3 className="chart-card-title">Rzeczywisty Koszyk BDL vs Model Predykcyjny Inflacji z Wydarzeniami Rynkowymi</h3>
+              <span className="chart-card-badge gus-badge">WYKRES 1: KOSZYK GUS & PROGNOZA SARIMAX</span>
+              <h3 className="chart-card-title">Rzeczywisty koszt koszyka vs prognoza SARIMAX (11.2026–12.2027) z wydarzeniami rynkowymi</h3>
               <p className="chart-card-desc">
-                Notowania rzeczywiste z API BDL nałożone na prognozę wielomiesięczną oraz okresy obowiązywania tarczy antyinflacyjnej (zywnosc.csv).
+                Ostatnie 48 okresów rzeczywistych cen GUS i prognoza SARIMAX z 95% przedziałem predykcji (suma przedziałów produktów – szacunek ostrożny) oraz okresy wydarzeń z gus_zywnosc_wydarzenia.csv.
               </p>
             </div>
             <div className="chart-header-badges">
-              <span className="pill-badge pill-green">Koszyk rzeczywisty BDL</span>
+              <span className="pill-badge pill-green">Koszyk rzeczywisty GUS</span>
               <span className="pill-badge pill-gold">Model prognostyczny</span>
               <span className="pill-badge pill-ribbon">Przedział ufności 95%</span>
               <span className="pill-badge pill-event" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
@@ -442,14 +457,14 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
                   dataKey="actualBasket" 
                   stroke="#007B3B" 
                   strokeWidth={2.8} 
-                  name={`Koszyk rzeczywisty BDL (${householdSize} os.)`} 
+                  name={`Koszyk rzeczywisty GUS (${householdSize} os.)`} 
                 />
                 <Line 
                   dataKey="predictedBasket" 
                   stroke="#D97706" 
                   strokeWidth={2.4} 
                   strokeDasharray="5 5" 
-                  name="Model prognostyczny (zł)" 
+                  name="Prognoza SARIMAX (zł)" 
                 />
               </ComposedChart>
             </ResponsiveContainer>
@@ -460,7 +475,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
             <div>
               <span className="chart-card-badge gus-badge">WYKRES 2: RANKING PRODUKTÓW 2019–2025</span>
               <h3 className="chart-card-title">Ranking Skumulowanego Wzrostu Cen Produktów Koszyka Żywnościowego</h3>
-              <p className="chart-card-desc">Dane z pliku gus_zywnosc_analiza_koszyka_2019_2025.csv – skumulowana dynamika procentowa cen w latach 2019–2025</p>
+              <p className="chart-card-desc">Dane z pliku {currentDataset?.id || 'gus_zywnosc_koszyk_15_2019_2025.csv'} – skumulowana dynamika procentowa średnich rocznych cen 2019–2025</p>
             </div>
           </div>
           <div className="chart-body">
@@ -468,7 +483,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
               <BarChart data={inflationRanking} margin={{ top: 20, right: 20, left: 45, bottom: 65 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#F1F5F9" />
                 <XAxis dataKey="shortName" />
-                <YAxis unit="%" domain={[0, 110]} tickFormatter={(v) => `+${v.toFixed(0)}%`} />
+                <YAxis unit="%" domain={[0, 'auto']} tickFormatter={(v) => `+${v.toFixed(0)}%`} />
                 <Tooltip 
                   formatter={(v, name, item) => [
                     `+${formatPln(v, 1)}% (${item.price2019 ? formatPln(item.price2019, 2) : '-'} zł → ${item.price2025 ? formatPln(item.price2025, 2) : '-'} zł)`, 
@@ -618,7 +633,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
               <span className="empirical-badge gus-badge">JAKOŚĆ DANYCH • GUS BDL</span>
               <h3 className="empirical-title">Analiza Kompletności i Struktury Braków Danych w Koszyku Żywnościowym GUS (2019–2025)</h3>
               <p className="empirical-subtitle">
-                Weryfikacja integralności rekordów z bazy Banku Danych Lokalnych GUS dla 13 podstawowych artykułów spożywczych w ujęciu wieloletnim.
+                Weryfikacja integralności rekordów z bazy Banku Danych Lokalnych GUS dla podstawowych artykułów spożywczych koszyka w ujęciu wieloletnim.
               </p>
             </div>
           </div>
@@ -640,7 +655,7 @@ export default function GusAnalysisView({ chunks = [], summary = {}, currentData
                   <span>Co przedstawia wykres:</span>
                 </h4>
                 <p className="analysis-block-text">
-                  Wykres słupkowy weryfikuje kompletność szeregów czasowych średnich cen detalicznych w ujęciu rocznym dla wszystkich trzynastu analizowanych pozycji koszyka konsumpcyjnego GUS BDL (m.in. chleb pszenno-żytni, mąka pszenna, mięso wołowe z kością, mleko spożywcze, masło ekstra, jaja kurze, jabłka, marchew, cukier biały, olej rzepakowy).
+                  Wykres słupkowy weryfikuje kompletność szeregów czasowych średnich cen detalicznych w ujęciu rocznym dla pozycji koszyka konsumpcyjnego GUS (24 produkty w danych surowych, 15 w stałym koszyku analizy).
                 </p>
               </div>
 

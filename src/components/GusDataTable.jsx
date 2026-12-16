@@ -195,10 +195,10 @@ export default function GusDataTable({
                 const isSelected = selectedIds.has(chunk._id);
                 const isPositiveChange = chunk.percentChange >= 0;
 
-                const breadPrice = chunk.productPrices?.bread;
-                const butterPrice = chunk.productPrices?.butter;
-                const eggsPrice = chunk.productPrices?.eggs;
-                const fuelPrice = chunk.productPrices?.gasoline_pb95;
+                const breadPrice = chunk.productPrices?.Chleb ?? chunk.productPrices?.bread;
+                const butterPrice = chunk.productPrices?.['Masło'] ?? chunk.productPrices?.butter;
+                const eggsPrice = chunk.productPrices?.Jaja ?? chunk.productPrices?.eggs;
+                const fuelPrice = chunk.fuelPb95 ?? chunk.productPrices?.gasoline_pb95;
 
                 return (
                   <tr

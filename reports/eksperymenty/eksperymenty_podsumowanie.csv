@@ -1,0 +1,6 @@
+﻿Eksperyment;Tytuł;Metryka;Wariant A;Wariant B;Zmiana %;Werdykt
+E1;Analiza harmoniczna;RMSE;0,3189;0,3307;3,7125;Hipoteza odrzucona
+E2;Sezonowość w SARIMAX;RMSE;0,3228;0,2622;-18,7813;Hipoteza potwierdzona
+E3;Regresja według kategorii produktów;RMSE_sr_produkt;0,2461;0,2635;7,0758;Hipoteza odrzucona
+E4;Dobór opóźnień cen paliw;RMSE;0,2488;0,3699;48,6723;Hipoteza odrzucona
+E5;Przydatność zmienności cen paliw;RMSE;0,2575;0,3189;23,8509;Hipoteza odrzucona

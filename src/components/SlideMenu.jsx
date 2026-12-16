@@ -26,7 +26,8 @@ import {
 import { OrlenAppLogo } from './OrlenLogos';
 import { GusLogo, GusEmblem } from './GusLogos';
 import ModeToggle from './ModeToggle';
-import { 
+import { GUS_FREQUENCIES, GUS_CATEGORY_FILTERS } from '../services/processedData';
+import {
   DEFAULT_GUS_API_KEY, 
   isValidGusApiKey, 
   maskApiKey 
@@ -110,18 +111,8 @@ export default function SlideMenu({
     { id: 'RECENT_30', label: 'Ostatnie 30 notowań' },
   ];
 
-  const gusFrequencies = [
-    { id: 'DAYS', label: 'Dni' },
-    { id: 'WEEKS', label: 'Tygodnie' },
-    { id: 'MONTHS', label: 'Miesiące' },
-  ];
-
-  const gusCategories = [
-    { id: 'ALL', label: 'Pełny koszyk' },
-    { id: 'FOOD', label: 'Żywność' },
-    { id: 'FUELS', label: 'Paliwa' },
-    { id: 'ENERGY', label: 'Energia' },
-  ];
+  const gusFrequencies = GUS_FREQUENCIES;
+  const gusCategories = GUS_CATEGORY_FILTERS;
 
   const glossaryTerms = [
     {
@@ -423,7 +414,8 @@ export default function SlideMenu({
                       className="drawer-select"
                     >
                       <optgroup label="Aktywne zbiory w folderze csv/gus_zywnosc/">
-                        <option value="gus_zywnosc_analiza_koszyka_2019_2025.csv">gus_zywnosc_analiza_koszyka_2019_2025.csv (Koszyk 13 dóbr)</option>
+                        <option value="gus_zywnosc_koszyk_15_2019_2025.csv">gus_zywnosc_koszyk_15_2019_2025.csv (Koszyk 15 produktów + SARIMAX)</option>
+                        <option value="gus_zywnosc_analiza_koszyka_2019_2025.csv">gus_zywnosc_analiza_koszyka_2019_2025.csv (Koszyk 13 dóbr – archiwalny)</option>
                         <option value="gus_zywnosc_wydarzenia.csv">gus_zywnosc_wydarzenia.csv (Tarcza 0% VAT i wydarzenia)</option>
                       </optgroup>
                     </select>

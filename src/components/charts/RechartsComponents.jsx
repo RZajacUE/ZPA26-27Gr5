@@ -466,12 +466,17 @@ function BaseSvgChart({
             );
           })}
         </g>
-        {seriesChildren.filter(s => s.type === Bar).map((barChild, bIdx) => {
+        {seriesChildren.filter(s => s.type === Bar).map((barChild, bIdx, allBars) => {
           const key = barChild.props.dataKey;
           const isRight = barChild.props.yAxisId === 'right';
           const fillCol = barChild.props.fill || '#3B82F6';
+          const colorKey = barChild.props.colorKey; // opcjonalny kolor per słupek (pole w danych)
           const bandW = usableW / Math.max(1, data.length);
-          const barW = Math.max(6, Math.min(32, bandW * 0.65));
+          // Kilka serii <Bar> rysujemy obok siebie (grouped bars) zamiast jedna na drugiej
+          const nBars = allBars.length;
+          const groupW = Math.max(6, Math.min(32 * nBars, bandW * 0.78));
+          const barW = Math.max(3, groupW / nBars - (nBars > 1 ? 2 : 0));
+          const offset = nBars > 1 ? -groupW / 2 + (groupW / nBars) * bIdx + (groupW / nBars - barW) / 2 + barW / 2 : 0;
 
           const zeroY = getY(0, isRight);
           const bottomY = padTop + usableH;
@@ -482,7 +487,7 @@ function BaseSvgChart({
               {data.map((d, dIdx) => {
                 const v = d[key];
                 if (typeof v !== 'number' || isNaN(v)) return null;
-                const x = getX(dIdx) - barW / 2;
+                const x = getX(dIdx) + offset - barW / 2;
                 const valY = getY(v, isRight);
                 if (valY === null || isNaN(valY)) return null;
 
@@ -496,7 +501,7 @@ function BaseSvgChart({
                     y={y}
                     width={barW}
                     height={h}
-                    fill={fillCol}
+                    fill={(colorKey && d[colorKey]) || fillCol}
                     rx={barChild.props.radius || 4}
                     opacity={hoverIndex === null || hoverIndex === dIdx ? 0.95 : 0.4}
                   />

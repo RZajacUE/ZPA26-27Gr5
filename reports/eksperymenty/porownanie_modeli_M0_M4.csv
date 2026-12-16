@@ -1,0 +1,6 @@
+﻿MAE;RMSE;MAPE;R2;RMSE_sr_produkt;Model;nazwa;metoda;dane;paliwa
+0,1401;0,2621;1,8236;0,9996;0,1904;M0;Model naiwny;Ostatnia znana cena;Cena z miesiąca t-1;False
+0,1389;0,2379;1,7366;0,9997;0,1845;M1;Regresja (żywność);Regresja liniowa;Historia cen żywności;False
+0,1804;0,3189;2,1033;0,9994;0,2461;M2;Regresja + paliwa;Regresja liniowa;Historia cen żywności + zmiany cen paliw;True
+0,125;0,2191;1,6215;0,9997;0,1669;M3;SARIMA;SARIMA(1,1,1)(1,0,0)[12];Historia cen żywności;False
+0,1477;0,2622;1,8788;0,9996;0,1944;M4;SARIMAX + ON;SARIMAX(1,1,1)(1,0,0)[12];Historia cen żywności + zmiany cen ON;True

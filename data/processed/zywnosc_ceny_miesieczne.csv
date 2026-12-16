@@ -1,0 +1,1411 @@
+﻿data;rok;miesiac;Produkt;nazwa_krotka;kategoria;cena;outlier_iqr
+2019-01-01;2019;1;cebula za 1 kg;Cebula;Warzywa;3,14;False
+2019-02-01;2019;2;cebula za 1 kg;Cebula;Warzywa;3,54;False
+2019-03-01;2019;3;cebula za 1 kg;Cebula;Warzywa;3,69;False
+2019-04-01;2019;4;cebula za 1 kg;Cebula;Warzywa;3,9;False
+2019-05-01;2019;5;cebula za 1 kg;Cebula;Warzywa;4,55;False
+2019-06-01;2019;6;cebula za 1 kg;Cebula;Warzywa;5,23;False
+2019-07-01;2019;7;cebula za 1 kg;Cebula;Warzywa;4,92;False
+2019-08-01;2019;8;cebula za 1 kg;Cebula;Warzywa;4,19;False
+2019-09-01;2019;9;cebula za 1 kg;Cebula;Warzywa;3,61;False
+2019-10-01;2019;10;cebula za 1 kg;Cebula;Warzywa;3,39;False
+2019-11-01;2019;11;cebula za 1 kg;Cebula;Warzywa;3,29;False
+2019-12-01;2019;12;cebula za 1 kg;Cebula;Warzywa;3,29;False
+2020-01-01;2020;1;cebula za 1 kg;Cebula;Warzywa;3,25;False
+2020-02-01;2020;2;cebula za 1 kg;Cebula;Warzywa;3,25;False
+2020-03-01;2020;3;cebula za 1 kg;Cebula;Warzywa;3,27;False
+2020-04-01;2020;4;cebula za 1 kg;Cebula;Warzywa;3,35;False
+2020-05-01;2020;5;cebula za 1 kg;Cebula;Warzywa;3,47;False
+2020-06-01;2020;6;cebula za 1 kg;Cebula;Warzywa;3,63;False
+2020-07-01;2020;7;cebula za 1 kg;Cebula;Warzywa;3,72;False
+2020-08-01;2020;8;cebula za 1 kg;Cebula;Warzywa;3,13;False
+2020-09-01;2020;9;cebula za 1 kg;Cebula;Warzywa;2,82;False
+2020-10-01;2020;10;cebula za 1 kg;Cebula;Warzywa;2,62;False
+2020-11-01;2020;11;cebula za 1 kg;Cebula;Warzywa;2,58;False
+2020-12-01;2020;12;cebula za 1 kg;Cebula;Warzywa;2,51;False
+2021-01-01;2021;1;cebula za 1 kg;Cebula;Warzywa;2,56;False
+2021-02-01;2021;2;cebula za 1 kg;Cebula;Warzywa;2,63;False
+2021-03-01;2021;3;cebula za 1 kg;Cebula;Warzywa;2,67;False
+2021-04-01;2021;4;cebula za 1 kg;Cebula;Warzywa;2,67;False
+2021-05-01;2021;5;cebula za 1 kg;Cebula;Warzywa;2,97;False
+2021-06-01;2021;6;cebula za 1 kg;Cebula;Warzywa;3,3;False
+2021-07-01;2021;7;cebula za 1 kg;Cebula;Warzywa;3,66;False
+2021-08-01;2021;8;cebula za 1 kg;Cebula;Warzywa;3,24;False
+2021-09-01;2021;9;cebula za 1 kg;Cebula;Warzywa;3,16;False
+2021-10-01;2021;10;cebula za 1 kg;Cebula;Warzywa;3,01;False
+2021-11-01;2021;11;cebula za 1 kg;Cebula;Warzywa;3,09;False
+2021-12-01;2021;12;cebula za 1 kg;Cebula;Warzywa;3,14;False
+2022-01-01;2022;1;cebula za 1 kg;Cebula;Warzywa;3,1;False
+2022-02-01;2022;2;cebula za 1 kg;Cebula;Warzywa;2,96;False
+2022-03-01;2022;3;cebula za 1 kg;Cebula;Warzywa;2,96;False
+2022-04-01;2022;4;cebula za 1 kg;Cebula;Warzywa;2,97;False
+2022-05-01;2022;5;cebula za 1 kg;Cebula;Warzywa;3,08;False
+2022-06-01;2022;6;cebula za 1 kg;Cebula;Warzywa;3,14;False
+2022-07-01;2022;7;cebula za 1 kg;Cebula;Warzywa;3,36;False
+2022-08-01;2022;8;cebula za 1 kg;Cebula;Warzywa;3,39;False
+2022-09-01;2022;9;cebula za 1 kg;Cebula;Warzywa;3,58;False
+2022-10-01;2022;10;cebula za 1 kg;Cebula;Warzywa;3,55;False
+2022-11-01;2022;11;cebula za 1 kg;Cebula;Warzywa;3,71;False
+2022-12-01;2022;12;cebula za 1 kg;Cebula;Warzywa;3,76;False
+2023-01-01;2023;1;cebula za 1 kg;Cebula;Warzywa;3,85;False
+2023-02-01;2023;2;cebula za 1 kg;Cebula;Warzywa;4,45;False
+2023-03-01;2023;3;cebula za 1 kg;Cebula;Warzywa;5,97;True
+2023-04-01;2023;4;cebula za 1 kg;Cebula;Warzywa;6,46;True
+2023-05-01;2023;5;cebula za 1 kg;Cebula;Warzywa;6,57;True
+2023-06-01;2023;6;cebula za 1 kg;Cebula;Warzywa;6,89;True
+2023-07-01;2023;7;cebula za 1 kg;Cebula;Warzywa;6,09;True
+2023-08-01;2023;8;cebula za 1 kg;Cebula;Warzywa;4,83;False
+2023-09-01;2023;9;cebula za 1 kg;Cebula;Warzywa;4,34;False
+2023-10-01;2023;10;cebula za 1 kg;Cebula;Warzywa;4,06;False
+2023-11-01;2023;11;cebula za 1 kg;Cebula;Warzywa;4,02;False
+2023-12-01;2023;12;cebula za 1 kg;Cebula;Warzywa;4,03;False
+2024-01-01;2024;1;cebula za 1 kg;Cebula;Warzywa;4,11;False
+2024-02-01;2024;2;cebula za 1 kg;Cebula;Warzywa;4,17;False
+2024-03-01;2024;3;cebula za 1 kg;Cebula;Warzywa;4,24;False
+2024-04-01;2024;4;cebula za 1 kg;Cebula;Warzywa;4,32;False
+2024-05-01;2024;5;cebula za 1 kg;Cebula;Warzywa;4,29;False
+2024-06-01;2024;6;cebula za 1 kg;Cebula;Warzywa;4,56;False
+2024-07-01;2024;7;cebula za 1 kg;Cebula;Warzywa;4,39;False
+2024-08-01;2024;8;cebula za 1 kg;Cebula;Warzywa;3,91;False
+2024-09-01;2024;9;cebula za 1 kg;Cebula;Warzywa;3,67;False
+2024-10-01;2024;10;cebula za 1 kg;Cebula;Warzywa;3,42;False
+2024-11-01;2024;11;cebula za 1 kg;Cebula;Warzywa;3,53;False
+2024-12-01;2024;12;cebula za 1 kg;Cebula;Warzywa;3,64;False
+2025-01-01;2025;1;cebula za 1 kg;Cebula;Warzywa;3,58;False
+2025-02-01;2025;2;cebula za 1 kg;Cebula;Warzywa;3,67;False
+2025-03-01;2025;3;cebula za 1 kg;Cebula;Warzywa;3,64;False
+2025-04-01;2025;4;cebula za 1 kg;Cebula;Warzywa;3,65;False
+2025-05-01;2025;5;cebula za 1 kg;Cebula;Warzywa;4,26;False
+2025-06-01;2025;6;cebula za 1 kg;Cebula;Warzywa;4,83;False
+2025-07-01;2025;7;cebula za 1 kg;Cebula;Warzywa;4,55;False
+2025-08-01;2025;8;cebula za 1 kg;Cebula;Warzywa;4,09;False
+2025-09-01;2025;9;cebula za 1 kg;Cebula;Warzywa;3,62;False
+2025-10-01;2025;10;cebula za 1 kg;Cebula;Warzywa;3,47;False
+2025-11-01;2025;11;cebula za 1 kg;Cebula;Warzywa;3,3;False
+2025-12-01;2025;12;cebula za 1 kg;Cebula;Warzywa;3,17;False
+2026-01-01;2026;1;cebula za 1 kg;Cebula;Warzywa;3,13;False
+2026-02-01;2026;2;cebula za 1 kg;Cebula;Warzywa;3,14;False
+2026-03-01;2026;3;cebula za 1 kg;Cebula;Warzywa;3,2;False
+2026-04-01;2026;4;cebula za 1 kg;Cebula;Warzywa;3,18;False
+2026-05-01;2026;5;cebula za 1 kg;Cebula;Warzywa;3,09;False
+2026-06-01;2026;6;cebula za 1 kg;Cebula;Warzywa;3,08;False
+2026-07-01;2026;7;cebula za 1 kg;Cebula;Warzywa;3,37;False
+2026-08-01;2026;8;cebula za 1 kg;Cebula;Warzywa;3,28;False
+2026-09-01;2026;9;cebula za 1 kg;Cebula;Warzywa;3,21;False
+2026-10-01;2026;10;cebula za 1 kg;Cebula;Warzywa;3,23;False
+2019-01-01;2019;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,59;False
+2019-02-01;2019;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,62;False
+2019-03-01;2019;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,62;False
+2019-04-01;2019;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,63;False
+2019-05-01;2019;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,65;False
+2019-06-01;2019;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,65;False
+2019-07-01;2019;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,65;False
+2019-08-01;2019;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,65;False
+2019-09-01;2019;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,67;False
+2019-10-01;2019;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,69;False
+2019-11-01;2019;11;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,71;False
+2019-12-01;2019;12;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,73;False
+2020-01-01;2020;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,76;False
+2020-02-01;2020;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,83;False
+2020-03-01;2020;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,86;False
+2020-04-01;2020;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,89;False
+2020-05-01;2020;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,92;False
+2020-06-01;2020;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,92;False
+2020-07-01;2020;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,94;False
+2020-08-01;2020;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,95;False
+2020-09-01;2020;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,96;False
+2020-10-01;2020;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,97;False
+2020-11-01;2020;11;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,97;False
+2020-12-01;2020;12;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;2,98;False
+2021-01-01;2021;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,0;False
+2021-02-01;2021;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,03;False
+2021-03-01;2021;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,05;False
+2021-04-01;2021;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,07;False
+2021-05-01;2021;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,1;False
+2021-06-01;2021;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,13;False
+2021-07-01;2021;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,14;False
+2021-08-01;2021;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,17;False
+2021-09-01;2021;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,21;False
+2021-10-01;2021;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,3;False
+2021-11-01;2021;11;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,38;False
+2021-12-01;2021;12;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,51;False
+2022-01-01;2022;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,62;False
+2022-02-01;2022;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,67;False
+2022-03-01;2022;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;3,78;False
+2022-04-01;2022;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,05;False
+2022-05-01;2022;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,14;False
+2022-06-01;2022;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,21;False
+2022-07-01;2022;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,26;False
+2022-08-01;2022;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,3;False
+2022-09-01;2022;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,35;False
+2022-10-01;2022;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,44;False
+2022-11-01;2022;11;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,51;False
+2022-12-01;2022;12;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,56;False
+2023-01-01;2023;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,7;False
+2023-02-01;2023;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,78;False
+2023-03-01;2023;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,81;False
+2023-04-01;2023;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,84;False
+2023-05-01;2023;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,83;False
+2023-06-01;2023;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,84;False
+2023-07-01;2023;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,84;False
+2023-08-01;2023;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,84;False
+2023-09-01;2023;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,83;False
+2023-10-01;2023;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,84;False
+2023-11-01;2023;11;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,84;False
+2023-12-01;2023;12;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,85;False
+2024-01-01;2024;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,9;False
+2024-02-01;2024;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,93;False
+2024-03-01;2024;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;4,95;False
+2024-04-01;2024;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,17;False
+2024-05-01;2024;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,16;False
+2024-06-01;2024;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,18;False
+2024-07-01;2024;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,19;False
+2024-08-01;2024;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,2;False
+2024-09-01;2024;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,19;False
+2024-10-01;2024;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,2;False
+2024-11-01;2024;11;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,23;False
+2024-12-01;2024;12;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,23;False
+2025-01-01;2025;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,28;False
+2025-02-01;2025;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,32;False
+2025-03-01;2025;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,34;False
+2025-04-01;2025;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,35;False
+2025-05-01;2025;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,37;False
+2025-06-01;2025;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,4;False
+2025-07-01;2025;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,39;False
+2025-08-01;2025;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,41;False
+2025-09-01;2025;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,42;False
+2025-10-01;2025;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,42;False
+2025-11-01;2025;11;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,43;False
+2025-12-01;2025;12;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,45;False
+2026-01-01;2026;1;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,45;False
+2026-02-01;2026;2;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,47;False
+2026-03-01;2026;3;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,49;False
+2026-04-01;2026;4;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,53;False
+2026-05-01;2026;5;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,54;False
+2026-06-01;2026;6;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,53;False
+2026-07-01;2026;7;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,53;False
+2026-08-01;2026;8;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,54;False
+2026-09-01;2026;9;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,55;False
+2026-10-01;2026;10;chleb pszenno-żytni za 0.5 kg;Chleb;Produkty zbożowe;5,57;False
+2019-01-01;2019;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,25;False
+2019-02-01;2019;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,41;False
+2019-03-01;2019;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,47;False
+2019-04-01;2019;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,51;False
+2019-05-01;2019;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,53;False
+2019-06-01;2019;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,55;False
+2019-07-01;2019;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,58;False
+2019-08-01;2019;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,61;False
+2019-09-01;2019;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,61;False
+2019-10-01;2019;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,61;False
+2019-11-01;2019;11;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,59;False
+2019-12-01;2019;12;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,62;False
+2020-01-01;2020;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,64;False
+2020-02-01;2020;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,64;False
+2020-03-01;2020;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,66;False
+2020-04-01;2020;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,72;False
+2020-05-01;2020;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,75;False
+2020-06-01;2020;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,79;False
+2020-07-01;2020;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,76;False
+2020-08-01;2020;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,74;False
+2020-09-01;2020;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,73;False
+2020-10-01;2020;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,72;False
+2020-11-01;2020;11;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,69;False
+2020-12-01;2020;12;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,71;False
+2021-01-01;2021;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,75;False
+2021-02-01;2021;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,74;False
+2021-03-01;2021;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,73;False
+2021-04-01;2021;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,73;False
+2021-05-01;2021;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,75;False
+2021-06-01;2021;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,77;False
+2021-07-01;2021;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,78;False
+2021-08-01;2021;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,79;False
+2021-09-01;2021;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,82;False
+2021-10-01;2021;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,05;False
+2021-11-01;2021;11;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,23;False
+2021-12-01;2021;12;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,32;False
+2022-01-01;2022;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,37;False
+2022-02-01;2022;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,4;False
+2022-03-01;2022;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,45;False
+2022-04-01;2022;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,76;False
+2022-05-01;2022;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,86;False
+2022-06-01;2022;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,92;False
+2022-07-01;2022;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;4,2;False
+2022-08-01;2022;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,03;False
+2022-09-01;2022;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,06;False
+2022-10-01;2022;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,21;False
+2022-11-01;2022;11;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,35;False
+2022-12-01;2022;12;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,35;False
+2023-01-01;2023;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,4;False
+2023-02-01;2023;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,34;False
+2023-03-01;2023;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,32;False
+2023-04-01;2023;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,29;False
+2023-05-01;2023;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,25;False
+2023-06-01;2023;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,2;False
+2023-07-01;2023;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,16;False
+2023-08-01;2023;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;6,13;False
+2023-09-01;2023;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;5,99;False
+2023-10-01;2023;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;5,9;False
+2023-11-01;2023;11;cukier biały kryształ za 1 kg;Cukier;Pozostałe;5,89;False
+2023-12-01;2023;12;cukier biały kryształ za 1 kg;Cukier;Pozostałe;5,65;False
+2024-01-01;2024;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;5,58;False
+2024-02-01;2024;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;5,23;False
+2024-03-01;2024;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;5,11;False
+2024-04-01;2024;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;4,9;False
+2024-05-01;2024;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;4,89;False
+2024-06-01;2024;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;4,78;False
+2024-07-01;2024;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;4,64;False
+2024-08-01;2024;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;4,5;False
+2024-09-01;2024;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;4,31;False
+2024-10-01;2024;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,97;False
+2024-11-01;2024;11;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,81;False
+2024-12-01;2024;12;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,56;False
+2025-01-01;2025;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,48;False
+2025-02-01;2025;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,4;False
+2025-03-01;2025;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,31;False
+2025-04-01;2025;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,3;False
+2025-05-01;2025;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,3;False
+2025-06-01;2025;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,28;False
+2025-07-01;2025;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,26;False
+2025-08-01;2025;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,16;False
+2025-09-01;2025;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,2;False
+2025-10-01;2025;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,23;False
+2025-11-01;2025;11;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,26;False
+2025-12-01;2025;12;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,16;False
+2026-01-01;2026;1;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,15;False
+2026-02-01;2026;2;cukier biały kryształ za 1 kg;Cukier;Pozostałe;3,07;False
+2026-03-01;2026;3;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,82;False
+2026-04-01;2026;4;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,73;False
+2026-05-01;2026;5;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,72;False
+2026-06-01;2026;6;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,78;False
+2026-07-01;2026;7;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,75;False
+2026-08-01;2026;8;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,69;False
+2026-09-01;2026;9;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,64;False
+2026-10-01;2026;10;cukier biały kryształ za 1 kg;Cukier;Pozostałe;2,65;False
+2019-01-01;2019;1;jaja kurze świeże za 1 szt;Jaja;Jaja;0,66;False
+2019-02-01;2019;2;jaja kurze świeże za 1 szt;Jaja;Jaja;0,65;False
+2019-03-01;2019;3;jaja kurze świeże za 1 szt;Jaja;Jaja;0,65;False
+2019-04-01;2019;4;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2019-05-01;2019;5;jaja kurze świeże za 1 szt;Jaja;Jaja;0,63;False
+2019-06-01;2019;6;jaja kurze świeże za 1 szt;Jaja;Jaja;0,63;False
+2019-07-01;2019;7;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2019-08-01;2019;8;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2019-09-01;2019;9;jaja kurze świeże za 1 szt;Jaja;Jaja;0,63;False
+2019-10-01;2019;10;jaja kurze świeże za 1 szt;Jaja;Jaja;0,63;False
+2019-11-01;2019;11;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2019-12-01;2019;12;jaja kurze świeże za 1 szt;Jaja;Jaja;0,65;False
+2020-01-01;2020;1;jaja kurze świeże za 1 szt;Jaja;Jaja;0,65;False
+2020-02-01;2020;2;jaja kurze świeże za 1 szt;Jaja;Jaja;0,65;False
+2020-03-01;2020;3;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2020-04-01;2020;4;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2020-05-01;2020;5;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2020-06-01;2020;6;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2020-07-01;2020;7;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2020-08-01;2020;8;jaja kurze świeże za 1 szt;Jaja;Jaja;0,63;False
+2020-09-01;2020;9;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2020-10-01;2020;10;jaja kurze świeże za 1 szt;Jaja;Jaja;0,63;False
+2020-11-01;2020;11;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2020-12-01;2020;12;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2021-01-01;2021;1;jaja kurze świeże za 1 szt;Jaja;Jaja;0,63;False
+2021-02-01;2021;2;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2021-03-01;2021;3;jaja kurze świeże za 1 szt;Jaja;Jaja;0,64;False
+2021-04-01;2021;4;jaja kurze świeże za 1 szt;Jaja;Jaja;0,65;False
+2021-05-01;2021;5;jaja kurze świeże za 1 szt;Jaja;Jaja;0,66;False
+2021-06-01;2021;6;jaja kurze świeże za 1 szt;Jaja;Jaja;0,66;False
+2021-07-01;2021;7;jaja kurze świeże za 1 szt;Jaja;Jaja;0,66;False
+2021-08-01;2021;8;jaja kurze świeże za 1 szt;Jaja;Jaja;0,66;False
+2021-09-01;2021;9;jaja kurze świeże za 1 szt;Jaja;Jaja;0,68;False
+2021-10-01;2021;10;jaja kurze świeże za 1 szt;Jaja;Jaja;0,71;False
+2021-11-01;2021;11;jaja kurze świeże za 1 szt;Jaja;Jaja;0,72;False
+2021-12-01;2021;12;jaja kurze świeże za 1 szt;Jaja;Jaja;0,73;False
+2022-01-01;2022;1;jaja kurze świeże za 1 szt;Jaja;Jaja;0,72;False
+2022-02-01;2022;2;jaja kurze świeże za 1 szt;Jaja;Jaja;0,7;False
+2022-03-01;2022;3;jaja kurze świeże za 1 szt;Jaja;Jaja;0,7;False
+2022-04-01;2022;4;jaja kurze świeże za 1 szt;Jaja;Jaja;0,77;False
+2022-05-01;2022;5;jaja kurze świeże za 1 szt;Jaja;Jaja;0,8;False
+2022-06-01;2022;6;jaja kurze świeże za 1 szt;Jaja;Jaja;0,81;False
+2022-07-01;2022;7;jaja kurze świeże za 1 szt;Jaja;Jaja;0,82;False
+2022-08-01;2022;8;jaja kurze świeże za 1 szt;Jaja;Jaja;0,82;False
+2022-09-01;2022;9;jaja kurze świeże za 1 szt;Jaja;Jaja;0,82;False
+2022-10-01;2022;10;jaja kurze świeże za 1 szt;Jaja;Jaja;0,89;False
+2022-11-01;2022;11;jaja kurze świeże za 1 szt;Jaja;Jaja;0,94;False
+2022-12-01;2022;12;jaja kurze świeże za 1 szt;Jaja;Jaja;0,96;False
+2023-01-01;2023;1;jaja kurze świeże za 1 szt;Jaja;Jaja;0,99;False
+2023-02-01;2023;2;jaja kurze świeże za 1 szt;Jaja;Jaja;0,99;False
+2023-03-01;2023;3;jaja kurze świeże za 1 szt;Jaja;Jaja;1,01;False
+2023-04-01;2023;4;jaja kurze świeże za 1 szt;Jaja;Jaja;1,02;False
+2023-05-01;2023;5;jaja kurze świeże za 1 szt;Jaja;Jaja;1,02;False
+2023-06-01;2023;6;jaja kurze świeże za 1 szt;Jaja;Jaja;1,02;False
+2023-07-01;2023;7;jaja kurze świeże za 1 szt;Jaja;Jaja;1,0;False
+2023-08-01;2023;8;jaja kurze świeże za 1 szt;Jaja;Jaja;0,97;False
+2023-09-01;2023;9;jaja kurze świeże za 1 szt;Jaja;Jaja;0,96;False
+2023-10-01;2023;10;jaja kurze świeże za 1 szt;Jaja;Jaja;0,96;False
+2023-11-01;2023;11;jaja kurze świeże za 1 szt;Jaja;Jaja;0,95;False
+2023-12-01;2023;12;jaja kurze świeże za 1 szt;Jaja;Jaja;0,96;False
+2024-01-01;2024;1;jaja kurze świeże za 1 szt;Jaja;Jaja;0,96;False
+2024-02-01;2024;2;jaja kurze świeże za 1 szt;Jaja;Jaja;0,93;False
+2024-03-01;2024;3;jaja kurze świeże za 1 szt;Jaja;Jaja;0,92;False
+2024-04-01;2024;4;jaja kurze świeże za 1 szt;Jaja;Jaja;0,94;False
+2024-05-01;2024;5;jaja kurze świeże za 1 szt;Jaja;Jaja;0,94;False
+2024-06-01;2024;6;jaja kurze świeże za 1 szt;Jaja;Jaja;0,93;False
+2024-07-01;2024;7;jaja kurze świeże za 1 szt;Jaja;Jaja;0,93;False
+2024-08-01;2024;8;jaja kurze świeże za 1 szt;Jaja;Jaja;0,92;False
+2024-09-01;2024;9;jaja kurze świeże za 1 szt;Jaja;Jaja;0,93;False
+2024-10-01;2024;10;jaja kurze świeże za 1 szt;Jaja;Jaja;0,93;False
+2024-11-01;2024;11;jaja kurze świeże za 1 szt;Jaja;Jaja;0,96;False
+2024-12-01;2024;12;jaja kurze świeże za 1 szt;Jaja;Jaja;1,02;False
+2025-01-01;2025;1;jaja kurze świeże za 1 szt;Jaja;Jaja;1,04;False
+2025-02-01;2025;2;jaja kurze świeże za 1 szt;Jaja;Jaja;1,05;False
+2025-03-01;2025;3;jaja kurze świeże za 1 szt;Jaja;Jaja;1,09;False
+2025-04-01;2025;4;jaja kurze świeże za 1 szt;Jaja;Jaja;1,14;False
+2025-05-01;2025;5;jaja kurze świeże za 1 szt;Jaja;Jaja;1,16;False
+2025-06-01;2025;6;jaja kurze świeże za 1 szt;Jaja;Jaja;1,15;False
+2025-07-01;2025;7;jaja kurze świeże za 1 szt;Jaja;Jaja;1,15;False
+2025-08-01;2025;8;jaja kurze świeże za 1 szt;Jaja;Jaja;1,15;False
+2025-09-01;2025;9;jaja kurze świeże za 1 szt;Jaja;Jaja;1,15;False
+2025-10-01;2025;10;jaja kurze świeże za 1 szt;Jaja;Jaja;1,15;False
+2025-11-01;2025;11;jaja kurze świeże za 1 szt;Jaja;Jaja;1,16;False
+2025-12-01;2025;12;jaja kurze świeże za 1 szt;Jaja;Jaja;1,17;False
+2026-01-01;2026;1;jaja kurze świeże za 1 szt;Jaja;Jaja;1,18;False
+2026-02-01;2026;2;jaja kurze świeże za 1 szt;Jaja;Jaja;1,18;False
+2026-03-01;2026;3;jaja kurze świeże za 1 szt;Jaja;Jaja;1,2;False
+2026-04-01;2026;4;jaja kurze świeże za 1 szt;Jaja;Jaja;1,2;False
+2026-05-01;2026;5;jaja kurze świeże za 1 szt;Jaja;Jaja;1,19;False
+2026-06-01;2026;6;jaja kurze świeże za 1 szt;Jaja;Jaja;1,19;False
+2026-07-01;2026;7;jaja kurze świeże za 1 szt;Jaja;Jaja;1,19;False
+2026-08-01;2026;8;jaja kurze świeże za 1 szt;Jaja;Jaja;1,18;False
+2026-09-01;2026;9;jaja kurze świeże za 1 szt;Jaja;Jaja;1,17;False
+2026-10-01;2026;10;jaja kurze świeże za 1 szt;Jaja;Jaja;1,17;False
+2019-01-01;2019;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,32;False
+2019-02-01;2019;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,35;False
+2019-03-01;2019;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,36;False
+2019-04-01;2019;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,38;False
+2019-05-01;2019;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,39;False
+2019-06-01;2019;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,37;False
+2019-07-01;2019;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,37;False
+2019-08-01;2019;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,39;False
+2019-09-01;2019;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,4;False
+2019-10-01;2019;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,4;False
+2019-11-01;2019;11;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,42;False
+2019-12-01;2019;12;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,41;False
+2020-01-01;2020;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,42;False
+2020-02-01;2020;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,43;False
+2020-03-01;2020;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,44;False
+2020-04-01;2020;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,49;False
+2020-05-01;2020;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,54;False
+2020-06-01;2020;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,57;False
+2020-07-01;2020;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,58;False
+2020-08-01;2020;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,57;False
+2020-09-01;2020;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,57;False
+2020-10-01;2020;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,59;False
+2020-11-01;2020;11;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,6;False
+2020-12-01;2020;12;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,6;False
+2021-01-01;2021;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,63;False
+2021-02-01;2021;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,6;False
+2021-03-01;2021;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,63;False
+2021-04-01;2021;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,65;False
+2021-05-01;2021;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,67;False
+2021-06-01;2021;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,66;False
+2021-07-01;2021;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,68;False
+2021-08-01;2021;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,66;False
+2021-09-01;2021;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,66;False
+2021-10-01;2021;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,71;False
+2021-11-01;2021;11;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,78;False
+2021-12-01;2021;12;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,84;False
+2022-01-01;2022;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,9;False
+2022-02-01;2022;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,95;False
+2022-03-01;2022;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;2,97;False
+2022-04-01;2022;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,16;False
+2022-05-01;2022;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,25;False
+2022-06-01;2022;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,29;False
+2022-07-01;2022;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,35;False
+2022-08-01;2022;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,4;False
+2022-09-01;2022;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,52;False
+2022-10-01;2022;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,58;False
+2022-11-01;2022;11;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,68;False
+2022-12-01;2022;12;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,72;False
+2023-01-01;2023;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,79;False
+2023-02-01;2023;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,83;False
+2023-03-01;2023;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,83;False
+2023-04-01;2023;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,81;False
+2023-05-01;2023;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,8;False
+2023-06-01;2023;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,81;False
+2023-07-01;2023;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,77;False
+2023-08-01;2023;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,8;False
+2023-09-01;2023;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,82;False
+2023-10-01;2023;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,83;False
+2023-11-01;2023;11;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,76;False
+2023-12-01;2023;12;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,78;False
+2024-01-01;2024;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,79;False
+2024-02-01;2024;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,8;False
+2024-03-01;2024;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,74;False
+2024-04-01;2024;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,85;False
+2024-05-01;2024;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,87;False
+2024-06-01;2024;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,87;False
+2024-07-01;2024;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,84;False
+2024-08-01;2024;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,87;False
+2024-09-01;2024;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,88;False
+2024-10-01;2024;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,87;False
+2024-11-01;2024;11;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,88;False
+2024-12-01;2024;12;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,88;False
+2025-01-01;2025;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,9;False
+2025-02-01;2025;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,92;False
+2025-03-01;2025;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,89;False
+2025-04-01;2025;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,9;False
+2025-05-01;2025;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,86;False
+2025-06-01;2025;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,87;False
+2025-07-01;2025;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,85;False
+2025-08-01;2025;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,84;False
+2025-09-01;2025;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,81;False
+2025-10-01;2025;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,79;False
+2025-11-01;2025;11;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,76;False
+2025-12-01;2025;12;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,7;False
+2026-01-01;2026;1;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,7;False
+2026-02-01;2026;2;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,69;False
+2026-03-01;2026;3;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,69;False
+2026-04-01;2026;4;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,68;False
+2026-05-01;2026;5;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,66;False
+2026-06-01;2026;6;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,66;False
+2026-07-01;2026;7;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,64;False
+2026-08-01;2026;8;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,66;False
+2026-09-01;2026;9;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,66;False
+2026-10-01;2026;10;kasza jęczmienna za 0.5 kg;Kasza jęczmienna;Produkty zbożowe;3,62;False
+2019-01-01;2019;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;18,52;False
+2019-02-01;2019;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;18,6;False
+2019-03-01;2019;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;18,59;False
+2019-04-01;2019;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;18,95;False
+2019-05-01;2019;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;19,33;False
+2019-06-01;2019;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;19,6;False
+2019-07-01;2019;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;19,81;False
+2019-08-01;2019;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;20,2;False
+2019-09-01;2019;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;20,32;False
+2019-10-01;2019;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;20,53;False
+2019-11-01;2019;11;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;20,58;False
+2019-12-01;2019;12;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;20,93;False
+2020-01-01;2020;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,33;False
+2020-02-01;2020;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,49;False
+2020-03-01;2020;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,79;False
+2020-04-01;2020;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,94;False
+2020-05-01;2020;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,94;False
+2020-06-01;2020;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,78;False
+2020-07-01;2020;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,6;False
+2020-08-01;2020;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,8;False
+2020-09-01;2020;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,88;False
+2020-10-01;2020;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,79;False
+2020-11-01;2020;11;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,81;False
+2020-12-01;2020;12;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,78;False
+2021-01-01;2021;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,74;False
+2021-02-01;2021;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,57;False
+2021-03-01;2021;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,76;False
+2021-04-01;2021;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,71;False
+2021-05-01;2021;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,86;False
+2021-06-01;2021;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,84;False
+2021-07-01;2021;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,08;False
+2021-08-01;2021;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,17;False
+2021-09-01;2021;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,2;False
+2021-10-01;2021;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;21,96;False
+2021-11-01;2021;11;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,15;False
+2021-12-01;2021;12;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,33;False
+2022-01-01;2022;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,35;False
+2022-02-01;2022;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,23;False
+2022-03-01;2022;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;22,83;False
+2022-04-01;2022;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;24,21;False
+2022-05-01;2022;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;24,75;False
+2022-06-01;2022;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;25,08;False
+2022-07-01;2022;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;25,3;False
+2022-08-01;2022;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;25,62;False
+2022-09-01;2022;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;26,41;False
+2022-10-01;2022;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;27,1;False
+2022-11-01;2022;11;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;27,33;False
+2022-12-01;2022;12;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;27,95;False
+2023-01-01;2023;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;27,93;False
+2023-02-01;2023;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;28,71;False
+2023-03-01;2023;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;29,14;False
+2023-04-01;2023;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;29,45;False
+2023-05-01;2023;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;29,97;False
+2023-06-01;2023;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;29,98;False
+2023-07-01;2023;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,4;False
+2023-08-01;2023;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,34;False
+2023-09-01;2023;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,44;False
+2023-10-01;2023;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,5;False
+2023-11-01;2023;11;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,54;False
+2023-12-01;2023;12;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,69;False
+2024-01-01;2024;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,7;False
+2024-02-01;2024;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,8;False
+2024-03-01;2024;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;30,78;False
+2024-04-01;2024;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;31,72;False
+2024-05-01;2024;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,03;False
+2024-06-01;2024;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,09;False
+2024-07-01;2024;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;31,7;False
+2024-08-01;2024;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,0;False
+2024-09-01;2024;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;31,99;False
+2024-10-01;2024;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,17;False
+2024-11-01;2024;11;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,36;False
+2024-12-01;2024;12;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,05;False
+2025-01-01;2025;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,55;False
+2025-02-01;2025;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,9;False
+2025-03-01;2025;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,54;False
+2025-04-01;2025;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,79;False
+2025-05-01;2025;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,8;False
+2025-06-01;2025;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,84;False
+2025-07-01;2025;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,73;False
+2025-08-01;2025;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,09;False
+2025-09-01;2025;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,23;False
+2025-10-01;2025;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,4;False
+2025-11-01;2025;11;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,39;False
+2025-12-01;2025;12;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,28;False
+2026-01-01;2026;1;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,35;False
+2026-02-01;2026;2;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,41;False
+2026-03-01;2026;3;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,34;False
+2026-04-01;2026;4;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,56;False
+2026-05-01;2026;5;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,37;False
+2026-06-01;2026;6;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,13;False
+2026-07-01;2026;7;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,99;False
+2026-08-01;2026;8;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;32,81;False
+2026-09-01;2026;9;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,34;False
+2026-10-01;2026;10;kiełbasa wędzona za 1 kg;Kiełbasa wędzona;Mięso i wędliny;33,44;False
+2019-01-01;2019;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,48;False
+2019-02-01;2019;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,33;False
+2019-03-01;2019;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,19;False
+2019-04-01;2019;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,0;False
+2019-05-01;2019;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,97;False
+2019-06-01;2019;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,81;False
+2019-07-01;2019;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,74;False
+2019-08-01;2019;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,68;False
+2019-09-01;2019;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,68;False
+2019-10-01;2019;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,7;False
+2019-11-01;2019;11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,69;False
+2019-12-01;2019;12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,66;False
+2020-01-01;2020;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,72;False
+2020-02-01;2020;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,66;False
+2020-03-01;2020;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,67;False
+2020-04-01;2020;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,62;False
+2020-05-01;2020;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,51;False
+2020-06-01;2020;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,43;False
+2020-07-01;2020;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,38;False
+2020-08-01;2020;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,34;False
+2020-09-01;2020;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,46;False
+2020-10-01;2020;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,5;False
+2020-11-01;2020;11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,55;False
+2020-12-01;2020;12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,49;False
+2021-01-01;2021;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,42;False
+2021-02-01;2021;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,42;False
+2021-03-01;2021;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,38;False
+2021-04-01;2021;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,47;False
+2021-05-01;2021;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,48;False
+2021-06-01;2021;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,48;False
+2021-07-01;2021;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,56;False
+2021-08-01;2021;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,57;False
+2021-09-01;2021;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,64;False
+2021-10-01;2021;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,97;False
+2021-11-01;2021;11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,58;False
+2021-12-01;2021;12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,0;False
+2022-01-01;2022;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,15;False
+2022-02-01;2022;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,92;False
+2022-03-01;2022;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,95;False
+2022-04-01;2022;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,39;False
+2022-05-01;2022;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,8;False
+2022-06-01;2022;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,94;False
+2022-07-01;2022;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,1;False
+2022-08-01;2022;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,26;False
+2022-09-01;2022;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,3;False
+2022-10-01;2022;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,49;False
+2022-11-01;2022;11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,58;False
+2022-12-01;2022;12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,57;False
+2023-01-01;2023;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,3;False
+2023-02-01;2023;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,35;False
+2023-03-01;2023;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,22;False
+2023-04-01;2023;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,96;False
+2023-05-01;2023;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,82;False
+2023-06-01;2023;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,67;False
+2023-07-01;2023;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,45;False
+2023-08-01;2023;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,43;False
+2023-09-01;2023;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,36;False
+2023-10-01;2023;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,56;False
+2023-11-01;2023;11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,8;False
+2023-12-01;2023;12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,89;False
+2024-01-01;2024;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,02;False
+2024-02-01;2024;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,95;False
+2024-03-01;2024;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,88;False
+2024-04-01;2024;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,21;False
+2024-05-01;2024;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,26;False
+2024-06-01;2024;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,38;False
+2024-07-01;2024;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,52;False
+2024-08-01;2024;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,72;False
+2024-09-01;2024;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,19;False
+2024-10-01;2024;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,73;False
+2024-11-01;2024;11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,92;False
+2024-12-01;2024;12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,61;False
+2025-01-01;2025;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,61;False
+2025-02-01;2025;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,31;False
+2025-03-01;2025;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,13;False
+2025-04-01;2025;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,23;False
+2025-05-01;2025;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,15;False
+2025-06-01;2025;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,08;False
+2025-07-01;2025;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;9,08;False
+2025-08-01;2025;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,96;False
+2025-09-01;2025;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,94;False
+2025-10-01;2025;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,71;False
+2025-11-01;2025;11;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,43;False
+2025-12-01;2025;12;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;8,2;False
+2026-01-01;2026;1;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;7,6;False
+2026-02-01;2026;2;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,77;False
+2026-03-01;2026;3;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,49;False
+2026-04-01;2026;4;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,36;False
+2026-05-01;2026;5;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,17;False
+2026-06-01;2026;6;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,13;False
+2026-07-01;2026;7;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,99;False
+2026-08-01;2026;8;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;5,98;False
+2026-09-01;2026;9;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,08;False
+2026-10-01;2026;10;masło świeże o zawartości tłuszczu ok. 82,5% za 200 g;Masło;Nabiał;6,13;False
+2019-01-01;2019;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,33;False
+2019-02-01;2019;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;16,81;False
+2019-03-01;2019;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;16,92;False
+2019-04-01;2019;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,06;False
+2019-05-01;2019;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;20,01;False
+2019-06-01;2019;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,57;False
+2019-07-01;2019;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,37;False
+2019-08-01;2019;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,17;False
+2019-09-01;2019;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,44;False
+2019-10-01;2019;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,31;False
+2019-11-01;2019;11;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,61;False
+2019-12-01;2019;12;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;21,29;False
+2020-01-01;2020;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;21,69;False
+2020-02-01;2020;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;20,4;False
+2020-03-01;2020;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;20,92;False
+2020-04-01;2020;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;21,1;False
+2020-05-01;2020;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,94;False
+2020-06-01;2020;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,92;False
+2020-07-01;2020;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,33;False
+2020-08-01;2020;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,19;False
+2020-09-01;2020;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,01;False
+2020-10-01;2020;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,85;False
+2020-11-01;2020;11;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,98;False
+2020-12-01;2020;12;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,65;False
+2021-01-01;2021;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,79;False
+2021-02-01;2021;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,2;False
+2021-03-01;2021;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,91;False
+2021-04-01;2021;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,64;False
+2021-05-01;2021;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,13;False
+2021-06-01;2021;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,64;False
+2021-07-01;2021;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,88;False
+2021-08-01;2021;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,17;False
+2021-09-01;2021;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,15;False
+2021-10-01;2021;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,51;False
+2021-11-01;2021;11;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,68;False
+2021-12-01;2021;12;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,22;False
+2022-01-01;2022;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;18,59;False
+2022-02-01;2022;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;17,06;False
+2022-03-01;2022;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;19,83;False
+2022-04-01;2022;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,82;False
+2022-05-01;2022;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,08;False
+2022-06-01;2022;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;21,72;False
+2022-07-01;2022;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,08;False
+2022-08-01;2022;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,65;False
+2022-09-01;2022;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,94;False
+2022-10-01;2022;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,66;False
+2022-11-01;2022;11;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,53;False
+2022-12-01;2022;12;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;24,13;False
+2023-01-01;2023;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,85;False
+2023-02-01;2023;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,5;False
+2023-03-01;2023;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;24,95;False
+2023-04-01;2023;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,06;False
+2023-05-01;2023;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,72;False
+2023-06-01;2023;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,57;False
+2023-07-01;2023;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,61;False
+2023-08-01;2023;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,3;False
+2023-09-01;2023;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,89;False
+2023-10-01;2023;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,07;False
+2023-11-01;2023;11;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,1;False
+2023-12-01;2023;12;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,11;False
+2024-01-01;2024;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,24;False
+2024-02-01;2024;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,22;False
+2024-03-01;2024;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,4;False
+2024-04-01;2024;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,81;False
+2024-05-01;2024;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,78;False
+2024-06-01;2024;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,48;False
+2024-07-01;2024;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,05;False
+2024-08-01;2024;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,11;False
+2024-09-01;2024;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,69;False
+2024-10-01;2024;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,92;False
+2024-11-01;2024;11;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,85;False
+2024-12-01;2024;12;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,71;False
+2025-01-01;2025;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,03;False
+2025-02-01;2025;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;24,69;False
+2025-03-01;2025;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;24,65;False
+2025-04-01;2025;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,19;False
+2025-05-01;2025;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;26,35;False
+2025-06-01;2025;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,64;False
+2025-07-01;2025;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,3;False
+2025-08-01;2025;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,01;False
+2025-09-01;2025;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;25,08;False
+2025-10-01;2025;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;24,5;False
+2025-11-01;2025;11;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,54;False
+2025-12-01;2025;12;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,44;False
+2026-01-01;2026;1;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,57;False
+2026-02-01;2026;2;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,39;False
+2026-03-01;2026;3;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,32;False
+2026-04-01;2026;4;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;23,09;False
+2026-05-01;2026;5;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,86;False
+2026-06-01;2026;6;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,32;False
+2026-07-01;2026;7;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;21,68;False
+2026-08-01;2026;8;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,08;False
+2026-09-01;2026;9;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,91;False
+2026-10-01;2026;10;mięso wieprzowe z kością (schab środkowy) za 1 kg;Schab;Mięso i wędliny;22,51;False
+2019-01-01;2019;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,71;False
+2019-02-01;2019;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,71;False
+2019-03-01;2019;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,66;False
+2019-04-01;2019;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,68;False
+2019-05-01;2019;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,68;False
+2019-06-01;2019;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,68;False
+2019-07-01;2019;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,7;False
+2019-08-01;2019;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,7;False
+2019-09-01;2019;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,73;False
+2019-10-01;2019;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,73;False
+2019-11-01;2019;11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,76;False
+2019-12-01;2019;12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,78;False
+2020-01-01;2020;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,83;False
+2020-02-01;2020;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,89;False
+2020-03-01;2020;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,9;False
+2020-04-01;2020;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,91;False
+2020-05-01;2020;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,96;False
+2020-06-01;2020;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,98;False
+2020-07-01;2020;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,98;False
+2020-08-01;2020;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,98;False
+2020-09-01;2020;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,95;False
+2020-10-01;2020;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,95;False
+2020-11-01;2020;11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,96;False
+2020-12-01;2020;12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,99;False
+2021-01-01;2021;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,01;False
+2021-02-01;2021;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,01;False
+2021-03-01;2021;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,01;False
+2021-04-01;2021;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,02;False
+2021-05-01;2021;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;2,98;False
+2021-06-01;2021;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,01;False
+2021-07-01;2021;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,03;False
+2021-08-01;2021;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,04;False
+2021-09-01;2021;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,06;False
+2021-10-01;2021;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,07;False
+2021-11-01;2021;11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,12;False
+2021-12-01;2021;12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,18;False
+2022-01-01;2022;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,29;False
+2022-02-01;2022;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,25;False
+2022-03-01;2022;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,25;False
+2022-04-01;2022;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,43;False
+2022-05-01;2022;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,66;False
+2022-06-01;2022;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,76;False
+2022-07-01;2022;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,84;False
+2022-08-01;2022;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,0;False
+2022-09-01;2022;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,08;False
+2022-10-01;2022;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,24;False
+2022-11-01;2022;11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,38;False
+2022-12-01;2022;12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,44;False
+2023-01-01;2023;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,48;False
+2023-02-01;2023;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,49;False
+2023-03-01;2023;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,47;False
+2023-04-01;2023;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,47;False
+2023-05-01;2023;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,41;False
+2023-06-01;2023;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,39;False
+2023-07-01;2023;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,36;False
+2023-08-01;2023;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,35;False
+2023-09-01;2023;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,34;False
+2023-10-01;2023;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,29;False
+2023-11-01;2023;11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,17;False
+2023-12-01;2023;12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,25;False
+2024-01-01;2024;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,29;False
+2024-02-01;2024;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,27;False
+2024-03-01;2024;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,2;False
+2024-04-01;2024;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,33;False
+2024-05-01;2024;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,36;False
+2024-06-01;2024;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,34;False
+2024-07-01;2024;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,34;False
+2024-08-01;2024;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,34;False
+2024-09-01;2024;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,3;False
+2024-10-01;2024;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,38;False
+2024-11-01;2024;11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,39;False
+2024-12-01;2024;12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,4;False
+2025-01-01;2025;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,42;False
+2025-02-01;2025;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,44;False
+2025-03-01;2025;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,37;False
+2025-04-01;2025;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,41;False
+2025-05-01;2025;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,44;False
+2025-06-01;2025;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,43;False
+2025-07-01;2025;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,45;False
+2025-08-01;2025;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,4;False
+2025-09-01;2025;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,37;False
+2025-10-01;2025;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,35;False
+2025-11-01;2025;11;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,36;False
+2025-12-01;2025;12;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,31;False
+2026-01-01;2026;1;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,3;False
+2026-02-01;2026;2;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,28;False
+2026-03-01;2026;3;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,17;False
+2026-04-01;2026;4;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,12;False
+2026-05-01;2026;5;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,11;False
+2026-06-01;2026;6;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,14;False
+2026-07-01;2026;7;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,06;False
+2026-08-01;2026;8;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,03;False
+2026-09-01;2026;9;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;3,98;False
+2026-10-01;2026;10;mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l;Mleko;Nabiał;4,0;False
+2019-01-01;2019;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,62;False
+2019-02-01;2019;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,64;False
+2019-03-01;2019;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,68;False
+2019-04-01;2019;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,66;False
+2019-05-01;2019;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,72;False
+2019-06-01;2019;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,73;False
+2019-07-01;2019;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,73;False
+2019-08-01;2019;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,73;False
+2019-09-01;2019;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,77;False
+2019-10-01;2019;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,78;False
+2019-11-01;2019;11;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,87;False
+2019-12-01;2019;12;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,82;False
+2020-01-01;2020;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,88;False
+2020-02-01;2020;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,91;False
+2020-03-01;2020;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,95;False
+2020-04-01;2020;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,91;False
+2020-05-01;2020;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,98;False
+2020-06-01;2020;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,98;False
+2020-07-01;2020;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,03;False
+2020-08-01;2020;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,98;False
+2020-09-01;2020;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,99;False
+2020-10-01;2020;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,0;False
+2020-11-01;2020;11;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,01;False
+2020-12-01;2020;12;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,0;False
+2021-01-01;2021;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;2,96;False
+2021-02-01;2021;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,04;False
+2021-03-01;2021;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,07;False
+2021-04-01;2021;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,07;False
+2021-05-01;2021;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,01;False
+2021-06-01;2021;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,0;False
+2021-07-01;2021;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,1;False
+2021-08-01;2021;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,12;False
+2021-09-01;2021;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,1;False
+2021-10-01;2021;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,17;False
+2021-11-01;2021;11;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,22;False
+2021-12-01;2021;12;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,33;False
+2022-01-01;2022;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,49;False
+2022-02-01;2022;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,51;False
+2022-03-01;2022;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,62;False
+2022-04-01;2022;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,8;False
+2022-05-01;2022;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,06;False
+2022-06-01;2022;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,2;False
+2022-07-01;2022;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,34;False
+2022-08-01;2022;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,61;False
+2022-09-01;2022;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,7;False
+2022-10-01;2022;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,71;False
+2022-11-01;2022;11;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,69;False
+2022-12-01;2022;12;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,67;False
+2023-01-01;2023;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,82;False
+2023-02-01;2023;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,84;False
+2023-03-01;2023;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,89;False
+2023-04-01;2023;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,83;False
+2023-05-01;2023;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,84;False
+2023-06-01;2023;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,81;False
+2023-07-01;2023;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,67;False
+2023-08-01;2023;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,76;False
+2023-09-01;2023;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,79;False
+2023-10-01;2023;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,84;False
+2023-11-01;2023;11;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,84;False
+2023-12-01;2023;12;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;4,72;False
+2024-01-01;2024;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,89;False
+2024-02-01;2024;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,88;False
+2024-03-01;2024;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,86;False
+2024-04-01;2024;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,86;False
+2024-05-01;2024;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,88;False
+2024-06-01;2024;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,88;False
+2024-07-01;2024;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,87;False
+2024-08-01;2024;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,87;False
+2024-09-01;2024;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,88;False
+2024-10-01;2024;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,89;False
+2024-11-01;2024;11;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,82;False
+2024-12-01;2024;12;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,83;False
+2025-01-01;2025;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,82;False
+2025-02-01;2025;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,83;False
+2025-03-01;2025;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,78;False
+2025-04-01;2025;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,74;False
+2025-05-01;2025;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,79;False
+2025-06-01;2025;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,8;False
+2025-07-01;2025;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,75;False
+2025-08-01;2025;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,75;False
+2025-09-01;2025;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,74;False
+2025-10-01;2025;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,7;False
+2025-11-01;2025;11;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,72;False
+2025-12-01;2025;12;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,74;False
+2026-01-01;2026;1;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,7;False
+2026-02-01;2026;2;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,69;False
+2026-03-01;2026;3;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,67;False
+2026-04-01;2026;4;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,61;False
+2026-05-01;2026;5;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,61;False
+2026-06-01;2026;6;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,63;False
+2026-07-01;2026;7;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,59;False
+2026-08-01;2026;8;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,61;False
+2026-09-01;2026;9;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,58;False
+2026-10-01;2026;10;mąka pszenna za 1 kg;Mąka pszenna;Produkty zbożowe;3,61;False
+2019-01-01;2019;1;pomarańcze za 1 kg;Pomarańcze;Owoce;5,15;False
+2019-02-01;2019;2;pomarańcze za 1 kg;Pomarańcze;Owoce;5,02;False
+2019-03-01;2019;3;pomarańcze za 1 kg;Pomarańcze;Owoce;5,16;False
+2019-04-01;2019;4;pomarańcze za 1 kg;Pomarańcze;Owoce;5,17;False
+2019-05-01;2019;5;pomarańcze za 1 kg;Pomarańcze;Owoce;5,46;False
+2019-06-01;2019;6;pomarańcze za 1 kg;Pomarańcze;Owoce;5,58;False
+2019-07-01;2019;7;pomarańcze za 1 kg;Pomarańcze;Owoce;5,66;False
+2019-08-01;2019;8;pomarańcze za 1 kg;Pomarańcze;Owoce;5,91;False
+2019-09-01;2019;9;pomarańcze za 1 kg;Pomarańcze;Owoce;6,01;False
+2019-10-01;2019;10;pomarańcze za 1 kg;Pomarańcze;Owoce;6,01;False
+2019-11-01;2019;11;pomarańcze za 1 kg;Pomarańcze;Owoce;5,88;False
+2019-12-01;2019;12;pomarańcze za 1 kg;Pomarańcze;Owoce;5,51;False
+2020-01-01;2020;1;pomarańcze za 1 kg;Pomarańcze;Owoce;5,52;False
+2020-02-01;2020;2;pomarańcze za 1 kg;Pomarańcze;Owoce;5,64;False
+2020-03-01;2020;3;pomarańcze za 1 kg;Pomarańcze;Owoce;5,67;False
+2020-04-01;2020;4;pomarańcze za 1 kg;Pomarańcze;Owoce;6,27;False
+2020-05-01;2020;5;pomarańcze za 1 kg;Pomarańcze;Owoce;6,81;False
+2020-06-01;2020;6;pomarańcze za 1 kg;Pomarańcze;Owoce;6,88;False
+2020-07-01;2020;7;pomarańcze za 1 kg;Pomarańcze;Owoce;6,93;False
+2020-08-01;2020;8;pomarańcze za 1 kg;Pomarańcze;Owoce;7,14;False
+2020-09-01;2020;9;pomarańcze za 1 kg;Pomarańcze;Owoce;7,44;False
+2020-10-01;2020;10;pomarańcze za 1 kg;Pomarańcze;Owoce;7,7;False
+2020-11-01;2020;11;pomarańcze za 1 kg;Pomarańcze;Owoce;7,09;False
+2020-12-01;2020;12;pomarańcze za 1 kg;Pomarańcze;Owoce;6,0;False
+2021-01-01;2021;1;pomarańcze za 1 kg;Pomarańcze;Owoce;5,97;False
+2021-02-01;2021;2;pomarańcze za 1 kg;Pomarańcze;Owoce;5,84;False
+2021-03-01;2021;3;pomarańcze za 1 kg;Pomarańcze;Owoce;5,83;False
+2021-04-01;2021;4;pomarańcze za 1 kg;Pomarańcze;Owoce;6,02;False
+2021-05-01;2021;5;pomarańcze za 1 kg;Pomarańcze;Owoce;6,26;False
+2021-06-01;2021;6;pomarańcze za 1 kg;Pomarańcze;Owoce;6,41;False
+2021-07-01;2021;7;pomarańcze za 1 kg;Pomarańcze;Owoce;6,49;False
+2021-08-01;2021;8;pomarańcze za 1 kg;Pomarańcze;Owoce;6,72;False
+2021-09-01;2021;9;pomarańcze za 1 kg;Pomarańcze;Owoce;6,9;False
+2021-10-01;2021;10;pomarańcze za 1 kg;Pomarańcze;Owoce;6,91;False
+2021-11-01;2021;11;pomarańcze za 1 kg;Pomarańcze;Owoce;6,52;False
+2021-12-01;2021;12;pomarańcze za 1 kg;Pomarańcze;Owoce;5,94;False
+2022-01-01;2022;1;pomarańcze za 1 kg;Pomarańcze;Owoce;6,26;False
+2022-02-01;2022;2;pomarańcze za 1 kg;Pomarańcze;Owoce;6,1;False
+2022-03-01;2022;3;pomarańcze za 1 kg;Pomarańcze;Owoce;5,91;False
+2022-04-01;2022;4;pomarańcze za 1 kg;Pomarańcze;Owoce;6,35;False
+2022-05-01;2022;5;pomarańcze za 1 kg;Pomarańcze;Owoce;6,27;False
+2022-06-01;2022;6;pomarańcze za 1 kg;Pomarańcze;Owoce;6,39;False
+2022-07-01;2022;7;pomarańcze za 1 kg;Pomarańcze;Owoce;6,37;False
+2022-08-01;2022;8;pomarańcze za 1 kg;Pomarańcze;Owoce;6,93;False
+2022-09-01;2022;9;pomarańcze za 1 kg;Pomarańcze;Owoce;7,7;False
+2022-10-01;2022;10;pomarańcze za 1 kg;Pomarańcze;Owoce;7,93;False
+2022-11-01;2022;11;pomarańcze za 1 kg;Pomarańcze;Owoce;7,49;False
+2022-12-01;2022;12;pomarańcze za 1 kg;Pomarańcze;Owoce;6,97;False
+2023-01-01;2023;1;pomarańcze za 1 kg;Pomarańcze;Owoce;7,17;False
+2023-02-01;2023;2;pomarańcze za 1 kg;Pomarańcze;Owoce;7,1;False
+2023-03-01;2023;3;pomarańcze za 1 kg;Pomarańcze;Owoce;7,12;False
+2023-04-01;2023;4;pomarańcze za 1 kg;Pomarańcze;Owoce;7,44;False
+2023-05-01;2023;5;pomarańcze za 1 kg;Pomarańcze;Owoce;7,42;False
+2023-06-01;2023;6;pomarańcze za 1 kg;Pomarańcze;Owoce;7,77;False
+2023-07-01;2023;7;pomarańcze za 1 kg;Pomarańcze;Owoce;7,88;False
+2023-08-01;2023;8;pomarańcze za 1 kg;Pomarańcze;Owoce;7,98;False
+2023-09-01;2023;9;pomarańcze za 1 kg;Pomarańcze;Owoce;7,86;False
+2023-10-01;2023;10;pomarańcze za 1 kg;Pomarańcze;Owoce;8,06;False
+2023-11-01;2023;11;pomarańcze za 1 kg;Pomarańcze;Owoce;8,18;False
+2023-12-01;2023;12;pomarańcze za 1 kg;Pomarańcze;Owoce;7,51;False
+2024-01-01;2024;1;pomarańcze za 1 kg;Pomarańcze;Owoce;7,45;False
+2024-02-01;2024;2;pomarańcze za 1 kg;Pomarańcze;Owoce;7,27;False
+2024-03-01;2024;3;pomarańcze za 1 kg;Pomarańcze;Owoce;6,92;False
+2024-04-01;2024;4;pomarańcze za 1 kg;Pomarańcze;Owoce;7,05;False
+2024-05-01;2024;5;pomarańcze za 1 kg;Pomarańcze;Owoce;7,13;False
+2024-06-01;2024;6;pomarańcze za 1 kg;Pomarańcze;Owoce;7,43;False
+2024-07-01;2024;7;pomarańcze za 1 kg;Pomarańcze;Owoce;7,7;False
+2024-08-01;2024;8;pomarańcze za 1 kg;Pomarańcze;Owoce;7,79;False
+2024-09-01;2024;9;pomarańcze za 1 kg;Pomarańcze;Owoce;7,97;False
+2024-10-01;2024;10;pomarańcze za 1 kg;Pomarańcze;Owoce;8,26;False
+2024-11-01;2024;11;pomarańcze za 1 kg;Pomarańcze;Owoce;7,55;False
+2024-12-01;2024;12;pomarańcze za 1 kg;Pomarańcze;Owoce;7,06;False
+2025-01-01;2025;1;pomarańcze za 1 kg;Pomarańcze;Owoce;7,39;False
+2025-02-01;2025;2;pomarańcze za 1 kg;Pomarańcze;Owoce;7,33;False
+2025-03-01;2025;3;pomarańcze za 1 kg;Pomarańcze;Owoce;7,17;False
+2025-04-01;2025;4;pomarańcze za 1 kg;Pomarańcze;Owoce;7,53;False
+2025-05-01;2025;5;pomarańcze za 1 kg;Pomarańcze;Owoce;7,73;False
+2025-06-01;2025;6;pomarańcze za 1 kg;Pomarańcze;Owoce;7,93;False
+2025-07-01;2025;7;pomarańcze za 1 kg;Pomarańcze;Owoce;8,02;False
+2025-08-01;2025;8;pomarańcze za 1 kg;Pomarańcze;Owoce;8,27;False
+2025-09-01;2025;9;pomarańcze za 1 kg;Pomarańcze;Owoce;8,02;False
+2025-10-01;2025;10;pomarańcze za 1 kg;Pomarańcze;Owoce;7,73;False
+2025-11-01;2025;11;pomarańcze za 1 kg;Pomarańcze;Owoce;7,29;False
+2025-12-01;2025;12;pomarańcze za 1 kg;Pomarańcze;Owoce;6,94;False
+2026-01-01;2026;1;pomarańcze za 1 kg;Pomarańcze;Owoce;7,12;False
+2026-02-01;2026;2;pomarańcze za 1 kg;Pomarańcze;Owoce;7,37;False
+2026-03-01;2026;3;pomarańcze za 1 kg;Pomarańcze;Owoce;7,47;False
+2026-04-01;2026;4;pomarańcze za 1 kg;Pomarańcze;Owoce;7,3;False
+2026-05-01;2026;5;pomarańcze za 1 kg;Pomarańcze;Owoce;7,38;False
+2026-06-01;2026;6;pomarańcze za 1 kg;Pomarańcze;Owoce;7,53;False
+2026-07-01;2026;7;pomarańcze za 1 kg;Pomarańcze;Owoce;7,39;False
+2026-08-01;2026;8;pomarańcze za 1 kg;Pomarańcze;Owoce;7,47;False
+2026-09-01;2026;9;pomarańcze za 1 kg;Pomarańcze;Owoce;7,21;False
+2026-10-01;2026;10;pomarańcze za 1 kg;Pomarańcze;Owoce;7,06;False
+2019-01-01;2019;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,48;False
+2019-02-01;2019;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,57;False
+2019-03-01;2019;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,65;False
+2019-04-01;2019;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,63;False
+2019-05-01;2019;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,59;False
+2019-06-01;2019;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,59;False
+2019-07-01;2019;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,7;False
+2019-08-01;2019;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,74;False
+2019-09-01;2019;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,92;False
+2019-10-01;2019;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,79;False
+2019-11-01;2019;11;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,94;False
+2019-12-01;2019;12;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;13,86;False
+2020-01-01;2020;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,12;False
+2020-02-01;2020;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,07;False
+2020-03-01;2020;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,18;False
+2020-04-01;2020;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,24;False
+2020-05-01;2020;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,31;False
+2020-06-01;2020;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,3;False
+2020-07-01;2020;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,41;False
+2020-08-01;2020;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,36;False
+2020-09-01;2020;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,27;False
+2020-10-01;2020;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,32;False
+2020-11-01;2020;11;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,34;False
+2020-12-01;2020;12;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,38;False
+2021-01-01;2021;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,37;False
+2021-02-01;2021;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,35;False
+2021-03-01;2021;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,4;False
+2021-04-01;2021;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,32;False
+2021-05-01;2021;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,49;False
+2021-06-01;2021;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,56;False
+2021-07-01;2021;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,56;False
+2021-08-01;2021;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,52;False
+2021-09-01;2021;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,65;False
+2021-10-01;2021;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,68;False
+2021-11-01;2021;11;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;14,93;False
+2021-12-01;2021;12;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;15,26;False
+2022-01-01;2022;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;15,9;False
+2022-02-01;2022;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;15,47;False
+2022-03-01;2022;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;15,52;False
+2022-04-01;2022;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;15,9;False
+2022-05-01;2022;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;16,33;False
+2022-06-01;2022;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;16,61;False
+2022-07-01;2022;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;16,85;False
+2022-08-01;2022;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;17,26;False
+2022-09-01;2022;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;17,57;False
+2022-10-01;2022;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;18,41;False
+2022-11-01;2022;11;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;18,94;False
+2022-12-01;2022;12;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;19,17;False
+2023-01-01;2023;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;19,93;False
+2023-02-01;2023;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;19,99;False
+2023-03-01;2023;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,08;False
+2023-04-01;2023;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,26;False
+2023-05-01;2023;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,2;False
+2023-06-01;2023;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,21;False
+2023-07-01;2023;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,07;False
+2023-08-01;2023;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,21;False
+2023-09-01;2023;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,08;False
+2023-10-01;2023;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,07;False
+2023-11-01;2023;11;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,17;False
+2023-12-01;2023;12;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,0;False
+2024-01-01;2024;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,35;False
+2024-02-01;2024;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,23;False
+2024-03-01;2024;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,14;False
+2024-04-01;2024;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,6;False
+2024-05-01;2024;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,82;False
+2024-06-01;2024;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,79;False
+2024-07-01;2024;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,79;False
+2024-08-01;2024;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,79;False
+2024-09-01;2024;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,96;False
+2024-10-01;2024;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,11;False
+2024-11-01;2024;11;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;20,87;False
+2024-12-01;2024;12;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,06;False
+2025-01-01;2025;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,43;False
+2025-02-01;2025;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,23;False
+2025-03-01;2025;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,42;False
+2025-04-01;2025;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,35;False
+2025-05-01;2025;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,64;False
+2025-06-01;2025;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,39;False
+2025-07-01;2025;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,38;False
+2025-08-01;2025;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,44;False
+2025-09-01;2025;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,32;False
+2025-10-01;2025;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,54;False
+2025-11-01;2025;11;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,39;False
+2025-12-01;2025;12;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,34;False
+2026-01-01;2026;1;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,31;False
+2026-02-01;2026;2;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,41;False
+2026-03-01;2026;3;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,38;False
+2026-04-01;2026;4;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,25;False
+2026-05-01;2026;5;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,37;False
+2026-06-01;2026;6;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,41;False
+2026-07-01;2026;7;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,37;False
+2026-08-01;2026;8;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,32;False
+2026-09-01;2026;9;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,43;False
+2026-10-01;2026;10;ser twarogowy półtłusty za 1 kg;Twaróg;Nabiał;21,25;False
+2019-01-01;2019;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,81;False
+2019-02-01;2019;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,85;False
+2019-03-01;2019;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,86;False
+2019-04-01;2019;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,83;False
+2019-05-01;2019;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,86;False
+2019-06-01;2019;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,91;False
+2019-07-01;2019;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,95;False
+2019-08-01;2019;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,93;False
+2019-09-01;2019;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,94;False
+2019-10-01;2019;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,96;False
+2019-11-01;2019;11;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,91;False
+2019-12-01;2019;12;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,92;False
+2020-01-01;2020;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,96;False
+2020-02-01;2020;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,01;False
+2020-03-01;2020;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,02;False
+2020-04-01;2020;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,99;False
+2020-05-01;2020;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,02;False
+2020-06-01;2020;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,98;False
+2020-07-01;2020;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,05;False
+2020-08-01;2020;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,03;False
+2020-09-01;2020;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,05;False
+2020-10-01;2020;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,08;False
+2020-11-01;2020;11;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,07;False
+2020-12-01;2020;12;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;3,96;False
+2021-01-01;2021;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,07;False
+2021-02-01;2021;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,12;False
+2021-03-01;2021;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,13;False
+2021-04-01;2021;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,08;False
+2021-05-01;2021;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,1;False
+2021-06-01;2021;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,05;False
+2021-07-01;2021;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,06;False
+2021-08-01;2021;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,05;False
+2021-09-01;2021;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,12;False
+2021-10-01;2021;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,15;False
+2021-11-01;2021;11;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,07;False
+2021-12-01;2021;12;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,19;False
+2022-01-01;2022;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,2;False
+2022-02-01;2022;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,14;False
+2022-03-01;2022;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,06;False
+2022-04-01;2022;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,07;False
+2022-05-01;2022;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,08;False
+2022-06-01;2022;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,06;False
+2022-07-01;2022;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,1;False
+2022-08-01;2022;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,16;False
+2022-09-01;2022;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,18;False
+2022-10-01;2022;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,23;False
+2022-11-01;2022;11;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,27;False
+2022-12-01;2022;12;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,27;False
+2023-01-01;2023;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,36;False
+2023-02-01;2023;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,43;False
+2023-03-01;2023;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,4;False
+2023-04-01;2023;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,49;False
+2023-05-01;2023;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,57;False
+2023-06-01;2023;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,59;False
+2023-07-01;2023;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,62;False
+2023-08-01;2023;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,6;False
+2023-09-01;2023;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,63;False
+2023-10-01;2023;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,66;False
+2023-11-01;2023;11;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,67;False
+2023-12-01;2023;12;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,62;False
+2024-01-01;2024;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,57;False
+2024-02-01;2024;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,62;False
+2024-03-01;2024;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,7;False
+2024-04-01;2024;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,82;False
+2024-05-01;2024;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,84;False
+2024-06-01;2024;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,87;False
+2024-07-01;2024;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,89;False
+2024-08-01;2024;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,87;False
+2024-09-01;2024;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,9;False
+2024-10-01;2024;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,96;False
+2024-11-01;2024;11;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,98;False
+2024-12-01;2024;12;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;4,98;False
+2025-01-01;2025;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,06;False
+2025-02-01;2025;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,23;False
+2025-03-01;2025;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,28;False
+2025-04-01;2025;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,32;False
+2025-05-01;2025;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,43;False
+2025-06-01;2025;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,52;False
+2025-07-01;2025;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,52;False
+2025-08-01;2025;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,59;False
+2025-09-01;2025;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,55;False
+2025-10-01;2025;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,55;False
+2025-11-01;2025;11;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,49;False
+2025-12-01;2025;12;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,47;False
+2026-01-01;2026;1;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,44;False
+2026-02-01;2026;2;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,45;False
+2026-03-01;2026;3;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,46;False
+2026-04-01;2026;4;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,37;False
+2026-05-01;2026;5;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,38;False
+2026-06-01;2026;6;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,33;False
+2026-07-01;2026;7;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,34;False
+2026-08-01;2026;8;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,39;False
+2026-09-01;2026;9;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,31;False
+2026-10-01;2026;10;sok jabłkowy za 1 l;Sok jabłkowy;Pozostałe;5,3;False
+2019-01-01;2019;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;27,0;False
+2019-02-01;2019;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;26,89;False
+2019-03-01;2019;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;27,15;False
+2019-04-01;2019;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;27,73;False
+2019-05-01;2019;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;28,22;False
+2019-06-01;2019;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;28,47;False
+2019-07-01;2019;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;28,64;False
+2019-08-01;2019;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;28,78;False
+2019-09-01;2019;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;29,13;False
+2019-10-01;2019;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;29,45;False
+2019-11-01;2019;11;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;29,61;False
+2019-12-01;2019;12;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;30,16;False
+2020-01-01;2020;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;30,71;False
+2020-02-01;2020;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,1;False
+2020-03-01;2020;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,38;False
+2020-04-01;2020;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,9;False
+2020-05-01;2020;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,95;False
+2020-06-01;2020;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,06;False
+2020-07-01;2020;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,94;False
+2020-08-01;2020;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,05;False
+2020-09-01;2020;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,96;False
+2020-10-01;2020;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,97;False
+2020-11-01;2020;11;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,92;False
+2020-12-01;2020;12;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,95;False
+2021-01-01;2021;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,93;False
+2021-02-01;2021;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,56;False
+2021-03-01;2021;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,94;False
+2021-04-01;2021;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,9;False
+2021-05-01;2021;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,92;False
+2021-06-01;2021;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,15;False
+2021-07-01;2021;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,17;False
+2021-08-01;2021;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,05;False
+2021-09-01;2021;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;31,92;False
+2021-10-01;2021;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,26;False
+2021-11-01;2021;11;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,29;False
+2021-12-01;2021;12;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,44;False
+2022-01-01;2022;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,53;False
+2022-02-01;2022;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,26;False
+2022-03-01;2022;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;32,88;False
+2022-04-01;2022;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;34,54;False
+2022-05-01;2022;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;35,37;False
+2022-06-01;2022;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;35,6;False
+2022-07-01;2022;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;35,85;False
+2022-08-01;2022;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;36,02;False
+2022-09-01;2022;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;36,99;False
+2022-10-01;2022;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;37,62;False
+2022-11-01;2022;11;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;38,09;False
+2022-12-01;2022;12;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;38,5;False
+2023-01-01;2023;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;39,03;False
+2023-02-01;2023;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;39,61;False
+2023-03-01;2023;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;40,19;False
+2023-04-01;2023;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;40,76;False
+2023-05-01;2023;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;41,3;False
+2023-06-01;2023;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;41,67;False
+2023-07-01;2023;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;41,89;False
+2023-08-01;2023;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;42,12;False
+2023-09-01;2023;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;42,17;False
+2023-10-01;2023;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;42,21;False
+2023-11-01;2023;11;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;42,03;False
+2023-12-01;2023;12;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;42,26;False
+2024-01-01;2024;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;42,21;False
+2024-02-01;2024;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;43,02;False
+2024-03-01;2024;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;42,66;False
+2024-04-01;2024;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;43,58;False
+2024-05-01;2024;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;43,84;False
+2024-06-01;2024;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;44,15;False
+2024-07-01;2024;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;44,72;False
+2024-08-01;2024;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;44,67;False
+2024-09-01;2024;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;44,23;False
+2024-10-01;2024;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;44,7;False
+2024-11-01;2024;11;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;44,92;False
+2024-12-01;2024;12;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;44,9;False
+2025-01-01;2025;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,31;False
+2025-02-01;2025;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,48;False
+2025-03-01;2025;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,49;False
+2025-04-01;2025;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,71;False
+2025-05-01;2025;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,71;False
+2025-06-01;2025;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,96;False
+2025-07-01;2025;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,2;False
+2025-08-01;2025;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,18;False
+2025-09-01;2025;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,97;False
+2025-10-01;2025;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,15;False
+2025-11-01;2025;11;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,5;False
+2025-12-01;2025;12;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;45,62;False
+2026-01-01;2026;1;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;47,04;False
+2026-02-01;2026;2;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,75;False
+2026-03-01;2026;3;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,69;False
+2026-04-01;2026;4;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;47,13;False
+2026-05-01;2026;5;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;47,04;False
+2026-06-01;2026;6;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,88;False
+2026-07-01;2026;7;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,85;False
+2026-08-01;2026;8;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,91;False
+2026-09-01;2026;9;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,62;False
+2026-10-01;2026;10;szynka wieprzowa gotowana za 1 kg;Szynka gotowana;Mięso i wędliny;46,18;False
+2019-01-01;2019;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,7;False
+2019-02-01;2019;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,9;False
+2019-03-01;2019;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,09;False
+2019-04-01;2019;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,35;False
+2019-05-01;2019;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,97;False
+2019-06-01;2019;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,33;False
+2019-07-01;2019;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,02;False
+2019-08-01;2019;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,85;False
+2019-09-01;2019;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,67;False
+2019-10-01;2019;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,57;False
+2019-11-01;2019;11;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,52;False
+2019-12-01;2019;12;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,56;False
+2020-01-01;2020;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,58;False
+2020-02-01;2020;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,54;False
+2020-03-01;2020;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,56;False
+2020-04-01;2020;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,63;False
+2020-05-01;2020;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,74;False
+2020-06-01;2020;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,79;False
+2020-07-01;2020;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,86;False
+2020-08-01;2020;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,44;False
+2020-09-01;2020;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,53;False
+2020-10-01;2020;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,5;False
+2020-11-01;2020;11;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,51;False
+2020-12-01;2020;12;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,51;False
+2021-01-01;2021;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,54;False
+2021-02-01;2021;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,55;False
+2021-03-01;2021;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,53;False
+2021-04-01;2021;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,58;False
+2021-05-01;2021;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,75;False
+2021-06-01;2021;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,51;False
+2021-07-01;2021;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,23;False
+2021-08-01;2021;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,83;False
+2021-09-01;2021;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,82;False
+2021-10-01;2021;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,8;False
+2021-11-01;2021;11;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,82;False
+2021-12-01;2021;12;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,85;False
+2022-01-01;2022;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,93;False
+2022-02-01;2022;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,92;False
+2022-03-01;2022;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,91;False
+2022-04-01;2022;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;1,96;False
+2022-05-01;2022;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,13;False
+2022-06-01;2022;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,81;False
+2022-07-01;2022;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,27;False
+2022-08-01;2022;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,05;False
+2022-09-01;2022;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,09;False
+2022-10-01;2022;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,09;False
+2022-11-01;2022;11;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,12;False
+2022-12-01;2022;12;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,19;False
+2023-01-01;2023;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,25;False
+2023-02-01;2023;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,22;False
+2023-03-01;2023;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,27;False
+2023-04-01;2023;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,3;False
+2023-05-01;2023;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,53;False
+2023-06-01;2023;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,82;True
+2023-07-01;2023;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,31;False
+2023-08-01;2023;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,93;False
+2023-09-01;2023;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,88;False
+2023-10-01;2023;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,69;False
+2023-11-01;2023;11;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,75;False
+2023-12-01;2023;12;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,69;False
+2024-01-01;2024;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,8;False
+2024-02-01;2024;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,8;False
+2024-03-01;2024;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,83;False
+2024-04-01;2024;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,99;False
+2024-05-01;2024;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,36;False
+2024-06-01;2024;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;4,03;True
+2024-07-01;2024;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,12;False
+2024-08-01;2024;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,66;False
+2024-09-01;2024;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,63;False
+2024-10-01;2024;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,56;False
+2024-11-01;2024;11;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,56;False
+2024-12-01;2024;12;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,68;False
+2025-01-01;2025;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,67;False
+2025-02-01;2025;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,7;False
+2025-03-01;2025;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,7;False
+2025-04-01;2025;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,68;False
+2025-05-01;2025;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,09;False
+2025-06-01;2025;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,29;False
+2025-07-01;2025;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,53;False
+2025-08-01;2025;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,3;False
+2025-09-01;2025;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,22;False
+2025-10-01;2025;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,12;False
+2025-11-01;2025;11;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,04;False
+2025-12-01;2025;12;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,0;False
+2026-01-01;2026;1;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,08;False
+2026-02-01;2026;2;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,03;False
+2026-03-01;2026;3;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,08;False
+2026-04-01;2026;4;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,07;False
+2026-05-01;2026;5;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,14;False
+2026-06-01;2026;6;ziemniaki za 1 kg;Ziemniaki;Warzywa;3,18;False
+2026-07-01;2026;7;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,66;False
+2026-08-01;2026;8;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,25;False
+2026-09-01;2026;9;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,13;False
+2026-10-01;2026;10;ziemniaki za 1 kg;Ziemniaki;Warzywa;2,05;False
