@@ -1,0 +1,331 @@
+data,Produkt,cena,prognoza,converged
+2025-01-01,kasza jęczmienna za 0.5 kg,3.9,3.870787412281822,True
+2025-02-01,kasza jęczmienna za 0.5 kg,3.92,3.9085665552200837,True
+2025-03-01,kasza jęczmienna za 0.5 kg,3.89,3.934610845604748,True
+2025-04-01,kasza jęczmienna za 0.5 kg,3.9,3.8840666896536122,True
+2025-05-01,kasza jęczmienna za 0.5 kg,3.86,3.893679777467108,True
+2025-06-01,kasza jęczmienna za 0.5 kg,3.87,3.856038324589459,True
+2025-07-01,kasza jęczmienna za 0.5 kg,3.85,3.8784605899891353,True
+2025-08-01,kasza jęczmienna za 0.5 kg,3.84,3.8324643992316405,True
+2025-09-01,kasza jęczmienna za 0.5 kg,3.81,3.8354326452586647,True
+2025-10-01,kasza jęczmienna za 0.5 kg,3.79,3.7968228974440676,True
+2025-11-01,kasza jęczmienna za 0.5 kg,3.76,3.773566043029898,True
+2025-12-01,kasza jęczmienna za 0.5 kg,3.7,3.7492615404148837,True
+2026-01-01,kasza jęczmienna za 0.5 kg,3.7,3.674611381134859,True
+2026-02-01,kasza jęczmienna za 0.5 kg,3.69,3.679863406672073,True
+2026-03-01,kasza jęczmienna za 0.5 kg,3.69,3.670003049868619,True
+2026-04-01,kasza jęczmienna za 0.5 kg,3.68,3.761401989716344,True
+2026-05-01,kasza jęczmienna za 0.5 kg,3.66,3.641551265936822,True
+2026-06-01,kasza jęczmienna za 0.5 kg,3.66,3.641575762937779,True
+2026-07-01,kasza jęczmienna za 0.5 kg,3.64,3.5579808111828783,True
+2026-08-01,kasza jęczmienna za 0.5 kg,3.66,3.6772170225364036,True
+2026-09-01,kasza jęczmienna za 0.5 kg,3.66,3.658230599887375,True
+2026-10-01,kasza jęczmienna za 0.5 kg,3.62,3.6444018942793974,True
+2025-01-01,chleb pszenno-żytni za 0.5 kg,5.28,5.2366825618711665,True
+2025-02-01,chleb pszenno-żytni za 0.5 kg,5.32,5.307733019236004,True
+2025-03-01,chleb pszenno-żytni za 0.5 kg,5.34,5.345638295977795,True
+2025-04-01,chleb pszenno-żytni za 0.5 kg,5.35,5.40284274632119,True
+2025-05-01,chleb pszenno-żytni za 0.5 kg,5.37,5.339181574595701,True
+2025-06-01,chleb pszenno-żytni za 0.5 kg,5.4,5.387793321573592,True
+2025-07-01,chleb pszenno-żytni za 0.5 kg,5.39,5.423706438184443,True
+2025-08-01,chleb pszenno-żytni za 0.5 kg,5.41,5.386108804702866,True
+2025-09-01,chleb pszenno-żytni za 0.5 kg,5.42,5.419291460088384,True
+2025-10-01,chleb pszenno-żytni za 0.5 kg,5.42,5.43178507092432,True
+2025-11-01,chleb pszenno-żytni za 0.5 kg,5.43,5.421956901799697,True
+2025-12-01,chleb pszenno-żytni za 0.5 kg,5.45,5.444985417218241,True
+2026-01-01,chleb pszenno-żytni za 0.5 kg,5.45,5.469291194105263,True
+2026-02-01,chleb pszenno-żytni za 0.5 kg,5.47,5.4603564116018175,True
+2026-03-01,chleb pszenno-żytni za 0.5 kg,5.49,5.4718717811907185,True
+2026-04-01,chleb pszenno-żytni za 0.5 kg,5.53,5.603504216849973,True
+2026-05-01,chleb pszenno-żytni za 0.5 kg,5.54,5.491007587906298,True
+2026-06-01,chleb pszenno-żytni za 0.5 kg,5.53,5.551976445669094,True
+2026-07-01,chleb pszenno-żytni za 0.5 kg,5.53,5.42697744068136,True
+2026-08-01,chleb pszenno-żytni za 0.5 kg,5.54,5.605904971120403,True
+2026-09-01,chleb pszenno-żytni za 0.5 kg,5.55,5.5396273275710985,True
+2026-10-01,chleb pszenno-żytni za 0.5 kg,5.57,5.541833942121048,True
+2025-01-01,mąka pszenna za 1 kg,3.82,4.023570110401718,True
+2025-02-01,mąka pszenna za 1 kg,3.83,3.7717694095707213,True
+2025-03-01,mąka pszenna za 1 kg,3.78,3.8035874081753223,True
+2025-04-01,mąka pszenna za 1 kg,3.74,3.7519297565382432,True
+2025-05-01,mąka pszenna za 1 kg,3.79,3.7036659293299277,True
+2025-06-01,mąka pszenna za 1 kg,3.8,3.7864060066913945,True
+2025-07-01,mąka pszenna za 1 kg,3.75,3.8068709502215734,True
+2025-08-01,mąka pszenna za 1 kg,3.75,3.7340510730964005,True
+2025-09-01,mąka pszenna za 1 kg,3.74,3.742038045299517,True
+2025-10-01,mąka pszenna za 1 kg,3.7,3.730398062219913,True
+2025-11-01,mąka pszenna za 1 kg,3.72,3.7072056425549356,True
+2025-12-01,mąka pszenna za 1 kg,3.74,3.714334256734201,True
+2026-01-01,mąka pszenna za 1 kg,3.7,3.744359071693912,True
+2026-02-01,mąka pszenna za 1 kg,3.69,3.689221910681258,True
+2026-03-01,mąka pszenna za 1 kg,3.67,3.691953519036803,True
+2026-04-01,mąka pszenna za 1 kg,3.61,3.718446167209733,True
+2026-05-01,mąka pszenna za 1 kg,3.61,3.5605280294157744,True
+2026-06-01,mąka pszenna za 1 kg,3.63,3.5965855143377947,True
+2026-07-01,mąka pszenna za 1 kg,3.59,3.587224382141808,True
+2026-08-01,mąka pszenna za 1 kg,3.61,3.6040509699606895,True
+2026-09-01,mąka pszenna za 1 kg,3.58,3.6087554495044154,True
+2026-10-01,mąka pszenna za 1 kg,3.61,3.5722275388208002,True
+2025-01-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,26.03,25.82259288943485,True
+2025-02-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,24.69,25.52967628991861,True
+2025-03-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,24.65,24.695892307509265,True
+2025-04-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,26.19,25.438423089464532,True
+2025-05-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,26.35,26.145033160429193,True
+2025-06-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,25.64,26.239867889437996,True
+2025-07-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,25.3,25.429869152529854,True
+2025-08-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,25.01,25.308660207653425,True
+2025-09-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,25.08,24.783116341753892,True
+2025-10-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,24.5,25.328196066327482,True
+2025-11-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,23.54,24.09952103262358,True
+2025-12-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,23.44,23.66598632081342,True
+2026-01-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,23.57,23.556082568516327,True
+2026-02-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,22.39,23.09624818261343,True
+2026-03-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,22.32,22.094173530259912,True
+2026-04-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,23.09,24.289528658450887,True
+2026-05-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,22.86,22.62115998638375,True
+2026-06-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,22.32,22.962359780944098,True
+2026-07-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,21.68,20.628628664904017,True
+2026-08-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,22.08,22.54001650410148,True
+2026-09-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,22.91,21.533506428868563,True
+2026-10-01,mięso wieprzowe z kością (schab środkowy) za 1 kg,22.51,23.105141298588663,True
+2025-01-01,kiełbasa wędzona za 1 kg,32.55,31.989058568447696,True
+2025-02-01,kiełbasa wędzona za 1 kg,32.9,32.67823957431909,True
+2025-03-01,kiełbasa wędzona za 1 kg,32.54,33.0824023128955,True
+2025-04-01,kiełbasa wędzona za 1 kg,32.79,32.61142129596579,True
+2025-05-01,kiełbasa wędzona za 1 kg,32.8,32.81359106835775,True
+2025-06-01,kiełbasa wędzona za 1 kg,32.84,32.87615798831966,True
+2025-07-01,kiełbasa wędzona za 1 kg,32.73,32.93607115768121,True
+2025-08-01,kiełbasa wędzona za 1 kg,33.09,32.69494765907984,True
+2025-09-01,kiełbasa wędzona za 1 kg,33.23,33.21748952216985,True
+2025-10-01,kiełbasa wędzona za 1 kg,33.4,33.3128476533007,True
+2025-11-01,kiełbasa wędzona za 1 kg,33.39,33.49805042804614,True
+2025-12-01,kiełbasa wędzona za 1 kg,33.28,33.49259764355401,True
+2026-01-01,kiełbasa wędzona za 1 kg,33.35,33.35843638276406,True
+2026-02-01,kiełbasa wędzona za 1 kg,33.41,33.37053202251322,True
+2026-03-01,kiełbasa wędzona za 1 kg,33.34,33.3900007137378,True
+2026-04-01,kiełbasa wędzona za 1 kg,33.56,33.83530982406396,True
+2026-05-01,kiełbasa wędzona za 1 kg,33.37,33.51021840752715,True
+2026-06-01,kiełbasa wędzona za 1 kg,33.13,33.32909450911582,True
+2026-07-01,kiełbasa wędzona za 1 kg,32.99,32.425883901317455,True
+2026-08-01,kiełbasa wędzona za 1 kg,32.81,33.19442170150514,True
+2026-09-01,kiełbasa wędzona za 1 kg,33.34,32.714259064044874,True
+2026-10-01,kiełbasa wędzona za 1 kg,33.44,33.29193108563298,True
+2025-01-01,szynka wieprzowa gotowana za 1 kg,45.31,44.88796218493692,True
+2025-02-01,szynka wieprzowa gotowana za 1 kg,45.48,45.604009632032486,True
+2025-03-01,szynka wieprzowa gotowana za 1 kg,45.49,45.56741058743568,True
+2025-04-01,szynka wieprzowa gotowana za 1 kg,45.71,45.75238906439479,True
+2025-05-01,szynka wieprzowa gotowana za 1 kg,45.71,45.7530143002074,True
+2025-06-01,szynka wieprzowa gotowana za 1 kg,45.96,45.84686411306568,True
+2025-07-01,szynka wieprzowa gotowana za 1 kg,46.2,46.20045245997161,True
+2025-08-01,szynka wieprzowa gotowana za 1 kg,46.18,46.22447564453755,True
+2025-09-01,szynka wieprzowa gotowana za 1 kg,45.97,46.22156376913158,True
+2025-10-01,szynka wieprzowa gotowana za 1 kg,46.15,46.03228460290447,True
+2025-11-01,szynka wieprzowa gotowana za 1 kg,46.5,46.160216159193574,True
+2025-12-01,szynka wieprzowa gotowana za 1 kg,45.62,46.68234094315151,True
+2026-01-01,szynka wieprzowa gotowana za 1 kg,47.04,45.54304149525905,True
+2026-02-01,szynka wieprzowa gotowana za 1 kg,46.75,47.318717692829274,True
+2026-03-01,szynka wieprzowa gotowana za 1 kg,46.69,46.769891909306,True
+2026-04-01,szynka wieprzowa gotowana za 1 kg,47.13,47.605140243907705,True
+2026-05-01,szynka wieprzowa gotowana za 1 kg,47.04,46.88825451546787,True
+2026-06-01,szynka wieprzowa gotowana za 1 kg,46.88,47.08522937114978,True
+2026-07-01,szynka wieprzowa gotowana za 1 kg,46.85,45.98036050938045,True
+2026-08-01,szynka wieprzowa gotowana za 1 kg,46.91,47.34019048224386,True
+2026-09-01,szynka wieprzowa gotowana za 1 kg,46.62,46.85544598291162,True
+2026-10-01,szynka wieprzowa gotowana za 1 kg,46.18,46.44738557749317,True
+2025-01-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.42,4.390506433091202,True
+2025-02-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.44,4.435604557785407,True
+2025-03-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.37,4.478663670135871,True
+2025-04-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.41,4.323040098268481,True
+2025-05-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.44,4.399567505710721,True
+2025-06-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.43,4.46714383716009,True
+2025-07-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.45,4.442854372741736,True
+2025-08-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.4,4.4543322004728125,True
+2025-09-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.37,4.415349442797774,True
+2025-10-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.35,4.31825590411653,True
+2025-11-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.36,4.339975937197994,True
+2025-12-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.31,4.353985050914119,True
+2026-01-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.3,4.30863688878147,True
+2026-02-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.28,4.270797706756438,True
+2026-03-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.17,4.278387042366609,True
+2026-04-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.12,4.175799010149303,True
+2026-05-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.11,4.093578691693501,True
+2026-06-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.14,4.075505726311951,True
+2026-07-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.06,3.9955542110594746,True
+2026-08-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.03,4.088605849173412,True
+2026-09-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",3.98,4.022707689997025,True
+2026-10-01,"mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",4.0,3.91766364329538,True
+2025-01-01,jaja kurze świeże za 1 szt,1.04,1.046316553399683,True
+2025-02-01,jaja kurze świeże za 1 szt,1.05,1.0510229978701788,True
+2025-03-01,jaja kurze świeże za 1 szt,1.09,1.0546746810018874,True
+2025-04-01,jaja kurze świeże za 1 szt,1.14,1.1129084596169425,True
+2025-05-01,jaja kurze świeże za 1 szt,1.16,1.1619132509566479,True
+2025-06-01,jaja kurze świeże za 1 szt,1.15,1.172823945064756,True
+2025-07-01,jaja kurze świeże za 1 szt,1.15,1.148976299634964,True
+2025-08-01,jaja kurze świeże za 1 szt,1.15,1.1456070772215434,True
+2025-09-01,jaja kurze świeże za 1 szt,1.15,1.151853095159107,True
+2025-10-01,jaja kurze świeże za 1 szt,1.15,1.1508633571829974,True
+2025-11-01,jaja kurze świeże za 1 szt,1.16,1.1506771249764791,True
+2025-12-01,jaja kurze świeże za 1 szt,1.17,1.1736091959750394,True
+2026-01-01,jaja kurze świeże za 1 szt,1.18,1.1714986009765136,True
+2026-02-01,jaja kurze świeże za 1 szt,1.18,1.186866758517917,True
+2026-03-01,jaja kurze świeże za 1 szt,1.2,1.1826474736168906,True
+2026-04-01,jaja kurze świeże za 1 szt,1.2,1.243324174875071,True
+2026-05-01,jaja kurze świeże za 1 szt,1.19,1.173035300126349,True
+2026-06-01,jaja kurze świeże za 1 szt,1.19,1.1887829410129114,True
+2026-07-01,jaja kurze świeże za 1 szt,1.19,1.1673954613089015,True
+2026-08-01,jaja kurze świeże za 1 szt,1.18,1.2133812384666576,True
+2026-09-01,jaja kurze świeże za 1 szt,1.17,1.1679235690379166,True
+2026-10-01,jaja kurze świeże za 1 szt,1.17,1.162929026767392,True
+2025-01-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",9.61,10.00494485348727,True
+2025-02-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",9.31,9.734427629125491,True
+2025-03-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",9.13,9.230699382031874,True
+2025-04-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",9.23,9.112670092165462,True
+2025-05-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",9.15,9.17602668646515,True
+2025-06-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",9.08,9.131275548477944,True
+2025-07-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",9.08,9.063943569940308,True
+2025-08-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",8.96,9.062679770654537,True
+2025-09-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",8.94,8.999979289878754,True
+2025-10-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",8.71,8.952261401767808,True
+2025-11-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",8.43,8.543686472648117,True
+2025-12-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",8.2,8.369861579416595,True
+2026-01-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",7.6,7.9692531922904335,True
+2026-02-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",6.77,7.125679810527568,True
+2026-03-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",6.49,6.19658247862425,True
+2026-04-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",6.36,6.398537324683299,True
+2026-05-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",6.17,6.117840553418605,True
+2026-06-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",6.13,5.971279648848466,True
+2026-07-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",5.99,5.765929406714906,True
+2026-08-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",5.98,6.054476999054595,True
+2026-09-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",6.08,5.949903272385368,True
+2026-10-01,"masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",6.13,6.009953359062746,True
+2025-01-01,cukier biały kryształ za 1 kg,3.48,3.4312826587950385,True
+2025-02-01,cukier biały kryształ za 1 kg,3.4,3.363256659331605,True
+2025-03-01,cukier biały kryształ za 1 kg,3.31,3.333655968714011,True
+2025-04-01,cukier biały kryształ za 1 kg,3.3,3.2481429066006555,True
+2025-05-01,cukier biały kryształ za 1 kg,3.3,3.236813433363683,True
+2025-06-01,cukier biały kryształ za 1 kg,3.28,3.2600103149319843,True
+2025-07-01,cukier biały kryształ za 1 kg,3.26,3.2534072328179238,True
+2025-08-01,cukier biały kryształ za 1 kg,3.16,3.232087756659194,True
+2025-09-01,cukier biały kryształ za 1 kg,3.2,3.1440310731628496,True
+2025-10-01,cukier biały kryształ za 1 kg,3.23,3.161057041710638,True
+2025-11-01,cukier biały kryształ za 1 kg,3.26,3.2302466139027555,True
+2025-12-01,cukier biały kryształ za 1 kg,3.16,3.248805175839028,True
+2026-01-01,cukier biały kryształ za 1 kg,3.15,3.1852965078424256,True
+2026-02-01,cukier biały kryształ za 1 kg,3.07,3.118580599331701,True
+2026-03-01,cukier biały kryształ za 1 kg,2.82,3.0275056759794556,True
+2026-04-01,cukier biały kryształ za 1 kg,2.73,2.773313615377949,True
+2026-05-01,cukier biały kryształ za 1 kg,2.72,2.7742353126995605,True
+2026-06-01,cukier biały kryształ za 1 kg,2.78,2.6727331966912047,True
+2026-07-01,cukier biały kryształ za 1 kg,2.75,2.622176712288619,True
+2026-08-01,cukier biały kryształ za 1 kg,2.69,2.742374850196593,True
+2026-09-01,cukier biały kryształ za 1 kg,2.64,2.6871105528560033,True
+2026-10-01,cukier biały kryształ za 1 kg,2.65,2.57437720843378,True
+2025-01-01,sok jabłkowy za 1 l,5.06,4.981877428512302,True
+2025-02-01,sok jabłkowy za 1 l,5.23,5.070382857436373,True
+2025-03-01,sok jabłkowy za 1 l,5.28,5.248128498563704,True
+2025-04-01,sok jabłkowy za 1 l,5.32,5.2860079682324175,True
+2025-05-01,sok jabłkowy za 1 l,5.43,5.330692438321554,True
+2025-06-01,sok jabłkowy za 1 l,5.52,5.4385005202573655,True
+2025-07-01,sok jabłkowy za 1 l,5.52,5.521051609194369,True
+2025-08-01,sok jabłkowy za 1 l,5.59,5.521302648863781,True
+2025-09-01,sok jabłkowy za 1 l,5.55,5.5961400136835335,True
+2025-10-01,sok jabłkowy za 1 l,5.55,5.549680783518919,True
+2025-11-01,sok jabłkowy za 1 l,5.49,5.556062205235217,True
+2025-12-01,sok jabłkowy za 1 l,5.47,5.479614744326542,True
+2026-01-01,sok jabłkowy za 1 l,5.44,5.4729969053660605,True
+2026-02-01,sok jabłkowy za 1 l,5.45,5.4499788574035275,True
+2026-03-01,sok jabłkowy za 1 l,5.46,5.4594144875335004,True
+2026-04-01,sok jabłkowy za 1 l,5.37,5.40254367608373,True
+2026-05-01,sok jabłkowy za 1 l,5.38,5.383042566962714,True
+2026-06-01,sok jabłkowy za 1 l,5.33,5.3833969266414625,True
+2026-07-01,sok jabłkowy za 1 l,5.34,5.3901023586984,True
+2026-08-01,sok jabłkowy za 1 l,5.39,5.318402754388636,True
+2026-09-01,sok jabłkowy za 1 l,5.31,5.396806903654164,True
+2026-10-01,sok jabłkowy za 1 l,5.3,5.313509578693151,True
+2025-01-01,ser twarogowy półtłusty za 1 kg,21.43,21.154829517321666,True
+2025-02-01,ser twarogowy półtłusty za 1 kg,21.23,21.5046459374218,True
+2025-03-01,ser twarogowy półtłusty za 1 kg,21.42,21.26476787627424,True
+2025-04-01,ser twarogowy półtłusty za 1 kg,21.35,21.58501522099793,True
+2025-05-01,ser twarogowy półtłusty za 1 kg,21.64,21.37170300327438,True
+2025-06-01,ser twarogowy półtłusty za 1 kg,21.39,21.691458008293775,True
+2025-07-01,ser twarogowy półtłusty za 1 kg,21.38,21.382974223053118,True
+2025-08-01,ser twarogowy półtłusty za 1 kg,21.44,21.357324764179737,True
+2025-09-01,ser twarogowy półtłusty za 1 kg,21.32,21.505528971894286,True
+2025-10-01,ser twarogowy półtłusty za 1 kg,21.54,21.292829037764843,True
+2025-11-01,ser twarogowy półtłusty za 1 kg,21.39,21.527430503603632,True
+2025-12-01,ser twarogowy półtłusty za 1 kg,21.34,21.40388109447459,True
+2026-01-01,ser twarogowy półtłusty za 1 kg,21.31,21.436202188428357,True
+2026-02-01,ser twarogowy półtłusty za 1 kg,21.41,21.21085697368552,True
+2026-03-01,ser twarogowy półtłusty za 1 kg,21.38,21.420145220793966,True
+2026-04-01,ser twarogowy półtłusty za 1 kg,21.25,21.411573926148353,True
+2026-05-01,ser twarogowy półtłusty za 1 kg,21.37,21.388078750730568,True
+2026-06-01,ser twarogowy półtłusty za 1 kg,21.41,21.30460923784009,True
+2026-07-01,ser twarogowy półtłusty za 1 kg,21.37,21.19571585880021,True
+2026-08-01,ser twarogowy półtłusty za 1 kg,21.32,21.42248080210208,True
+2026-09-01,ser twarogowy półtłusty za 1 kg,21.43,21.30490717760198,True
+2026-10-01,ser twarogowy półtłusty za 1 kg,21.25,21.435536221376772,True
+2025-01-01,ziemniaki za 1 kg,2.67,2.8477298851202137,True
+2025-02-01,ziemniaki za 1 kg,2.7,2.5681982839422632,True
+2025-03-01,ziemniaki za 1 kg,2.7,2.824144753256772,True
+2025-04-01,ziemniaki za 1 kg,2.68,2.7507142635723185,True
+2025-05-01,ziemniaki za 1 kg,3.09,2.9709936015215184,True
+2025-06-01,ziemniaki za 1 kg,3.29,3.6732588419384373,True
+2025-07-01,ziemniaki za 1 kg,2.53,2.367790113866814,True
+2025-08-01,ziemniaki za 1 kg,2.3,2.270108365941866,True
+2025-09-01,ziemniaki za 1 kg,2.22,2.2686726055830846,True
+2025-10-01,ziemniaki za 1 kg,2.12,2.1307785593067847,True
+2025-11-01,ziemniaki za 1 kg,2.04,2.1442194599159135,True
+2025-12-01,ziemniaki za 1 kg,2.0,2.072781005827526,True
+2026-01-01,ziemniaki za 1 kg,2.08,1.9907710537968124,True
+2026-02-01,ziemniaki za 1 kg,2.03,2.1446085860196815,True
+2026-03-01,ziemniaki za 1 kg,2.08,1.9535710281457255,True
+2026-04-01,ziemniaki za 1 kg,2.07,2.0288113831895074,True
+2026-05-01,ziemniaki za 1 kg,2.14,2.511695777075427,True
+2026-06-01,ziemniaki za 1 kg,3.18,2.150090417216506,True
+2026-07-01,ziemniaki za 1 kg,2.66,3.077538851971092,True
+2026-08-01,ziemniaki za 1 kg,2.25,2.116282311881034,True
+2026-09-01,ziemniaki za 1 kg,2.13,2.3241100087449,True
+2026-10-01,ziemniaki za 1 kg,2.05,1.9216749323894255,True
+2025-01-01,cebula za 1 kg,3.58,3.6867108731141855,True
+2025-02-01,cebula za 1 kg,3.67,3.529241518752717,True
+2025-03-01,cebula za 1 kg,3.64,3.76871784841533,True
+2025-04-01,cebula za 1 kg,3.65,3.5918581564260808,True
+2025-05-01,cebula za 1 kg,4.26,3.666728939397484,True
+2025-06-01,cebula za 1 kg,4.83,4.780093856610234,True
+2025-07-01,cebula za 1 kg,4.55,4.927187144086836,True
+2025-08-01,cebula za 1 kg,4.09,4.169768490932044,True
+2025-09-01,cebula za 1 kg,3.62,3.8882287629152787,True
+2025-10-01,cebula za 1 kg,3.47,3.3190511993320344,True
+2025-11-01,cebula za 1 kg,3.3,3.5512540670640966,True
+2025-12-01,cebula za 1 kg,3.17,3.17078446802668,True
+2026-01-01,cebula za 1 kg,3.13,3.0933789654993276,True
+2026-02-01,cebula za 1 kg,3.14,3.1749820165144285,True
+2026-03-01,cebula za 1 kg,3.2,3.1146219056336224,True
+2026-04-01,cebula za 1 kg,3.18,3.251406812298441,True
+2026-05-01,cebula za 1 kg,3.09,3.3102716048167777,True
+2026-06-01,cebula za 1 kg,3.08,3.0999649117347223,True
+2026-07-01,cebula za 1 kg,3.37,2.968719486876493,True
+2026-08-01,cebula za 1 kg,3.28,3.491627399431152,True
+2026-09-01,cebula za 1 kg,3.21,3.0506289207936153,True
+2026-10-01,cebula za 1 kg,3.23,3.2671005985243933,True
+2025-01-01,pomarańcze za 1 kg,7.39,7.252218954107315,True
+2025-02-01,pomarańcze za 1 kg,7.33,7.20787012390559,True
+2025-03-01,pomarańcze za 1 kg,7.17,7.263192306555182,True
+2025-04-01,pomarańcze za 1 kg,7.53,7.173839370018717,True
+2025-05-01,pomarańcze za 1 kg,7.73,7.753164751126049,True
+2025-06-01,pomarańcze za 1 kg,7.93,7.766147423838899,True
+2025-07-01,pomarańcze za 1 kg,8.02,8.23759510270122,True
+2025-08-01,pomarańcze za 1 kg,8.27,7.878293284612095,True
+2025-09-01,pomarańcze za 1 kg,8.02,8.666765607418887,True
+2025-10-01,pomarańcze za 1 kg,7.73,7.742043027443413,True
+2025-11-01,pomarańcze za 1 kg,7.29,7.554600112180448,True
+2025-12-01,pomarańcze za 1 kg,6.94,6.770315213248805,True
+2026-01-01,pomarańcze za 1 kg,7.12,7.396567846400142,True
+2026-02-01,pomarańcze za 1 kg,7.37,6.8446838851387755,True
+2026-03-01,pomarańcze za 1 kg,7.47,7.6062700619632855,True
+2026-04-01,pomarańcze za 1 kg,7.3,7.575117840752737,True
+2026-05-01,pomarańcze za 1 kg,7.38,7.541193628247658,True
+2026-06-01,pomarańcze za 1 kg,7.53,7.437067790308469,True
+2026-07-01,pomarańcze za 1 kg,7.39,7.363644980130134,True
+2026-08-01,pomarańcze za 1 kg,7.47,7.564687594880071,True
+2026-09-01,pomarańcze za 1 kg,7.21,7.298147161040781,True
+2026-10-01,pomarańcze za 1 kg,7.06,6.9489982580681815,True

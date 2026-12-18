@@ -1,0 +1,32 @@
+cecha,wspolczynnik
+num__miesiac,-0.003480834057816197
+num__cena_lag_1,-0.013719356143018786
+num__cena_lag_12,0.0008861716163704469
+num__ONEkodiesel_zmiana_lag_1,0.0003437533809212264
+num__ONEkodiesel_zmiennosc_3m_lag_1,0.005314071062874044
+num__Pb95_zmiana_lag_1,0.006231703775796993
+num__Pb95_zmiennosc_3m_lag_1,0.00033088736799710504
+num__Pb98_zmiana_lag_1,-0.006792509036013574
+num__Pb98_zmiennosc_3m_lag_1,0.0010694859363464908
+cat__Produkt_cebula za 1 kg,-0.004071997208742302
+cat__Produkt_chleb pszenno-żytni za 0.5 kg,0.0016502953085358097
+cat__Produkt_cukier biały kryształ za 1 kg,-0.000900350183551488
+cat__Produkt_jaja kurze świeże za 1 szt,-0.00466522789074115
+cat__Produkt_kasza jęczmienna za 0.5 kg,-0.0019047535356645868
+cat__Produkt_kiełbasa wędzona za 1 kg,0.004138328355262495
+"cat__Produkt_masło świeże o zawartości tłuszczu ok. 82,5% za 200 g",-0.0033737876643759315
+cat__Produkt_mięso wieprzowe z kością (schab środkowy) za 1 kg,-0.002274633605304607
+"cat__Produkt_mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane za 1 l",-0.005966122792731761
+cat__Produkt_mąka pszenna za 1 kg,-0.0031426290085441273
+cat__Produkt_pomarańcze za 1 kg,-0.00176279056647255
+cat__Produkt_ser twarogowy półtłusty za 1 kg,0.010142243908671177
+cat__Produkt_sok jabłkowy za 1 l,-0.003201334490759093
+cat__Produkt_szynka wieprzowa gotowana za 1 kg,0.016816945160844938
+cat__Produkt_ziemniaki za 1 kg,-0.0014841857864266077
+cat__kategoria_Jaja,-0.004665227890741297
+cat__kategoria_Mięso i wędliny,0.018680639910802776
+cat__kategoria_Nabiał,0.0008023334515635159
+cat__kategoria_Owoce,-0.0017627905664724928
+cat__kategoria_Pozostałe,-0.004101684674310807
+cat__kategoria_Produkty zbożowe,-0.003397087235672938
+cat__kategoria_Warzywa,-0.005556182995168797
