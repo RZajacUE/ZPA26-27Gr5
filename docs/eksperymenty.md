@@ -15,7 +15,7 @@
 |---|---|---|---|---|---|---|
 | M0 | Ostatnia znana cena | Cena z miesiąca t-1 | 0,2621 | 0,1904 | 0,1401 | 1,82 |
 | M1 | Regresja liniowa | Historia cen żywności | 0,2379 | 0,1845 | 0,1389 | 1,74 |
-| M2 | Regresja liniowa | Historia cen żywności + zmiany cen paliw | 0,3189 | 0,2461 | 0,1804 | 2,10 |
+| M2 | Regresja liniowa | Historia cen żywności + cechy paliwowe | 0,3422 | 0,2625 | 0,1955 | 2,34 |
 | M3 | SARIMA(1,1,1)(1,0,0)[12] | Historia cen żywności | 0,2191 | 0,1669 | 0,1250 | 1,62 |
 | M4 | SARIMAX(1,1,1)(1,0,0)[12] | Historia cen żywności + zmiany cen ON | 0,2622 | 0,1944 | 0,1477 | 1,88 |
 
@@ -32,7 +32,7 @@ Najniższe RMSE: **M3 (SARIMA)**.
 
 | Nr | Eksperyment | Metryka | Wariant A | Wariant B | Zmiana | Werdykt |
 |---|---|---|---|---|---|---|
-| E1 | Analiza harmoniczna | RMSE | 0,3189 | 0,3307 | +3.7% | Hipoteza odrzucona |
+| E1 | Analiza harmoniczna | RMSE | 0,3422 | 0,3654 | +6,79% | Hipoteza odrzucona |
 | E2 | Sezonowość w SARIMAX | RMSE | 0,3228 | 0,2622 | -18.8% | Hipoteza potwierdzona |
 | E3 | Regresja według kategorii produktów | RMSE_sr_produkt | 0,2461 | 0,2635 | +7.1% | Hipoteza odrzucona |
 | E4 | Dobór opóźnień cen paliw | RMSE | 0,2488 | 0,3699 | +48.7% | Hipoteza odrzucona |
@@ -40,13 +40,14 @@ Najniższe RMSE: **M3 (SARIMA)**.
 
 ### E1 – Analiza harmoniczna (Michał)
 
-- **Cel:** Sprawdzenie, czy cykliczne kodowanie miesiąca poprawia dokładność regresji.
+- **Cel:** Sprawdzenie, czy cykliczne kodowanie miesiąca poprawia dokładność regresji liniowej, szczególnie w przypadku warzyw i owoców.
 - **Wariant A:** Regresja M2 z numerem miesiąca (1–12)
-- **Wariant B:** Regresja M2 z sin(2πm/12) i cos(2πm/12)
-- **Hipoteza:** Kodowanie harmoniczne (sin/cos) lepiej odwzoruje sezonowość cen żywności, szczególnie warzyw i owoców.
+- **Wariant B:** Regresja M2 z sin(2πm/12) i cos(2πm/12) zamiast numeru miesiąca.
+- **Hipoteza:** Kodowanie harmoniczne lepiej odwzorowuje sezonowość cen żywności i zmniejsza błędy prognoz.
 - **Kryterium:** Spadek RMSE o min. 5%
-- **Wynik:** RMSE A = 0,3189, B = 0,3307 (+3.7%) → **Hipoteza odrzucona**.
-- Produkty z poprawą w wariancie B: 1/15.
+- **Wynik:** RMSE A = 0,3422, B = 0,3654 (+6,79%) → **Hipoteza odrzucona według przyjętego kryterium.**
+- Produkty z poprawą w wariancie B: 3/15.
+- Warzywa i owoce: RMSE zmniejszył się z 0,2741 do 0,2711 (−1,09%).
 
 ### E2 – Sezonowość w SARIMAX (Daniel)
 
