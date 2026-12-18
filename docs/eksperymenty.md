@@ -34,7 +34,7 @@ Najniższe RMSE: **M3 (SARIMA)**.
 |---|---|---|---|---|---|---|
 | E1 | Analiza harmoniczna | RMSE | 0,3422 | 0,3654 | +6,79% | Hipoteza odrzucona |
 | E2 | Sezonowość w SARIMAX | RMSE | 0,3228 | 0,2622 | -18.8% | Hipoteza potwierdzona |
-| E3 | Regresja według kategorii produktów | RMSE_sr_produkt | 0,2461 | 0,2635 | +7.1% | Hipoteza odrzucona |
+| E3 | Regresja według kategorii produktów | RMSE | 0,3422 | 0,3823 | +11,70% | Hipoteza odrzucona |
 | E4 | Dobór opóźnień cen paliw | RMSE | 0,2488 | 0,3699 | +48.7% | Hipoteza odrzucona |
 | E5 | Przydatność zmienności cen paliw | RMSE | 0,2575 | 0,3189 | +23.9% | Hipoteza odrzucona |
 
@@ -61,13 +61,12 @@ Najniższe RMSE: **M3 (SARIMA)**.
 
 ### E3 – Regresja według kategorii produktów (Remek)
 
-- **Cel:** Sprawdzenie, czy osobne modele dla kategorii produktów poprawiają dokładność prognoz.
-- **Wariant A:** Jeden wspólny model regresji (M2) dla 15 produktów
-- **Wariant B:** Osobny model regresji (M2) dla każdej z 7 kategorii
-- **Hipoteza:** Modele dopasowane do kategorii będą dokładniejsze ze względu na różną dynamikę cen i zależność od paliw.
-- **Kryterium:** Spadek średniego RMSE dla produktów o min. 5%
-- **Wynik:** RMSE_sr_produkt A = 0,2461, B = 0,2635 (+7.1%) → **Hipoteza odrzucona**.
-- Produkty z poprawą w wariancie B: 8/15.
+- **Cel:** Sprawdzenie wpływu podziału produktów na kategorie na dokładność prognoz cen żywności.
+- **Wariant A:** Jeden wspólny model regresji logarytmicznej dla wszystkich 15 produktów (M2).
+- **Wariant B:** Oddzielne modele regresji logarytmicznej dla każdej z 7 kategorii produktów.
+- **Hipoteza:** Trenowanie oddzielnych modeli regresji logarytmicznej dla poszczególnych kategorii produktów poprawia dokładność prognoz w porównaniu z jednym modelem regresji trenowanym na wszystkich produktach.
+- **Kryterium:** Zmniejszenie RMSE o minimum 5% względem modelu ogólnego M2.
+- **Wynik:** RMSE A = 0,3422, B = 0,3823 (+11,70%) → **Hipoteza odrzucona**.
 
 ### E4 – Dobór opóźnień cen paliw (do ustalenia)
 
